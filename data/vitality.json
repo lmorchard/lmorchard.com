@@ -1,0 +1,137 @@
+{
+  "updated_at": "2026-11-28T22:30:00Z",
+  "days": [
+    {
+      "date": "2026-11-28",
+      "label": "November 28, 2026",
+      "badge": "Today",
+      "entries": [
+        {
+          "type": "links",
+          "source_label": "🔗 Linkding",
+          "summary": "4 bookmarks",
+          "items": [
+            {
+              "title": "EspoTek Labrador: $29 USB oscilloscope and signal generator",
+              "url": "https://espotek.com/labrador/",
+              "tags": ["electronics", "tools"]
+            },
+            {
+              "title": "prusa3d/Prusa-Firmware-ESP32-Cam: Camera firmware for Prusa Connect",
+              "url": "https://github.com/prusa3d/Prusa-Firmware-ESP32-Cam",
+              "tags": ["3dprinting", "esp32"]
+            },
+            {
+              "title": "earthtojake/text-to-cad: Design physical products with AI",
+              "url": "https://github.com/earthtojake/text-to-cad",
+              "tags": ["kicad", "llms"]
+            }
+          ],
+          "more_url": "https://links.lmorchard.com/archive/2026/11/",
+          "more_label": "+ 1 more on links.lmorchard.com →"
+        },
+        {
+          "type": "github",
+          "source_label": "🐙 GitHub",
+          "summary": "2 issues",
+          "content_html": "Filed issues on <a class=\"entry-title\" href=\"https://github.com/lmorchard/decafclaw\">decafclaw</a> exploring scavenger compute offload for OpenCode and mobile sidebar gestures."
+        }
+      ]
+    },
+    {
+      "date": "2026-11-27",
+      "label": "November 27, 2026",
+      "badge": "Yesterday",
+      "entries": [
+        {
+          "type": "fediverse",
+          "source_label": "🐘 Fediverse",
+          "time": "03:21 UTC",
+          "content_html": "<p>\"Update: I did not ruin the turkey and no one is mad at me. The annual grill roast survived the cold rain.\"</p>",
+          "photos": [
+            {
+              "url": "https://masto.hackers.town/@lmorchard/117685189521804670",
+              "alt": "Grill roasting in progress",
+              "svg": "<svg viewBox=\"0 0 160 120\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"160\" height=\"120\" fill=\"#1e1a2b\"/><circle cx=\"80\" cy=\"55\" r=\"32\" fill=\"#2d2642\" stroke=\"#4c436b\" stroke-width=\"2\"/><ellipse cx=\"80\" cy=\"50\" rx=\"26\" ry=\"10\" fill=\"#ffb86c\" opacity=\"0.3\"/><ellipse cx=\"80\" cy=\"52\" rx=\"16\" ry=\"12\" fill=\"#e07a52\" opacity=\"0.8\"/><ellipse cx=\"80\" cy=\"50\" rx=\"12\" ry=\"8\" fill=\"#f1fa8c\" opacity=\"0.7\"/><line x1=\"60\" y1=\"75\" x2=\"45\" y2=\"105\" stroke=\"#4c436b\" stroke-width=\"3\"/><line x1=\"100\" y1=\"75\" x2=\"115\" y2=\"105\" stroke=\"#4c436b\" stroke-width=\"3\"/><line x1=\"80\" y1=\"75\" x2=\"80\" y2=\"105\" stroke=\"#4c436b\" stroke-width=\"3\"/><circle cx=\"75\" cy=\"22\" r=\"4\" fill=\"#bd93f9\" opacity=\"0.25\"/><circle cx=\"88\" cy=\"14\" r=\"6\" fill=\"#bd93f9\" opacity=\"0.2\"/><text x=\"12\" y=\"110\" font-family=\"'JetBrains Mono', monospace\" font-size=\"9\" fill=\"#797593\">📷 weber-roast.jpg</text></svg>"
+            },
+            {
+              "url": "https://masto.hackers.town/@lmorchard/117685296407085232",
+              "alt": "Charcoal glow",
+              "svg": "<svg viewBox=\"0 0 160 120\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"160\" height=\"120\" fill=\"#14111f\"/><circle cx=\"65\" cy=\"65\" r=\"28\" fill=\"#ff5555\" opacity=\"0.4\"/><circle cx=\"95\" cy=\"55\" r=\"24\" fill=\"#ffb86c\" opacity=\"0.5\"/><circle cx=\"80\" cy=\"60\" r=\"16\" fill=\"#f1fa8c\" opacity=\"0.7\"/><text x=\"12\" y=\"110\" font-family=\"'JetBrains Mono', monospace\" font-size=\"9\" fill=\"#797593\">📷 coals-glow.jpg</text></svg>"
+            }
+          ]
+        },
+        {
+          "type": "podcast",
+          "source_label": "🎧 Pocket Casts",
+          "time": "20:42 UTC",
+          "content_html": "Listened to <a class=\"entry-title\" href=\"https://pocketcasts.com/\">The Retro Hour EP562</a> — <em>Spectrum Next Racing Games, Enhanced Amiga Classics and SNES Online</em>."
+        },
+        {
+          "type": "links",
+          "source_label": "🔗 Linkding",
+          "summary": "2 bookmarks",
+          "items": [
+            {
+              "title": "@mozilla/firefox-mcp: Model Context Protocol server for Firefox",
+              "url": "https://www.npmjs.com/package/@mozilla/firefox-mcp",
+              "tags": ["mcp", "webdev"]
+            },
+            {
+              "title": "The Arcade 1971–1999: Stories Behind Classic Coin-Ops",
+              "url": "https://us.bitmapbooks.com/products/the-arcade-1971-1999-the-stories-behind-classic-coin-ops-told-by-their-creators",
+              "tags": ["arcade", "books"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-24",
+      "label": "November 24, 2026",
+      "entries": [
+        {
+          "type": "youtube",
+          "source_label": "📺 YouTube",
+          "summary": "Watched",
+          "title": "Wilding the Personal Computer: Demonstration of an open source computer for the AI era",
+          "url": "https://www.youtube.com/watch?v=ps-VCoIo_FQ",
+          "channel": "Stephen Hood / Telepath · 42m",
+          "svg_thumb": "<svg viewBox=\"0 0 110 64\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"110\" height=\"64\" fill=\"#201a30\"/><rect x=\"8\" y=\"8\" width=\"94\" height=\"48\" rx=\"4\" fill=\"#14111f\" stroke=\"#353147\"/><path d=\"M 12 32 Q 35 15, 55 32 T 98 32\" fill=\"none\" stroke=\"#50fa7b\" stroke-width=\"1.5\" opacity=\"0.8\"/><polygon points=\"51,26 63,32 51,38\" fill=\"#ff5555\" /></svg>"
+        },
+        {
+          "type": "links",
+          "source_label": "🔗 Linkding",
+          "summary": "3 bookmarks",
+          "items": [
+            {
+              "title": "NtfyBar: Native macOS menu-bar client for ntfy",
+              "url": "https://github.com/roypadina/NtfyBar",
+              "tags": ["ntfy", "tools"]
+            },
+            {
+              "title": "Ladybird browser is now in alpha",
+              "url": "https://buttondown.com/ladybird/archive/ladybird-alpha/",
+              "tags": ["browsers", "webdev"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-19",
+      "label": "November 19, 2026",
+      "entries": [
+        {
+          "type": "blog",
+          "source_label": "🧾 Blog Post",
+          "summary": "blog.lmorchard.com",
+          "title": "Radio snooping, cow people, and the anxious GPU (Week 47)",
+          "url": "https://blog.lmorchard.com/2026/11/19/w47/",
+          "excerpt": "Cloned a proprietary 2.4GHz motorized kitchen blind remote using an nRF24L01+ and brute-force packet sniffing, tortured my basement gaming PC into a local LLM box, and started a Vyvanse trial.",
+          "svg_thumb": "<svg viewBox=\"0 0 140 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"140\" height=\"96\" fill=\"#1a1726\"/><rect x=\"15\" y=\"14\" width=\"110\" height=\"68\" rx=\"4\" fill=\"#ede8df\" stroke=\"#353147\"/><g fill=\"#2d2642\" opacity=\"0.6\"><circle cx=\"28\" cy=\"26\" r=\"1.5\"/><circle cx=\"36\" cy=\"26\" r=\"1.5\"/><circle cx=\"44\" cy=\"26\" r=\"1.5\"/><circle cx=\"52\" cy=\"26\" r=\"1.5\"/><circle cx=\"60\" cy=\"26\" r=\"1.5\"/><circle cx=\"68\" cy=\"26\" r=\"1.5\"/><circle cx=\"76\" cy=\"26\" r=\"1.5\"/><circle cx=\"84\" cy=\"26\" r=\"1.5\"/><circle cx=\"92\" cy=\"26\" r=\"1.5\"/><circle cx=\"100\" cy=\"26\" r=\"1.5\"/><circle cx=\"108\" cy=\"26\" r=\"1.5\"/><circle cx=\"28\" cy=\"70\" r=\"1.5\"/><circle cx=\"36\" cy=\"70\" r=\"1.5\"/><circle cx=\"44\" cy=\"70\" r=\"1.5\"/><circle cx=\"52\" cy=\"70\" r=\"1.5\"/><circle cx=\"60\" cy=\"70\" r=\"1.5\"/><circle cx=\"68\" cy=\"70\" r=\"1.5\"/><circle cx=\"76\" cy=\"70\" r=\"1.5\"/><circle cx=\"84\" cy=\"70\" r=\"1.5\"/><circle cx=\"92\" cy=\"70\" r=\"1.5\"/><circle cx=\"100\" cy=\"70\" r=\"1.5\"/><circle cx=\"108\" cy=\"70\" r=\"1.5\"/></g><rect x=\"36\" y=\"34\" width=\"48\" height=\"28\" rx=\"2\" fill=\"#21202e\" stroke=\"#50fa7b\" stroke-width=\"1.2\"/><rect x=\"42\" y=\"38\" width=\"16\" height=\"20\" fill=\"#797593\" opacity=\"0.5\"/><path d=\"M 82 40 C 95 24, 110 32, 112 50\" fill=\"none\" stroke=\"#ff79c6\" stroke-width=\"1.8\"/><path d=\"M 82 46 C 92 34, 105 40, 108 62\" fill=\"none\" stroke=\"#8be9fd\" stroke-width=\"1.8\"/><path d=\"M 82 52 C 90 60, 100 58, 104 68\" fill=\"none\" stroke=\"#ffb86c\" stroke-width=\"1.8\"/></svg>"
+        }
+      ]
+    }
+  ]
+}

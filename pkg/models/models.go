@@ -1,0 +1,48 @@
+package models
+
+type BenchStatus struct {
+	Status    string `json:"status"`
+	UpdatedAt string `json:"updated_at"`
+	Source    string `json:"source,omitempty"`
+}
+
+type VitalityStore struct {
+	UpdatedAt string     `json:"updated_at"`
+	Days      []DayBucket `json:"days"`
+}
+
+type DayBucket struct {
+	Date    string  `json:"date"`
+	Label   string  `json:"label"`
+	Badge   string  `json:"badge,omitempty"`
+	Entries []Entry `json:"entries"`
+}
+
+type Entry struct {
+	Type        string         `json:"type"`
+	SourceLabel string         `json:"source_label"`
+	Time        string         `json:"time,omitempty"`
+	Summary     string         `json:"summary,omitempty"`
+	ContentHTML string         `json:"content_html,omitempty"`
+	Title       string         `json:"title,omitempty"`
+	URL         string         `json:"url,omitempty"`
+	Excerpt     string         `json:"excerpt,omitempty"`
+	Channel     string         `json:"channel,omitempty"`
+	SVGThumb    string         `json:"svg_thumb,omitempty"`
+	Items       []BookmarkItem `json:"items,omitempty"`
+	Photos      []PhotoItem    `json:"photos,omitempty"`
+	MoreURL     string         `json:"more_url,omitempty"`
+	MoreLabel   string         `json:"more_label,omitempty"`
+}
+
+type BookmarkItem struct {
+	Title string   `json:"title"`
+	URL   string   `json:"url"`
+	Tags  []string `json:"tags,omitempty"`
+}
+
+type PhotoItem struct {
+	URL string `json:"url"`
+	Alt string `json:"alt,omitempty"`
+	SVG string `json:"svg,omitempty"`
+}

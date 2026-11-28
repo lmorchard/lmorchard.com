@@ -1,0 +1,922 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Les Orchard — Outposts &amp; Vitality Log</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,400;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="alternate" type="application/rss+xml" title="Les Orchard — Vitality Log RSS" href="/feed.xml" />
+  <style>
+    :root {
+      --bg: #181622;
+      --sheet-bg: #221f30;
+      --sheet-edge: #38344e;
+      --pattern-ink: rgba(189, 147, 249, 0.08);
+      
+      --text: #f8f8f2;
+      --text-muted: #b9b5ce;
+      --text-faint: #797593;
+      --border: #353147;
+      --border-subtle: #292639;
+
+      --accent: #bd93f9;
+      --accent-hover: #ff79c6;
+      --accent-cyan: #8be9fd;
+      --accent-green: #50fa7b;
+      --accent-orange: #ffb86c;
+      --accent-yellow: #f1fa8c;
+      --accent-red: #ff5555;
+
+      --tag-bg: #2d293e;
+      --tag-text: #d4d0ea;
+
+      --mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      --serif: 'Bitter', Georgia, Cambria, serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html {
+      min-height: 100%;
+      background-color: var(--bg);
+      position: relative;
+    }
+
+    html.maze-ready::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      background-image: var(--maze-image);
+      background-repeat: repeat;
+      background-size: var(--maze-tile) var(--maze-tile);
+    }
+
+    body {
+      color: var(--text);
+      font-family: var(--serif);
+      font-size: 17px;
+      line-height: 1.68;
+      padding: 60px 20px 100px;
+      -webkit-font-smoothing: antialiased;
+      position: relative;
+      z-index: 1;
+    }
+
+    .sheet {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--sheet-bg);
+      border: 1px solid var(--sheet-edge);
+      border-radius: 8px;
+      padding: 56px 60px;
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.5), 0 2px 8px rgba(0, 0, 0, 0.3);
+    }
+
+    @media (max-width: 680px) {
+      body { padding: 16px 8px 60px; }
+      .sheet { padding: 32px 20px; border-radius: 4px; }
+    }
+
+    header.masthead {
+      padding-bottom: 36px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 36px;
+    }
+
+    .masthead-identity {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      margin-bottom: 22px;
+    }
+
+    .avatar-frame {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      border: 2px solid var(--accent);
+      background: #110f18;
+      overflow: hidden;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+    }
+
+    .avatar-frame svg {
+      width: 100%;
+      height: 100%;
+    }
+
+    h1.name {
+      font-size: 32px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      color: var(--text);
+    }
+
+    .email {
+      font-family: var(--mono);
+      font-size: 13.5px;
+      color: var(--accent);
+      text-decoration: none;
+      display: inline-block;
+      margin-top: 4px;
+    }
+    .email:hover {
+      color: var(--accent-hover);
+      text-decoration: underline;
+    }
+
+    .bio {
+      color: var(--text-muted);
+      font-size: 17px;
+      line-height: 1.6;
+      margin-bottom: 22px;
+    }
+
+    .social-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-family: var(--mono);
+      font-size: 13px;
+    }
+
+    .social-links a {
+      color: var(--text-muted);
+      text-decoration: none;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 2px;
+      transition: color 0.15s, border-color 0.15s;
+    }
+
+    .social-links a:hover {
+      color: var(--accent);
+      border-color: var(--accent);
+    }
+
+    .bench-banner {
+      background: rgba(30, 26, 42, 0.7);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent-green);
+      border-radius: 4px;
+      padding: 14px 18px;
+      margin-bottom: 48px;
+      display: flex;
+      align-items: baseline;
+      gap: 14px;
+    }
+
+    .bench-label {
+      font-family: var(--mono);
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent-green);
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .bench-label::before {
+      content: "";
+      display: inline-block;
+      width: 7px;
+      height: 7px;
+      background: var(--accent-green);
+      border-radius: 50%;
+      box-shadow: 0 0 6px var(--accent-green);
+    }
+
+    .bench-text {
+      font-size: 14.5px;
+      color: var(--text-muted);
+      line-height: 1.45;
+    }
+
+    section {
+      margin-bottom: 56px;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 8px;
+      margin-bottom: 24px;
+    }
+
+    .section-title {
+      font-family: var(--mono);
+      font-size: 13px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--accent);
+    }
+
+    .section-meta {
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--text-faint);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .feed-badge {
+      color: var(--accent-orange);
+      text-decoration: none;
+      border: 1px solid rgba(255, 184, 108, 0.4);
+      padding: 1px 6px;
+      border-radius: 3px;
+      font-size: 11px;
+    }
+    .feed-badge:hover {
+      border-color: var(--accent-orange);
+      background: rgba(255, 184, 108, 0.1);
+    }
+
+    .outposts-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 16px;
+    }
+
+    .outpost-card {
+      background: rgba(30, 26, 42, 0.65);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 18px 20px;
+      text-decoration: none;
+      color: inherit;
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 18px;
+      align-items: center;
+      transition: border-color 0.18s, transform 0.18s, background-color 0.18s;
+    }
+
+    .outpost-card:hover {
+      border-color: var(--accent);
+      background: rgba(45, 38, 64, 0.7);
+      transform: translateY(-2px);
+    }
+
+    .outpost-emblem {
+      width: 52px;
+      height: 52px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 28px;
+      border: 1px solid var(--border);
+      background: #191624;
+      flex-shrink: 0;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+    }
+
+    .emblem-blog { border-color: rgba(255, 184, 108, 0.4); background: rgba(255, 184, 108, 0.1); }
+    .emblem-links { border-color: rgba(139, 233, 253, 0.4); background: rgba(139, 233, 253, 0.1); }
+    .emblem-wishlist { border-color: rgba(241, 250, 140, 0.4); background: rgba(241, 250, 140, 0.1); }
+    .emblem-toots { border-color: rgba(189, 147, 249, 0.4); background: rgba(189, 147, 249, 0.1); }
+    .emblem-bbs { border-color: rgba(80, 250, 123, 0.4); background: rgba(80, 250, 123, 0.1); }
+
+    .outpost-domain {
+      font-family: var(--mono);
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--accent-cyan);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .outpost-domain::after {
+      content: '↗';
+      font-size: 12px;
+      opacity: 0.7;
+    }
+
+    .outpost-desc {
+      font-size: 13.5px;
+      color: var(--text-muted);
+      margin-top: 4px;
+      line-height: 1.45;
+    }
+
+    .timeline {
+      display: flex;
+      flex-direction: column;
+      gap: 46px;
+    }
+
+    .day-bucket {
+      position: relative;
+    }
+
+    .day-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .day-title {
+      font-size: 21px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      color: var(--text);
+    }
+
+    .day-badge {
+      font-family: var(--mono);
+      font-size: 11px;
+      padding: 2px 8px;
+      border-radius: 3px;
+      background: var(--tag-bg);
+      color: var(--accent);
+      border: 1px solid var(--border);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .day-entries {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 26px;
+      padding-left: 20px;
+      border-left: 2px solid var(--border-subtle);
+    }
+
+    .entry {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .entry-meta {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--text-faint);
+    }
+
+    .source-label {
+      font-weight: 600;
+      padding: 2px 7px;
+      border-radius: 3px;
+      background: rgba(255, 255, 255, 0.04);
+    }
+    .source-blog { color: var(--accent-orange); }
+    .source-links { color: var(--accent-cyan); }
+    .source-fediverse { color: var(--accent); }
+    .source-github { color: var(--accent-green); }
+    .source-podcast { color: var(--accent-yellow); }
+    .source-youtube { color: var(--accent-red); }
+
+    .entry-main {
+      font-size: 15.5px;
+      line-height: 1.5;
+    }
+
+    .entry-title {
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .entry-title:hover {
+      color: var(--accent-hover);
+      text-decoration: underline;
+    }
+
+    .entry-note {
+      color: var(--text-muted);
+      font-size: 14.5px;
+      margin-top: 4px;
+      line-height: 1.5;
+    }
+
+    .blog-feature-card {
+      display: grid;
+      grid-template-columns: 140px 1fr;
+      gap: 18px;
+      background: rgba(30, 26, 42, 0.45);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 14px;
+      margin-top: 6px;
+      text-decoration: none;
+      color: inherit;
+      transition: border-color 0.15s, background-color 0.15s;
+    }
+
+    .blog-feature-card:hover {
+      border-color: var(--accent-orange);
+      background: rgba(45, 38, 64, 0.6);
+    }
+
+    .media-thumb {
+      width: 140px;
+      height: 96px;
+      border-radius: 4px;
+      border: 1px solid var(--border);
+      background: #110f18;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .media-thumb svg {
+      width: 100%;
+      height: 100%;
+    }
+
+    @media (max-width: 580px) {
+      .blog-feature-card {
+        grid-template-columns: 1fr;
+      }
+      .media-thumb {
+        width: 100%;
+        height: 140px;
+      }
+    }
+
+    .photo-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+      gap: 12px;
+      margin-top: 10px;
+    }
+
+    .photo-card {
+      aspect-ratio: 4 / 3;
+      border-radius: 4px;
+      border: 1px solid var(--border);
+      background: #14111f;
+      overflow: hidden;
+      display: block;
+      text-decoration: none;
+      transition: transform 0.18s, border-color 0.18s;
+    }
+
+    .photo-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--accent);
+    }
+
+    .photo-card svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .youtube-row {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      background: rgba(30, 26, 42, 0.45);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 12px 14px;
+      text-decoration: none;
+      color: inherit;
+      margin-top: 6px;
+      transition: border-color 0.15s;
+    }
+
+    .youtube-row:hover {
+      border-color: var(--accent-red);
+    }
+
+    .yt-thumb-box {
+      width: 110px;
+      height: 64px;
+      border-radius: 4px;
+      border: 1px solid var(--border);
+      background: #110f18;
+      flex-shrink: 0;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .yt-thumb-box svg {
+      width: 100%;
+      height: 100%;
+    }
+
+    .yt-info {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .yt-title {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text);
+      line-height: 1.35;
+    }
+
+    .yt-channel {
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--text-faint);
+    }
+
+    .item-group {
+      margin-top: 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .item-sublink {
+      font-size: 15px;
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .item-sublink a {
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .item-sublink a:hover {
+      color: var(--accent-hover);
+      text-decoration: underline;
+    }
+
+    .item-tag {
+      font-family: var(--mono);
+      font-size: 11px;
+      color: var(--text-faint);
+      background: var(--tag-bg);
+      padding: 1px 6px;
+      border-radius: 3px;
+    }
+
+    .more-pill {
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--accent-cyan);
+      text-decoration: none;
+      display: inline-block;
+      margin-top: 4px;
+    }
+    .more-pill:hover {
+      text-decoration: underline;
+      color: var(--accent-hover);
+    }
+
+    .identity-box {
+      background: rgba(20, 18, 28, 0.6);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 18px 20px;
+      font-family: var(--mono);
+      font-size: 12.5px;
+      color: var(--text-muted);
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin-top: 50px;
+    }
+
+    .identity-item {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .identity-label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-faint);
+    }
+
+    .identity-val {
+      color: var(--text);
+      word-break: break-all;
+    }
+
+    .identity-val a {
+      color: var(--accent-cyan);
+      text-decoration: none;
+    }
+    .identity-val a:hover {
+      text-decoration: underline;
+    }
+
+    footer.colophon {
+      margin-top: 40px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--text-faint);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      line-height: 1.6;
+    }
+
+    footer.colophon a {
+      color: var(--text-muted);
+      text-decoration: underline;
+    }
+    footer.colophon a:hover {
+      color: var(--accent);
+    }
+  </style>
+</head>
+<body>
+  <div class="sheet">
+    <header class="masthead">
+      <div class="masthead-identity">
+        <div class="avatar-frame">
+          <svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
+            <rect width="40" height="40" fill="#181622" />
+            <polygon points="20,4 12,18 28,18" fill="#e05f65" />
+            <rect x="19" y="3" width="2" height="2" fill="#ff79c6" />
+            <rect x="14" y="18" width="12" height="6" fill="#f1fa8c" opacity="0.8" />
+            <rect x="14" y="17" width="5" height="4" fill="#ffb86c" />
+            <rect x="21" y="17" width="5" height="4" fill="#ffb86c" />
+            <rect x="15" y="18" width="3" height="2" fill="#8be9fd" />
+            <rect x="22" y="18" width="3" height="2" fill="#8be9fd" />
+            <rect x="19" y="18" width="2" height="1" fill="#6272a4" />
+            <polygon points="12,22 28,22 24,34 16,34" fill="#f8f8f2" opacity="0.95" />
+            <polygon points="15,24 25,24 23,32 17,32" fill="#d6d6ce" />
+            <rect x="19" y="21" width="2" height="2" fill="#e05f65" />
+            <rect x="13" y="33" width="14" height="6" fill="#6272a4" />
+          </svg>
+        </div>
+        <div>
+          <h1 class="name">Les Orchard</h1>
+          <a class="email" href="mailto:me@lmorchard.com">me@lmorchard.com</a>
+        </div>
+      </div>
+      <p class="bio">
+        Staff engineer, builder, and self-described serial enthusiast with 25+ years on the web.
+        Tinkering in the basement workshop with electronics, retro computers, local models, and static sites.
+      </p>
+      <nav class="social-links">
+        <a rel="me" href="https://blog.lmorchard.com">🧾 Blog</a>
+        <a rel="me" href="https://masto.hackers.town/@lmorchard">🐘 Fediverse</a>
+        <a rel="me" href="https://bsky.app/profile/lmorchard.com">🦋 Bluesky</a>
+        <a rel="me" href="https://github.com/lmorchard">🐙 GitHub</a>
+        <a rel="me" href="https://www.youtube.com/@LesOrchard">📺 YouTube</a>
+        <a rel="me" href="https://twitch.tv/lmorchard">🎮 Twitch</a>
+        <a href="/resume.html">📄 Résumé</a>
+      </nav>
+    </header>
+
+    {{ if .Bench.Status }}
+    <div class="bench-banner">
+      <span class="bench-label">On the bench</span>
+      <div class="bench-text">{{ .Bench.Status }}</div>
+    </div>
+    {{ end }}
+
+    <section class="outposts">
+      <div class="section-header">
+        <span class="section-title">Outposts &amp; Collections</span>
+        <span class="section-meta">Independent Nodes</span>
+      </div>
+      <div class="outposts-grid">
+        <a class="outpost-card" href="https://blog.lmorchard.com">
+          <div class="outpost-emblem emblem-blog">🧾</div>
+          <div>
+            <div class="outpost-domain">blog.lmorchard.com</div>
+            <div class="outpost-desc">Essays, weeknotes, project writeups, and blog engine archaeology.</div>
+          </div>
+        </a>
+        <a class="outpost-card" href="https://links.lmorchard.com">
+          <div class="outpost-emblem emblem-links">🗃️</div>
+          <div>
+            <div class="outpost-domain">links.lmorchard.com</div>
+            <div class="outpost-desc">Searchable static archive of 35,000+ bookmarks dating back to 2003.</div>
+          </div>
+        </a>
+        <a class="outpost-card" href="https://wishlist.lmorchard.com">
+          <div class="outpost-emblem emblem-wishlist">🎁</div>
+          <div>
+            <div class="outpost-domain">wishlist.lmorchard.com</div>
+            <div class="outpost-desc">Tools, components, retro books, and hardware wishlists.</div>
+          </div>
+        </a>
+        <a class="outpost-card" href="https://old-toots.lmorchard.com">
+          <div class="outpost-emblem emblem-toots">🦴</div>
+          <div>
+            <div class="outpost-domain">old-toots.lmorchard.com</div>
+            <div class="outpost-desc">Fossilized static archive of past Fediverse posts &amp; threads.</div>
+          </div>
+        </a>
+        <a class="outpost-card" href="http://bbs.decafbad.com:6510">
+          <div class="outpost-emblem emblem-bbs">📟</div>
+          <div>
+            <div class="outpost-domain">bbs.decafbad.com</div>
+            <div class="outpost-desc">Synchronet BBS running retro doors &amp; ANSI art (telnet &amp; web terminal).</div>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section class="vitality">
+      <div class="section-header">
+        <span class="section-title">Vitality Log</span>
+        <div class="section-meta">
+          <span>Rolling 7-day Digest</span>
+          <a class="feed-badge" href="/feed.xml">RSS Feed</a>
+        </div>
+      </div>
+
+      <div class="timeline">
+        {{ range .Vitality.Days }}
+        <article class="day-bucket" id="{{ .Date }}">
+          <div class="day-header">
+            <h2 class="day-title">{{ .Label }}</h2>
+            {{ if .Badge }}<span class="day-badge">{{ .Badge }}</span>{{ end }}
+          </div>
+          <ul class="day-entries">
+            {{ range .Entries }}
+            <li class="entry">
+              <div class="entry-meta">
+                <span class="source-label source-{{ .Type }}">{{ .SourceLabel }}</span>
+                {{ if .Summary }}<span>· {{ .Summary }}</span>{{ end }}
+                {{ if .Time }}<span>· {{ .Time }}</span>{{ end }}
+              </div>
+
+              {{ if eq .Type "blog" }}
+              <a class="blog-feature-card" href="{{ .URL }}">
+                {{ if .SVGThumb }}
+                <div class="media-thumb">{{ .SVGThumb | safeHTML }}</div>
+                {{ end }}
+                <div class="entry-main">
+                  <div class="entry-title">{{ .Title }}</div>
+                  {{ if .Excerpt }}<p class="entry-note">{{ .Excerpt }}</p>{{ end }}
+                </div>
+              </a>
+              {{ else if eq .Type "youtube" }}
+              <a class="youtube-row" href="{{ .URL }}">
+                {{ if .SVGThumb }}
+                <div class="yt-thumb-box">{{ .SVGThumb | safeHTML }}</div>
+                {{ end }}
+                <div class="yt-info">
+                  <span class="yt-title">{{ .Title }}</span>
+                  <span class="yt-channel">{{ .Channel }}</span>
+                </div>
+              </a>
+              {{ else }}
+                {{ if .ContentHTML }}
+                <div class="entry-main">{{ .ContentHTML | safeHTML }}</div>
+                {{ end }}
+
+                {{ if .Photos }}
+                <div class="photo-strip">
+                  {{ range .Photos }}
+                  <a class="photo-card" href="{{ .URL }}" title="{{ .Alt }}">
+                    {{ .SVG | safeHTML }}
+                  </a>
+                  {{ end }}
+                </div>
+                {{ end }}
+
+                {{ if .Items }}
+                <div class="item-group">
+                  {{ range .Items }}
+                  <div class="item-sublink">
+                    <a href="{{ .URL }}">{{ .Title }}</a>
+                    {{ range .Tags }}<span class="item-tag">#{{ . }}</span>{{ end }}
+                  </div>
+                  {{ end }}
+                  {{ if .MoreURL }}
+                  <a class="more-pill" href="{{ .MoreURL }}">{{ .MoreLabel }}</a>
+                  {{ end }}
+                </div>
+                {{ end }}
+              {{ end }}
+            </li>
+            {{ end }}
+          </ul>
+        </article>
+        {{ end }}
+      </div>
+    </section>
+
+    <div class="identity-box">
+      <div class="identity-item">
+        <span class="identity-label">Finger Protocol</span>
+        <span class="identity-val"><code>finger lmorchard@lmorchard.com</code> (<a href="/plan.txt">plan.txt</a>)</span>
+      </div>
+      <div class="identity-item">
+        <span class="identity-label">Cryptographic Identity</span>
+        <span class="identity-val"><a href="/pubkey.asc">PGP Key</a> · <a href="/.well-known/webfinger">Webfinger</a></span>
+      </div>
+      <div class="identity-item">
+        <span class="identity-label">Machine Feeds</span>
+        <span class="identity-val"><a href="/feed.xml">RSS Omnibus</a> · <a href="/index.json">Vitality JSON</a> · <a href="/subs.opml">OPML</a></span>
+      </div>
+    </div>
+
+    <footer class="colophon">
+      <div>Static site compiled with Go &middot; Flat files served by Caddy on aerostat02.</div>
+      <div>Source code: <a href="https://github.com/lmorchard/lmorchard.com">lmorchard/lmorchard.com</a> &middot; Data: <a href="/index.json">index.json</a></div>
+    </footer>
+  </div>
+
+  <script type="module">
+    const DEFAULTS = {
+      cell: 24,
+      lineWidth: 1,
+      tileCells: 64,
+      seed: null,
+    };
+
+    class MazeBackground {
+      constructor(options = {}) {
+        this.opts = { ...DEFAULTS, ...options };
+        this.seed = (Math.random() * 0xffffffff) | 0;
+      }
+
+      cellAt(col, row) {
+        let h = (Math.imul(col | 0, 0x1f1f1f1f) ^ Math.imul(row | 0, 0x27220a95)) ^ this.seed;
+        h = Math.imul(h ^ (h >>> 15), 0x2c1b3c6d);
+        h = Math.imul(h ^ (h >>> 12), 0x297a2d39);
+        h ^= h >>> 15;
+        return (h & 1) === 1;
+      }
+
+      resolveInk() {
+        const probe = document.createElement("div");
+        probe.style.color = "var(--pattern-ink)";
+        probe.style.display = "none";
+        document.documentElement.appendChild(probe);
+        const ink = getComputedStyle(probe).color;
+        probe.remove();
+        return ink;
+      }
+
+      buildTileUri(ink) {
+        const { cell, lineWidth, tileCells } = this.opts;
+        const px = tileCells * cell;
+        const d = [];
+        for (let row = 0; row < tileCells; row++) {
+          for (let col = 0; col < tileCells; col++) {
+            const x = col * cell;
+            const y = row * cell;
+            d.push(
+              this.cellAt(col, row)
+                ? `M${x} ${y}l${cell} ${cell}`
+                : `M${x} ${y + cell}l${cell} -${cell}`
+            );
+          }
+        }
+        const svg =
+          `<svg xmlns="http://www.w3.org/2000/svg" width="${px}" height="${px}">` +
+          `<path fill="none" stroke="${ink}" stroke-width="${lineWidth}" d="${d.join("")}"/>` +
+          `</svg>`;
+        return { uri: `data:image/svg+xml;utf8,${encodeURIComponent(svg)}`, px };
+      }
+
+      render() {
+        const ink = this.resolveInk();
+        const { uri, px } = this.buildTileUri(ink);
+        const root = document.documentElement;
+        root.style.setProperty("--maze-image", `url("${uri}")`);
+        root.style.setProperty("--maze-tile", `${px}px`);
+      }
+
+      install() {
+        this.render();
+        document.documentElement.classList.add("maze-ready");
+      }
+    }
+
+    const maze = new MazeBackground();
+    maze.install();
+  </script>
+</body>
+</html>
