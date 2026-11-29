@@ -25,8 +25,16 @@ type RawItem struct {
 	Title      string                 `json:"title"`
 	Summary    string                 `json:"summary"`
 	Tags       []string               `json:"tags"`
+	Media      []MediaItem            `json:"media"`
 	Metadata   map[string]interface{} `json:"metadata"`
 	RawPayload map[string]interface{} `json:"raw_payload"`
+}
+
+type MediaItem struct {
+	Type        string `json:"type"`
+	URL         string `json:"url"`
+	PreviewURL  string `json:"preview_url"`
+	Description string `json:"description"`
 }
 
 // Blog RSS Feed XML
@@ -150,10 +158,26 @@ func main() {
 		if !strings.HasPrefix(content, "<p>") {
 			content = fmt.Sprintf("<p>%s</p>", content)
 		}
+		var photos []models.PhotoItem
+		for _, m := range item.Media {
+			if m.Type == "image" && (m.URL != "" || m.PreviewURL != "") {
+				u := m.PreviewURL
+				if u == "" {
+					u = m.URL
+				}
+				photos = append(photos, models.PhotoItem{
+					URL: m.URL,
+					Alt: m.Description,
+					SVG: fmt.Sprintf("<img class=\"photo-thumb\" src=\"%s\" alt=\"%s\" loading=\"lazy\" />", u, m.Description),
+				})
+			}
+		}
+
 		mastodonByDay[dateStr] = append(mastodonByDay[dateStr], models.SocialItem{
 			ContentHTML: content,
 			URL:         item.URL,
 			Time:        t.Format("15:04 UTC"),
+			Photos:      photos,
 		})
 	}
 	for dateStr, posts := range mastodonByDay {
@@ -226,11 +250,17 @@ func main() {
 			podcastURL = fmt.Sprintf("https://pocketcasts.com/podcast/%s", podcastUUID)
 		}
 
+		// Sanitize private/subscription episode URLs (Patreon, SupportingCast, signed media URLs)
+		episodeURL := item.URL
+		if isPrivatePodcastURL(episodeURL) {
+			episodeURL = ""
+		}
+
 		podcastsByDay[dateStr] = append(podcastsByDay[dateStr], models.PodcastItem{
 			PodcastTitle: podcastTitle,
 			PodcastURL:   podcastURL,
 			EpisodeTitle: item.Title,
-			EpisodeURL:   item.URL,
+			EpisodeURL:   episodeURL,
 			Time:         t.Format("15:04 UTC"),
 			DurationMin:  int(durationSec) / 60,
 		})
@@ -311,13 +341,29 @@ func fetchExhaust(days int) (map[string][]RawItem, error) {
 	}
 	return res, nil
 }
-
 type BlogItem struct {
 	Title    string
 	URL      string
 	Date     time.Time
 	Excerpt  string
 	SVGThumb string
+}
+
+func isPrivatePodcastURL(rawURL string) bool {
+	low := strings.ToLower(rawURL)
+	privatePatterns := []string{
+		"supportingcast.fm",
+		"patreon.com",
+		"patreonusercontent.com",
+		"acast.com/private",
+		"supercast.com",
+	}
+	for _, p := range privatePatterns {
+		if strings.Contains(low, p) {
+			return true
+		}
+	}
+	return false
 }
 
 func fetchBlogPosts(rssURL string, cutoff time.Time) ([]BlogItem, error) {

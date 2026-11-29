@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T01:03:43Z",
+  "updated_at": "2026-11-29T01:11:10Z",
   "days": [
     {
       "date": "2026-11-28",
@@ -84,7 +84,7 @@
               "podcast_title": "CORE",
               "podcast_url": "https://pocketcasts.com/podcast/1baeadf0-9787-013b-f33c-0acc26574db2",
               "episode_title": "CORE 547: Skunk Ape Yacht Club",
-              "episode_url": "https://www.patreon.com/api/rss/u/r1yxAhQRzx5M_8nZkMt_xilwY0QGKvbk/e/176587895.mp3?sig=em6vZDu9fjfY2jElsXGjQcwQdLGZv_3VxTi6QjHcqVU%3D",
+              "episode_url": "",
               "time": "03:03 UTC",
               "duration_min": 245
             }
@@ -170,7 +170,7 @@
               "podcast_title": "The Retro Hour VIP Episodes",
               "podcast_url": "https://pocketcasts.com/podcast/f025c170-ae7d-013b-f3af-0acc26574db2",
               "episode_title": "Spectrum Next Racing Games, Enhanced Amiga Classics and SNES Online - The Retro Hour EP562",
-              "episode_url": "https://www.patreon.com/api/rss/u/psLdAeoJP315F2hp1blAnfvpVSB6_eFQ/e/176566011.mp3?sig=kXdmmqdT6L9GCfuhaLHwBmPHYmQUqO2xvSN5-VTNXVM%3D",
+              "episode_url": "",
               "time": "20:42 UTC",
               "duration_min": 70
             },
@@ -214,7 +214,14 @@
             {
               "content_html": "\u003cp\u003eAlso: more fire\u003c/p\u003e",
               "url": "https://masto.hackers.town/@lmorchard/117685296407085232",
-              "time": "23:18 UTC"
+              "time": "23:18 UTC",
+              "photos": [
+                {
+                  "url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/685/296/262/792/378/original/98d61552c718d850.jpg",
+                  "alt": "A fire pit with burning logs and smoke on a stone patio, with a metal cover propped open.",
+                  "svg": "\u003cimg class=\"photo-thumb\" src=\"https://cdn.masto.host/mastohackerstown/media_attachments/files/117/685/296/262/792/378/small/98d61552c718d850.jpg\" alt=\"A fire pit with burning logs and smoke on a stone patio, with a metal cover propped open.\" loading=\"lazy\" /\u003e"
+                }
+              ]
             },
             {
               "content_html": "\u003cp\u003ePreviously, we'll see how it goes this time https://masto.hackers.town/@lmorchard/115623621673211286\u003c/p\u003e",
@@ -224,7 +231,24 @@
             {
               "content_html": "\u003cp\u003eThe annual grill turkey roast begins. Later than I'd like after a comedy of errors, but heat is applied to bird now. I look bewildered\u003c/p\u003e",
               "url": "https://masto.hackers.town/@lmorchard/117685189521804670",
-              "time": "22:51 UTC"
+              "time": "22:51 UTC",
+              "photos": [
+                {
+                  "url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/685/189/370/719/972/original/945603021c4b2bbf.jpg",
+                  "alt": "A whole raw turkey in a foil pan on a charcoal grill, ready for smoking or cooking.",
+                  "svg": "\u003cimg class=\"photo-thumb\" src=\"https://cdn.masto.host/mastohackerstown/media_attachments/files/117/685/189/370/719/972/small/945603021c4b2bbf.jpg\" alt=\"A whole raw turkey in a foil pan on a charcoal grill, ready for smoking or cooking.\" loading=\"lazy\" /\u003e"
+                },
+                {
+                  "url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/685/189/357/291/565/original/fa3e98b13ffa14d9.jpg",
+                  "alt": "An overhead shot of a black Weber kettle grill with a built-in thermometer, surrounded by green foliage and fallen leaves.",
+                  "svg": "\u003cimg class=\"photo-thumb\" src=\"https://cdn.masto.host/mastohackerstown/media_attachments/files/117/685/189/357/291/565/small/fa3e98b13ffa14d9.jpg\" alt=\"An overhead shot of a black Weber kettle grill with a built-in thermometer, surrounded by green foliage and fallen leaves.\" loading=\"lazy\" /\u003e"
+                },
+                {
+                  "url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/685/189/351/238/211/original/0a917c1a642028fd.jpg",
+                  "alt": "A man in glasses and a \"Trust Da\" Star Trek shirt takes a selfie with a black grill and a wooden fence in the background.",
+                  "svg": "\u003cimg class=\"photo-thumb\" src=\"https://cdn.masto.host/mastohackerstown/media_attachments/files/117/685/189/351/238/211/small/0a917c1a642028fd.jpg\" alt=\"A man in glasses and a \"Trust Da\" Star Trek shirt takes a selfie with a black grill and a wooden fence in the background.\" loading=\"lazy\" /\u003e"
+                }
+              ]
             }
           ]
         },
@@ -310,7 +334,14 @@
             {
               "content_html": "\u003cp\u003eBro what even is this show?\u003c/p\u003e",
               "url": "https://masto.hackers.town/@lmorchard/117675496921833591",
-              "time": "05:46 UTC"
+              "time": "05:46 UTC",
+              "photos": [
+                {
+                  "url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/675/496/754/705/626/original/a789e86304cfbccb.jpg",
+                  "alt": "A TV screen shows an anime scene with text: \"MY FIRST SEXY EXPERIENCE\" and \"You stripped for the dog?!\". An open book displays a cartoon of a woman in a bikini, and a white dog looks at it.",
+                  "svg": "\u003cimg class=\"photo-thumb\" src=\"https://cdn.masto.host/mastohackerstown/media_attachments/files/117/675/496/754/705/626/small/a789e86304cfbccb.jpg\" alt=\"A TV screen shows an anime scene with text: \"MY FIRST SEXY EXPERIENCE\" and \"You stripped for the dog?!\". An open book displays a cartoon of a woman in a bikini, and a white dog looks at it.\" loading=\"lazy\" /\u003e"
+                }
+              ]
             }
           ]
         },
@@ -370,7 +401,7 @@
               "podcast_title": "The Vergecast: Ad-Free Edition",
               "podcast_url": "https://pocketcasts.com/podcast/8b0b13e0-8c29-013e-2d25-0ee3c75e9209",
               "episode_title": "Big Tech is ready to spend even bigger to win in 2028",
-              "episode_url": "https://verge.supportingcast.fm/content/eyJ0IjoicyIsImMiOiIyMzM5NDc1OCIsInUiOiIyNjE4MjQ3IiwiZCI6IjE3OTU2MDA4NDUiLCJrIjoxMDQ5MX18ZjRjZWQ5YzMyNDgxMjE0MmFjNDhkOWU5YjVjOTAxMTY3Y2VjN2QyN2ZmY2MzZTAxYzQ0ODM4MWY1MWZlZmUyZQ.mp3",
+              "episode_url": "",
               "time": "10:00 UTC",
               "duration_min": 34
             },
@@ -434,7 +465,19 @@
             {
               "content_html": "\u003cp\u003e\u003c/p\u003e",
               "url": "https://masto.hackers.town/users/lmorchard/statuses/117673456639265079/activity",
-              "time": "21:07 UTC"
+              "time": "21:07 UTC",
+              "photos": [
+                {
+                  "url": "https://cdn.masto.host/mastohackerstown/cache/media_attachments/files/117/672/619/772/215/530/original/0ab5621289ee2a17.png",
+                  "alt": "Excreta Explorer\n\nInfographic in ACARS Drama's dark green radar-screen style, titled \"ACARS Drama: Excreta Explorer – How likely am I to be excreted upon?\" It is based on 1.77 million scanned ACARS messages, with 1,964 excreta reports from Feb 2025 to Nov 2026, 613 of them tied to a specific seat.\n\nOn the left is a generic top-down seat map of a single-aisle aircraft with 40 rows of six seats, labelled Premium/First for rows 1 to 6 and Economy after that. Each seat is coloured by how often it shows up in reports compared with the average seat. The scale runs Bone dry, Mostly dry, Damp, Splash zone and Hazmat.\n\nThe worst seat is 25C at 3.7 times the average, followed by 1D, 25A, 1F, 2D and 8A. Window seats come in at 1.12 times the average, aisle at 1.08 and middle at 0.79, \"statistically the driest seat on board.\" Rows 1 to 6 run hottest at 1.28 times.\n\nMost reports involve vomit (1,303), then unspecified biohazard (438), poop (191) and urine (159). Of the reports with no seat number, 339 happened in or around a lav, captioned \"The lavatory remains undefeated.\"\n\nThe image includes three real de-identified crew messages, such as a request for cleaners due to faeces on the carpet \"from row 22 to rear. Nice.\" Footer reads acarsdrama.com, 24 Nov 2026.",
+                  "svg": "\u003cimg class=\"photo-thumb\" src=\"https://cdn.masto.host/mastohackerstown/cache/media_attachments/files/117/672/619/772/215/530/small/0ab5621289ee2a17.png\" alt=\"Excreta Explorer\n\nInfographic in ACARS Drama's dark green radar-screen style, titled \"ACARS Drama: Excreta Explorer – How likely am I to be excreted upon?\" It is based on 1.77 million scanned ACARS messages, with 1,964 excreta reports from Feb 2025 to Nov 2026, 613 of them tied to a specific seat.\n\nOn the left is a generic top-down seat map of a single-aisle aircraft with 40 rows of six seats, labelled Premium/First for rows 1 to 6 and Economy after that. Each seat is coloured by how often it shows up in reports compared with the average seat. The scale runs Bone dry, Mostly dry, Damp, Splash zone and Hazmat.\n\nThe worst seat is 25C at 3.7 times the average, followed by 1D, 25A, 1F, 2D and 8A. Window seats come in at 1.12 times the average, aisle at 1.08 and middle at 0.79, \"statistically the driest seat on board.\" Rows 1 to 6 run hottest at 1.28 times.\n\nMost reports involve vomit (1,303), then unspecified biohazard (438), poop (191) and urine (159). Of the reports with no seat number, 339 happened in or around a lav, captioned \"The lavatory remains undefeated.\"\n\nThe image includes three real de-identified crew messages, such as a request for cleaners due to faeces on the carpet \"from row 22 to rear. Nice.\" Footer reads acarsdrama.com, 24 Nov 2026.\" loading=\"lazy\" /\u003e"
+                },
+                {
+                  "url": "https://cdn.masto.host/mastohackerstown/cache/media_attachments/files/117/672/620/036/665/905/original/0c2708ad92427228.png",
+                  "alt": "Anger Map\n\nInfographic in ACARS Drama's dark green radar-screen style, titled \"ACARS Drama: Anger Map – Hotspots for bad pax behavior, fights and rudeness.\" It is based on 1.77 million scanned ACARS messages, with 1,290 bad passenger reports from Mar 2025 to Nov 2026, 527 of them tied to a specific seat.\n\nOn the left is a generic top-down seat map of a single-aisle aircraft with 40 rows of six seats, labelled Premium/First for rows 1 to 6 and Economy after that. Each seat is coloured by how often it shows up in reports compared with the average seat. The scale runs Zen, Grumbly, Huffy, Redcoat requested and Meet us at the gate.\n\nThe worst seat is 1A at 5.1 times the average, followed by 15D, 3D, 36C, 15F and 2D. The front rows glow red and amber. Aisle seats come in at 1.26 times the average, window at 1.00 and middle at 0.74, \"too squished to start anything.\" Rows 1 to 6 are the hottest zone at 1.6 times, \"closer to the crew, closer to the drinks.\"\n\nReport types are disruptive or non-compliant (929), verbal abuse and rudeness (286), intoxicated (172) and physical fights or assaults (87). 43% of reports asked for law enforcement to meet the aircraft.\n\nThe image includes three real de-identified crew messages, such as \"Pax in 5D reported that pax in 5C punched him.\" Footer reads acarsdrama.com, 24 Nov 2026.",
+                  "svg": "\u003cimg class=\"photo-thumb\" src=\"https://cdn.masto.host/mastohackerstown/cache/media_attachments/files/117/672/620/036/665/905/small/0c2708ad92427228.png\" alt=\"Anger Map\n\nInfographic in ACARS Drama's dark green radar-screen style, titled \"ACARS Drama: Anger Map – Hotspots for bad pax behavior, fights and rudeness.\" It is based on 1.77 million scanned ACARS messages, with 1,290 bad passenger reports from Mar 2025 to Nov 2026, 527 of them tied to a specific seat.\n\nOn the left is a generic top-down seat map of a single-aisle aircraft with 40 rows of six seats, labelled Premium/First for rows 1 to 6 and Economy after that. Each seat is coloured by how often it shows up in reports compared with the average seat. The scale runs Zen, Grumbly, Huffy, Redcoat requested and Meet us at the gate.\n\nThe worst seat is 1A at 5.1 times the average, followed by 15D, 3D, 36C, 15F and 2D. The front rows glow red and amber. Aisle seats come in at 1.26 times the average, window at 1.00 and middle at 0.74, \"too squished to start anything.\" Rows 1 to 6 are the hottest zone at 1.6 times, \"closer to the crew, closer to the drinks.\"\n\nReport types are disruptive or non-compliant (929), verbal abuse and rudeness (286), intoxicated (172) and physical fights or assaults (87). 43% of reports asked for law enforcement to meet the aircraft.\n\nThe image includes three real de-identified crew messages, such as \"Pax in 5D reported that pax in 5C punched him.\" Footer reads acarsdrama.com, 24 Nov 2026.\" loading=\"lazy\" /\u003e"
+                }
+              ]
             },
             {
               "content_html": "\u003cp\u003eSometimes I wonder if I should pipe my weeknotes-style blog posts into an email newsletter, if folks would like to read that? All the cool kids are doing it.\n\nBut also, maybe folks wouldn't care to read that, because I'm not one of the cool kids. I dunno, it's all flailing into the void anyway :blobSmileSweating: \n\nhttps://blog.lmorchard.com/tag/weeknotes/\u003c/p\u003e",
@@ -444,7 +487,14 @@
             {
               "content_html": "\u003cp\u003eSo I'm back on Zephras Isle with my hunter in WoW Forever. Turns out the foxes? They're not really cute little critters.\u003c/p\u003e",
               "url": "https://masto.hackers.town/@lmorchard/117669790518240206",
-              "time": "05:35 UTC"
+              "time": "05:35 UTC",
+              "photos": [
+                {
+                  "url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/669/790/343/779/849/original/5cf1cfbcfd714d71.png",
+                  "alt": "A character named Portia Labiata, a blue-skinned, pink-haired female, stands next to her pet \"Fox,\" a bat-like creature, in a grassy field.",
+                  "svg": "\u003cimg class=\"photo-thumb\" src=\"https://cdn.masto.host/mastohackerstown/media_attachments/files/117/669/790/343/779/849/small/5cf1cfbcfd714d71.png\" alt=\"A character named Portia Labiata, a blue-skinned, pink-haired female, stands next to her pet \"Fox,\" a bat-like creature, in a grassy field.\" loading=\"lazy\" /\u003e"
+                }
+              ]
             },
             {
               "content_html": "\u003cp\u003e@siege this is the move, yes\u003c/p\u003e",
@@ -469,7 +519,7 @@
               "podcast_title": "The Vergecast: Ad-Free Edition",
               "podcast_url": "https://pocketcasts.com/podcast/8b0b13e0-8c29-013e-2d25-0ee3c75e9209",
               "episode_title": "Jensen Huang is Donald Trump’s Special Boy",
-              "episode_url": "https://verge.supportingcast.fm/content/eyJ0IjoicyIsImMiOiIyMzM4NTIzMyIsInUiOiIyNjE4MjQ3IiwiZCI6IjE3OTU1NTA3MjkiLCJrIjoxMDQ5MX18NzNhYjk2YzQyNTQwNmNlNjUwOTA1Y2M3MGM5MWM5MWJkMzE4Y2JjODJmNmZmNGJkMmQ2ODZiNGVlMWE0NjkzNQ.mp3",
+              "episode_url": "",
               "time": "20:00 UTC",
               "duration_min": 31
             },
@@ -589,7 +639,7 @@
               "podcast_title": "The Vergecast: Ad-Free Edition",
               "podcast_url": "https://pocketcasts.com/podcast/8b0b13e0-8c29-013e-2d25-0ee3c75e9209",
               "episode_title": "Mike Schur has five minutes to get your attention",
-              "episode_url": "https://verge.supportingcast.fm/content/eyJ0IjoicyIsImMiOiIyMzM2ODU4MSIsInUiOiIyNjE4MjQ3IiwiZCI6IjE3OTU0NDYwNDciLCJrIjoxMDQ5MX18ZjhlYzYzYzkzNDVkMDg1NGQ4MGVkNGZkZWJmNjQ5NjliZmI1MTA1MDNlYmI1YzY5Y2Q3ZjYxYzQ5MWZkNmRhZA.mp3",
+              "episode_url": "",
               "time": "14:56 UTC",
               "duration_min": 38
             },
@@ -597,7 +647,7 @@
               "podcast_title": "Decoder: Ad-Free Edition",
               "podcast_url": "https://pocketcasts.com/podcast/a8a92810-8c29-013e-55da-025671e558a9",
               "episode_title": "How one router caused the worst ground stop since 9/11",
-              "episode_url": "https://verge.supportingcast.fm/content/eyJ0IjoicyIsImMiOiIyMzM2NjY4OSIsInUiOiIyNjE4MjQ3IiwiZCI6IjE3OTU0MjgxODAiLCJrIjoxMDQ5MX18ZDU1ZmY2ZmQ3YjY3NDBiNjE5OTQ1MmM5MTNmOGM0MTlkYzVlZDJiNjBlMGNkOTllMWFkMzBlNTM2ZmIyMmQxNw.mp3",
+              "episode_url": "",
               "time": "10:00 UTC",
               "duration_min": 41
             },
@@ -682,7 +732,7 @@
               "podcast_title": "Version History: Ad-Free Edition",
               "podcast_url": "https://pocketcasts.com/podcast/be6ed180-8c29-013e-232d-0affe4cc5571",
               "episode_title": "Tamagotchi: 30 beeping years",
-              "episode_url": "https://verge.supportingcast.fm/content/eyJ0IjoicyIsImMiOiIyMzM1ODMyMiIsInUiOiIyNjE4MjQ3IiwiZCI6IjE3OTUzNTI0NTEiLCJrIjoxMDQ5MX18NmU5YmUyZTM0MDExNTRkZGZlMzI1N2IyYzEyMjc4Y2Y0M2E1NjI0ZjA0MjE4NDAxNjQwYzhiOTNiNTdhM2VhMg.mp3",
+              "episode_url": "",
               "time": "13:00 UTC",
               "duration_min": 63
             }
@@ -754,7 +804,14 @@
             {
               "content_html": "\u003cp\u003eMinnaloushe has discovered the furnace vents #cats #caturday\u003c/p\u003e",
               "url": "https://masto.hackers.town/@lmorchard/117655759789901430",
-              "time": "18:07 UTC"
+              "time": "18:07 UTC",
+              "photos": [
+                {
+                  "url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/655/759/484/921/131/original/160313b316531ba3.jpg",
+                  "alt": "A black cat sits upright on a metal vent, its body hunched over. It wears a patterned collar with a heart-shaped tag.",
+                  "svg": "\u003cimg class=\"photo-thumb\" src=\"https://cdn.masto.host/mastohackerstown/media_attachments/files/117/655/759/484/921/131/small/160313b316531ba3.jpg\" alt=\"A black cat sits upright on a metal vent, its body hunched over. It wears a patterned collar with a heart-shaped tag.\" loading=\"lazy\" /\u003e"
+                }
+              ]
             },
             {
               "content_html": "\u003cp\u003eAll hail the squirrel \n\nhttps://www.tiktok.com/t/ZPN2cS2RJ/\u003c/p\u003e",
@@ -829,7 +886,14 @@
             {
               "content_html": "\u003cp\u003eThis is dumb. But, I suddenly very very much want a USB CB Radio microphone to use for meetings at work. Why, brain? https://www.amazon.com/HYSHIKRA-Programmable-Without-Speaker-Function/dp/B0D9LRC6HH\u003c/p\u003e",
               "url": "https://masto.hackers.town/@lmorchard/117650574361292852",
-              "time": "20:08 UTC"
+              "time": "20:08 UTC",
+              "photos": [
+                {
+                  "url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/650/577/451/215/663/original/0641fc1c36dd0cb8.png",
+                  "alt": "Photo of a USB-A Microphone, Mic PTT and Four Programmable Key for American Truck Simulator, PC, Laptop, PC Game w/Microphone Holder and Programming Software (with Speaker Version)",
+                  "svg": "\u003cimg class=\"photo-thumb\" src=\"https://cdn.masto.host/mastohackerstown/media_attachments/files/117/650/577/451/215/663/small/0641fc1c36dd0cb8.png\" alt=\"Photo of a USB-A Microphone, Mic PTT and Four Programmable Key for American Truck Simulator, PC, Laptop, PC Game w/Microphone Holder and Programming Software (with Speaker Version)\" loading=\"lazy\" /\u003e"
+                }
+              ]
             }
           ]
         },
@@ -873,7 +937,7 @@
               "podcast_title": "The Vergecast: Ad-Free Edition",
               "podcast_url": "https://pocketcasts.com/podcast/8b0b13e0-8c29-013e-2d25-0ee3c75e9209",
               "episode_title": "The week everything fell apart",
-              "episode_url": "https://verge.supportingcast.fm/content/eyJ0IjoicyIsImMiOiIyMzMyNDUyNyIsInUiOiIyNjE4MjQ3IiwiZCI6IjE3OTUxNjg5MjciLCJrIjoxMDQ5MX18Y2EyZTc1OWZjZDllNDEyZGQwOTNmMDE4M2QwM2E3ZTEyMDA3NTg3N2JmOGZlZGI0M2UyZWQ3MjY3ZjA2ZjQwYw.mp3",
+              "episode_url": "",
               "time": "10:00 UTC",
               "duration_min": 96
             },
@@ -881,7 +945,7 @@
               "podcast_title": "CORE",
               "podcast_url": "https://pocketcasts.com/podcast/1baeadf0-9787-013b-f33c-0acc26574db2",
               "episode_title": "CORE 546: Grand Theft Awardshow",
-              "episode_url": "https://www.patreon.com/api/rss/u/r1yxAhQRzx5M_8nZkMt_xilwY0QGKvbk/e/175840665.mp3?sig=6xB6KOJ9IyO6Go0FC9oxqBxRJMZv4iD-r71konxHCVY%3D",
+              "episode_url": "",
               "time": "00:11 UTC",
               "duration_min": 288
             }
@@ -972,8 +1036,8 @@
         {
           "type": "github",
           "source_label": "🐙 GitHub",
-          "summary": "95 contribution(s)",
-          "content_html": "Active on lmorchard/decafclaw (95 events/issues/PRs).",
+          "summary": "91 contribution(s)",
+          "content_html": "Active on lmorchard/decafclaw (91 events/issues/PRs).",
           "url": "https://github.com/lmorchard/decafclaw"
         },
         {
@@ -985,7 +1049,7 @@
               "podcast_title": "The Vergecast: Ad-Free Edition",
               "podcast_url": "https://pocketcasts.com/podcast/8b0b13e0-8c29-013e-2d25-0ee3c75e9209",
               "episode_title": "The gaming business after GTA VI",
-              "episode_url": "https://verge.supportingcast.fm/content/eyJ0IjoicyIsImMiOiIyMzMxNDA3MiIsInUiOiIyNjE4MjQ3IiwiZCI6IjE3OTUxMDE2MjYiLCJrIjoxMDQ5MX18YTZhMWRmZWI5MTI0MmJmNWZkNjZmZDBlM2NmZWE3OTIxNjc4NTA2MmE3M2NlZjY5Y2MwNjk4ZWY3Nzg1OWMzZA.mp3",
+              "episode_url": "",
               "time": "15:14 UTC",
               "duration_min": 40
             },

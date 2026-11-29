@@ -141,6 +141,18 @@
       margin-bottom: 22px;
     }
 
+    .bio a {
+      color: var(--accent-cyan);
+      text-decoration: underline;
+      text-decoration-color: rgba(139, 233, 253, 0.4);
+      text-underline-offset: 2px;
+      transition: color 0.15s, text-decoration-color 0.15s;
+    }
+    .bio a:hover {
+      color: var(--accent-hover);
+      text-decoration-color: var(--accent-hover);
+    }
+
     .social-links {
       display: flex;
       flex-wrap: wrap;
@@ -617,10 +629,18 @@
     .item-tag {
       font-family: var(--mono);
       font-size: 11px;
-      color: var(--text-faint);
+      color: var(--text-muted);
       background: var(--tag-bg);
+      border: 1px solid var(--border);
       padding: 1px 6px;
       border-radius: 3px;
+      text-decoration: none !important;
+      display: inline-block;
+      transition: color 0.15s, border-color 0.15s;
+    }
+    .item-tag:hover {
+      color: var(--accent-cyan) !important;
+      border-color: var(--accent-cyan);
     }
 
     .more-pill {
@@ -725,8 +745,8 @@
         </div>
       </div>
       <p class="bio">
-        Staff engineer, builder, and self-described serial enthusiast with 25+ years on the web.
-        Tinkering in the basement workshop with electronics, retro computers, local models, and static sites.
+        Staff engineer, builder, and <a href="https://blog.lmorchard.com/2006/05/26/confessions-of-a-serial-enthusiast/">serial enthusiast</a> with 25+ years on the web.
+        Tinkering in the basement workshop with <a href="https://blog.lmorchard.com/tag/electronics/">electronics</a>, <a href="https://blog.lmorchard.com/tag/retrocomputing/">retro computers</a>, <a href="https://blog.lmorchard.com/tag/ai/">local models</a>, and <a href="https://blog.lmorchard.com/2026/11/17/twenty-four-years-of-blog-engines/">static sites</a>.
       </p>
       <nav class="social-links">
         <a rel="me" href="https://blog.lmorchard.com">🧾 Blog</a>
@@ -846,7 +866,11 @@
                     <span class="podcast-show-link">{{ .PodcastTitle }}</span>
                     {{ end }}
                     <span>—</span>
+                    {{ if .EpisodeURL }}
                     <a class="podcast-episode-link" href="{{ .EpisodeURL }}">{{ .EpisodeTitle }}</a>
+                    {{ else }}
+                    <span class="entry-title">{{ .EpisodeTitle }}</span>
+                    {{ end }}
                     {{ if .DurationMin }}<span class="podcast-duration">({{ .DurationMin }} min)</span>{{ end }}
                   </div>
                   {{ end }}
@@ -860,6 +884,15 @@
                   {{ range .Posts }}
                   <div class="social-post-item">
                     {{ .ContentHTML | safeHTML }}
+                    {{ if .Photos }}
+                    <div class="photo-strip">
+                      {{ range .Photos }}
+                      <a class="photo-card" href="{{ .URL }}" title="{{ .Alt }}" target="_blank" rel="noopener">
+                        {{ .SVG | safeHTML }}
+                      </a>
+                      {{ end }}
+                    </div>
+                    {{ end }}
                     <div class="social-post-meta">
                       <a href="{{ .URL }}">{{ .Time }} ↗</a>
                     </div>
@@ -889,7 +922,7 @@
                   {{ range .Items }}
                   <div class="item-sublink">
                     <a href="{{ .URL }}">{{ .Title }}</a>
-                    {{ range .Tags }}<span class="item-tag">#{{ . }}</span>{{ end }}
+                    {{ range .Tags }}<a class="item-tag" href="https://links.lmorchard.com/tags/{{ . }}/">#{{ . }}</a>{{ end }}
                   </div>
                   {{ end }}
                   {{ if .MoreURL }}
