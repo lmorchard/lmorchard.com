@@ -7,7 +7,7 @@ type BenchStatus struct {
 }
 
 type VitalityStore struct {
-	UpdatedAt string     `json:"updated_at"`
+	UpdatedAt string      `json:"updated_at"`
 	Days      []DayBucket `json:"days"`
 }
 
@@ -30,6 +30,8 @@ type Entry struct {
 	Channel     string         `json:"channel,omitempty"`
 	SVGThumb    string         `json:"svg_thumb,omitempty"`
 	Items       []BookmarkItem `json:"items,omitempty"`
+	Podcasts    []PodcastItem  `json:"podcasts,omitempty"`
+	Posts       []SocialItem   `json:"posts,omitempty"`
 	Photos      []PhotoItem    `json:"photos,omitempty"`
 	MoreURL     string         `json:"more_url,omitempty"`
 	MoreLabel   string         `json:"more_label,omitempty"`
@@ -39,6 +41,22 @@ type BookmarkItem struct {
 	Title string   `json:"title"`
 	URL   string   `json:"url"`
 	Tags  []string `json:"tags,omitempty"`
+}
+
+type PodcastItem struct {
+	PodcastTitle string `json:"podcast_title"`
+	PodcastURL   string `json:"podcast_url,omitempty"`
+	EpisodeTitle string `json:"episode_title"`
+	EpisodeURL   string `json:"episode_url"`
+	Time         string `json:"time,omitempty"`
+	DurationMin  int    `json:"duration_min,omitempty"`
+}
+
+type SocialItem struct {
+	ContentHTML string      `json:"content_html"`
+	URL         string      `json:"url"`
+	Time        string      `json:"time,omitempty"`
+	Photos      []PhotoItem `json:"photos,omitempty"`
 }
 
 type PhotoItem struct {

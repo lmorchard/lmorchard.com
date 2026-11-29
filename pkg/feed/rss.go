@@ -107,6 +107,32 @@ func GenerateVitalityRSS(baseURL string, store models.VitalityStore, bench model
 				}
 				sb.WriteString("</ul>\n")
 			}
+
+			if len(entry.Podcasts) > 0 {
+				sb.WriteString("<ul>\n")
+				for _, pod := range entry.Podcasts {
+					sb.WriteString("<li>")
+					if pod.PodcastURL != "" {
+						sb.WriteString(fmt.Sprintf("<strong><a href=\"%s\">%s</a></strong>: ", pod.PodcastURL, pod.PodcastTitle))
+					} else {
+						sb.WriteString(fmt.Sprintf("<strong>%s</strong>: ", pod.PodcastTitle))
+					}
+					sb.WriteString(fmt.Sprintf("<a href=\"%s\">%s</a>", pod.EpisodeURL, pod.EpisodeTitle))
+					if pod.DurationMin > 0 {
+						sb.WriteString(fmt.Sprintf(" (%d min)", pod.DurationMin))
+					}
+					sb.WriteString("</li>\n")
+				}
+				sb.WriteString("</ul>\n")
+			}
+
+			if len(entry.Posts) > 0 {
+				sb.WriteString("<ul>\n")
+				for _, p := range entry.Posts {
+					sb.WriteString(fmt.Sprintf("<li>%s (<a href=\"%s\">toot</a>)</li>\n", p.ContentHTML, p.URL))
+				}
+				sb.WriteString("</ul>\n")
+			}
 		}
 
 		feed.Channel.Items = append(feed.Channel.Items, RSSItem{

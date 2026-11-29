@@ -1,9 +1,12 @@
-.PHONY: all build clean run test deploy
+.PHONY: all build clean run test deploy ingest
 
 # Output directory
 OUT_DIR ?= dist
 
 all: build
+
+ingest:
+	go run ./cmd/ingest-vitality -days 10
 
 build:
 	go run ./cmd/site-builder -out-dir $(OUT_DIR)

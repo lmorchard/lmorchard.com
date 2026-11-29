@@ -1,86 +1,386 @@
 {
-  "updated_at": "2026-11-28T22:30:00Z",
+  "updated_at": "2026-11-29T01:03:43Z",
   "days": [
     {
       "date": "2026-11-28",
       "label": "November 28, 2026",
-      "badge": "Today",
+      "badge": "Yesterday",
       "entries": [
         {
           "type": "links",
           "source_label": "🔗 Linkding",
-          "summary": "4 bookmarks",
+          "summary": "7 bookmark(s)",
           "items": [
             {
-              "title": "EspoTek Labrador: $29 USB oscilloscope and signal generator",
-              "url": "https://espotek.com/labrador/",
-              "tags": ["electronics", "tools"]
+              "title": "Wavepal · The personal CRM for friends and family",
+              "url": "https://wavepal.app/?utm_source=wavepal\u0026utm_medium=email\u0026utm_campaign=wavepal-is-open-with-a-discount",
+              "tags": [
+                "crm",
+                "friends",
+                "social",
+                "tools",
+                "wavepal"
+              ]
             },
             {
-              "title": "prusa3d/Prusa-Firmware-ESP32-Cam: Camera firmware for Prusa Connect",
+              "title": "BNC Female Connector 20-Pack BNC Chassis Panel Mount Socket Adapter Jack | BNC Nut Solder Type BNC Adapter for Monitor Equipment RG58 RG59 RG6 RF Coaxial Cable Welding Machine",
+              "url": "https://www.amazon.com/dp/B07DGV6482",
+              "tags": [
+                "amazon",
+                "wishlist"
+              ]
+            },
+            {
+              "title": "prusa3d/Prusa-Firmware-ESP32-Cam: Firmware for ESP32 Cam modules to be used in Prusa Connect",
               "url": "https://github.com/prusa3d/Prusa-Firmware-ESP32-Cam",
-              "tags": ["3dprinting", "esp32"]
-            },
-            {
-              "title": "earthtojake/text-to-cad: Design physical products with AI",
-              "url": "https://github.com/earthtojake/text-to-cad",
-              "tags": ["kicad", "llms"]
+              "tags": [
+                "3dprnting",
+                "camera",
+                "esp32",
+                "prusa"
+              ]
             }
           ],
           "more_url": "https://links.lmorchard.com/archive/2026/11/",
-          "more_label": "+ 1 more on links.lmorchard.com →"
+          "more_label": "+ 4 more on links.lmorchard.com →"
         },
         {
           "type": "github",
           "source_label": "🐙 GitHub",
-          "summary": "2 issues",
-          "content_html": "Filed issues on <a class=\"entry-title\" href=\"https://github.com/lmorchard/decafclaw\">decafclaw</a> exploring scavenger compute offload for OpenCode and mobile sidebar gestures."
+          "summary": "1 contribution(s)",
+          "content_html": "Active on lmorchard/decafclaw (1 events/issues/PRs).",
+          "url": "https://github.com/lmorchard/decafclaw/issues/2033"
+        },
+        {
+          "type": "podcast",
+          "source_label": "🎧 Pocket Casts",
+          "summary": "4 episode(s)",
+          "podcasts": [
+            {
+              "podcast_title": "NPR News Now",
+              "podcast_url": "https://pocketcasts.com/podcast/4511fb30-1f9e-012e-028c-00163e1b201c",
+              "episode_title": "4pm ET, November 28 | The latest headlines from NPR",
+              "episode_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/0071ce2a-2f8b-46c8-a8e0-cd7a20951a22/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb\u0026awEpisodeId=0071ce2a-2f8b-46c8-a8e0-cd7a20951a22\u0026feed=O9WlY7a5\u0026t=podcast\u0026e=nx-s1-20261128-1600-long\u0026p=500005\u0026d=280\u0026size=4586729",
+              "time": "21:09 UTC",
+              "duration_min": 5
+            },
+            {
+              "podcast_title": "NPR News Now",
+              "podcast_url": "https://pocketcasts.com/podcast/4511fb30-1f9e-012e-028c-00163e1b201c",
+              "episode_title": "3am ET, November 28 | The latest headlines from NPR",
+              "episode_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/b0fbc0a3-23b9-4a6f-833c-9e923cb29e90/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb\u0026awEpisodeId=b0fbc0a3-23b9-4a6f-833c-9e923cb29e90\u0026feed=O9WlY7a5\u0026t=podcast\u0026e=nx-s1-20261128-0300-long\u0026p=500005\u0026d=280\u0026size=4586728",
+              "time": "08:09 UTC",
+              "duration_min": 5
+            },
+            {
+              "podcast_title": "NPR News Now",
+              "podcast_url": "https://pocketcasts.com/podcast/4511fb30-1f9e-012e-028c-00163e1b201c",
+              "episode_title": "12am ET, November 28 | The latest headlines from NPR",
+              "episode_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/e39b68d5-50bf-4cc0-9a93-6a7c8c23f6e5/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb\u0026awEpisodeId=e39b68d5-50bf-4cc0-9a93-6a7c8c23f6e5\u0026feed=O9WlY7a5\u0026t=podcast\u0026e=nx-s1-20261128-0000-long\u0026p=500005\u0026d=280\u0026size=4586729",
+              "time": "05:09 UTC",
+              "duration_min": 5
+            },
+            {
+              "podcast_title": "CORE",
+              "podcast_url": "https://pocketcasts.com/podcast/1baeadf0-9787-013b-f33c-0acc26574db2",
+              "episode_title": "CORE 547: Skunk Ape Yacht Club",
+              "episode_url": "https://www.patreon.com/api/rss/u/r1yxAhQRzx5M_8nZkMt_xilwY0QGKvbk/e/176587895.mp3?sig=em6vZDu9fjfY2jElsXGjQcwQdLGZv_3VxTi6QjHcqVU%3D",
+              "time": "03:03 UTC",
+              "duration_min": 245
+            }
+          ]
         }
       ]
     },
     {
       "date": "2026-11-27",
       "label": "November 27, 2026",
-      "badge": "Yesterday",
       "entries": [
         {
-          "type": "fediverse",
-          "source_label": "🐘 Fediverse",
-          "time": "03:21 UTC",
-          "content_html": "<p>\"Update: I did not ruin the turkey and no one is mad at me. The annual grill roast survived the cold rain.\"</p>",
-          "photos": [
+          "type": "links",
+          "source_label": "🔗 Linkding",
+          "summary": "2 bookmark(s)",
+          "items": [
             {
-              "url": "https://masto.hackers.town/@lmorchard/117685189521804670",
-              "alt": "Grill roasting in progress",
-              "svg": "<svg viewBox=\"0 0 160 120\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"160\" height=\"120\" fill=\"#1e1a2b\"/><circle cx=\"80\" cy=\"55\" r=\"32\" fill=\"#2d2642\" stroke=\"#4c436b\" stroke-width=\"2\"/><ellipse cx=\"80\" cy=\"50\" rx=\"26\" ry=\"10\" fill=\"#ffb86c\" opacity=\"0.3\"/><ellipse cx=\"80\" cy=\"52\" rx=\"16\" ry=\"12\" fill=\"#e07a52\" opacity=\"0.8\"/><ellipse cx=\"80\" cy=\"50\" rx=\"12\" ry=\"8\" fill=\"#f1fa8c\" opacity=\"0.7\"/><line x1=\"60\" y1=\"75\" x2=\"45\" y2=\"105\" stroke=\"#4c436b\" stroke-width=\"3\"/><line x1=\"100\" y1=\"75\" x2=\"115\" y2=\"105\" stroke=\"#4c436b\" stroke-width=\"3\"/><line x1=\"80\" y1=\"75\" x2=\"80\" y2=\"105\" stroke=\"#4c436b\" stroke-width=\"3\"/><circle cx=\"75\" cy=\"22\" r=\"4\" fill=\"#bd93f9\" opacity=\"0.25\"/><circle cx=\"88\" cy=\"14\" r=\"6\" fill=\"#bd93f9\" opacity=\"0.2\"/><text x=\"12\" y=\"110\" font-family=\"'JetBrains Mono', monospace\" font-size=\"9\" fill=\"#797593\">📷 weber-roast.jpg</text></svg>"
+              "title": "@mozilla/firefox-mcp - npm",
+              "url": "https://www.npmjs.com/package/@mozilla/firefox-mcp",
+              "tags": [
+                "ai",
+                "firefox",
+                "llms",
+                "mcp",
+                "webdev"
+              ]
             },
             {
-              "url": "https://masto.hackers.town/@lmorchard/117685296407085232",
-              "alt": "Charcoal glow",
-              "svg": "<svg viewBox=\"0 0 160 120\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"160\" height=\"120\" fill=\"#14111f\"/><circle cx=\"65\" cy=\"65\" r=\"28\" fill=\"#ff5555\" opacity=\"0.4\"/><circle cx=\"95\" cy=\"55\" r=\"24\" fill=\"#ffb86c\" opacity=\"0.5\"/><circle cx=\"80\" cy=\"60\" r=\"16\" fill=\"#f1fa8c\" opacity=\"0.7\"/><text x=\"12\" y=\"110\" font-family=\"'JetBrains Mono', monospace\" font-size=\"9\" fill=\"#797593\">📷 coals-glow.jpg</text></svg>"
+              "title": "The Arcade 1971–1999: The Stories Behind Classic Coin-Ops | Bitmap Books",
+              "url": "https://us.bitmapbooks.com/products/the-arcade-1971-1999-the-stories-behind-classic-coin-ops-told-by-their-creators?shpxid=560409fd-82fd-4c2b-97d7-1e59cd356121",
+              "tags": [
+                "arcade",
+                "books",
+                "gaming",
+                "wishlist"
+              ]
             }
           ]
         },
         {
+          "type": "fediverse",
+          "source_label": "🐘 Fediverse",
+          "summary": "3 post(s)",
+          "posts": [
+            {
+              "content_html": "\u003cp\u003eupdate: i did not ruin the turkey and no one is mad at me\u003c/p\u003e",
+              "url": "https://masto.hackers.town/@lmorchard/117686251552695812",
+              "time": "03:21 UTC"
+            },
+            {
+              "content_html": "\u003cp\u003e@liz venus hum mentioned yesssss\u003c/p\u003e",
+              "url": "https://masto.hackers.town/@lmorchard/117686249727978651",
+              "time": "03:21 UTC"
+            },
+            {
+              "content_html": "\u003cp\u003eIt is dark and raining. Half my coals went out. Turkey is at 160f. Retreating to the indoors where there's an oven that can take it across the finish line 😔\u003c/p\u003e",
+              "url": "https://masto.hackers.town/@lmorchard/117685862807353196",
+              "time": "01:42 UTC"
+            }
+          ]
+        },
+        {
+          "type": "github",
+          "source_label": "🐙 GitHub",
+          "summary": "156 contribution(s)",
+          "content_html": "Active on lmorchard/ghflow (156 events/issues/PRs).",
+          "url": "https://github.com/lmorchard/ghflow/issues/279"
+        },
+        {
           "type": "podcast",
           "source_label": "🎧 Pocket Casts",
-          "time": "20:42 UTC",
-          "content_html": "Listened to <a class=\"entry-title\" href=\"https://pocketcasts.com/\">The Retro Hour EP562</a> — <em>Spectrum Next Racing Games, Enhanced Amiga Classics and SNES Online</em>."
+          "summary": "5 episode(s)",
+          "podcasts": [
+            {
+              "podcast_title": "NPR News Now",
+              "podcast_url": "https://pocketcasts.com/podcast/4511fb30-1f9e-012e-028c-00163e1b201c",
+              "episode_title": "4pm ET, November 27 | The latest headlines from NPR",
+              "episode_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/3b711302-a3fb-4839-b894-0ae53896cca5/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb\u0026awEpisodeId=3b711302-a3fb-4839-b894-0ae53896cca5\u0026feed=O9WlY7a5\u0026t=podcast\u0026e=nx-s1-20261127-1600-long\u0026p=500005\u0026d=280\u0026size=4586729",
+              "time": "21:09 UTC",
+              "duration_min": 5
+            },
+            {
+              "podcast_title": "The Retro Hour VIP Episodes",
+              "podcast_url": "https://pocketcasts.com/podcast/f025c170-ae7d-013b-f3af-0acc26574db2",
+              "episode_title": "Spectrum Next Racing Games, Enhanced Amiga Classics and SNES Online - The Retro Hour EP562",
+              "episode_url": "https://www.patreon.com/api/rss/u/psLdAeoJP315F2hp1blAnfvpVSB6_eFQ/e/176566011.mp3?sig=kXdmmqdT6L9GCfuhaLHwBmPHYmQUqO2xvSN5-VTNXVM%3D",
+              "time": "20:42 UTC",
+              "duration_min": 70
+            },
+            {
+              "podcast_title": "Up First from NPR",
+              "podcast_url": "https://pocketcasts.com/podcast/0d90e750-fab5-0134-ec6b-4114446340cb",
+              "episode_title": "Thanksgiving Storm Aftermath, Black Friday Economy, Eisenkot's Coalition Talks",
+              "episode_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/a275f0a7-48cf-4f04-96fe-c3202580075b/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632\u0026awEpisodeId=a275f0a7-48cf-4f04-96fe-c3202580075b\u0026feed=HMwRVgVt\u0026t=podcast\u0026e=nx-s1-6055516\u0026p=510318\u0026d=743\u0026size=11896835",
+              "time": "10:50 UTC",
+              "duration_min": 14
+            },
+            {
+              "podcast_title": "NPR News Now",
+              "podcast_url": "https://pocketcasts.com/podcast/4511fb30-1f9e-012e-028c-00163e1b201c",
+              "episode_title": "9pm ET, November 26 | The latest headlines from NPR",
+              "episode_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/15fe856a-61b0-4a58-aff1-6ca525e770c2/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb\u0026awEpisodeId=15fe856a-61b0-4a58-aff1-6ca525e770c2\u0026feed=O9WlY7a5\u0026t=podcast\u0026e=nx-s1-20261126-2100-long\u0026p=500005\u0026d=280\u0026size=4586729",
+              "time": "02:09 UTC",
+              "duration_min": 5
+            },
+            {
+              "podcast_title": "NPR News Now",
+              "podcast_url": "https://pocketcasts.com/podcast/4511fb30-1f9e-012e-028c-00163e1b201c",
+              "episode_title": "8pm ET, November 26 | The latest headlines from NPR",
+              "episode_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/ba1423cc-2675-4794-879c-09c19a99b4c8/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb\u0026awEpisodeId=ba1423cc-2675-4794-879c-09c19a99b4c8\u0026feed=O9WlY7a5\u0026t=podcast\u0026e=nx-s1-20261126-2000-long\u0026p=500005\u0026d=280\u0026size=4586728",
+              "time": "01:09 UTC",
+              "duration_min": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-26",
+      "label": "November 26, 2026",
+      "entries": [
+        {
+          "type": "fediverse",
+          "source_label": "🐘 Fediverse",
+          "summary": "3 post(s)",
+          "posts": [
+            {
+              "content_html": "\u003cp\u003eAlso: more fire\u003c/p\u003e",
+              "url": "https://masto.hackers.town/@lmorchard/117685296407085232",
+              "time": "23:18 UTC"
+            },
+            {
+              "content_html": "\u003cp\u003ePreviously, we'll see how it goes this time https://masto.hackers.town/@lmorchard/115623621673211286\u003c/p\u003e",
+              "url": "https://masto.hackers.town/@lmorchard/117685201943546908",
+              "time": "22:54 UTC"
+            },
+            {
+              "content_html": "\u003cp\u003eThe annual grill turkey roast begins. Later than I'd like after a comedy of errors, but heat is applied to bird now. I look bewildered\u003c/p\u003e",
+              "url": "https://masto.hackers.town/@lmorchard/117685189521804670",
+              "time": "22:51 UTC"
+            }
+          ]
         },
+        {
+          "type": "github",
+          "source_label": "🐙 GitHub",
+          "summary": "148 contribution(s)",
+          "content_html": "Active on lmorchard/linkding-wishlist-ssg (148 events/issues/PRs).",
+          "url": "https://github.com/lmorchard/linkding-wishlist-ssg"
+        },
+        {
+          "type": "podcast",
+          "source_label": "🎧 Pocket Casts",
+          "summary": "3 episode(s)",
+          "podcasts": [
+            {
+              "podcast_title": "NPR News Now",
+              "podcast_url": "https://pocketcasts.com/podcast/4511fb30-1f9e-012e-028c-00163e1b201c",
+              "episode_title": "3pm ET, November 26 | The latest headlines from NPR",
+              "episode_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/2a42dfae-afc6-42b1-a04c-89e1beb5a653/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb\u0026awEpisodeId=2a42dfae-afc6-42b1-a04c-89e1beb5a653\u0026feed=O9WlY7a5\u0026t=podcast\u0026e=nx-s1-20261126-1500-long\u0026p=500005\u0026d=280\u0026size=4586729",
+              "time": "20:09 UTC",
+              "duration_min": 5
+            },
+            {
+              "podcast_title": "Up First from NPR",
+              "podcast_url": "https://pocketcasts.com/podcast/0d90e750-fab5-0134-ec6b-4114446340cb",
+              "episode_title": "Storm Postpones Thanksgiving Day Parade, Trump's New Tariffs, Iowa Post-Detonation",
+              "episode_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/279fc4ff-e0a4-439a-94e6-b438da225b54/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632\u0026awEpisodeId=279fc4ff-e0a4-439a-94e6-b438da225b54\u0026feed=HMwRVgVt\u0026t=podcast\u0026e=nx-s1-6054761\u0026p=510318\u0026d=740\u0026size=11846261",
+              "time": "10:46 UTC",
+              "duration_min": 15
+            },
+            {
+              "podcast_title": "NPR News Now",
+              "podcast_url": "https://pocketcasts.com/podcast/4511fb30-1f9e-012e-028c-00163e1b201c",
+              "episode_title": "7pm ET, November 25 | The latest headlines from NPR",
+              "episode_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/79ca3237-6169-4337-b94a-52de2d22c282/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb\u0026awEpisodeId=79ca3237-6169-4337-b94a-52de2d22c282\u0026feed=O9WlY7a5\u0026t=podcast\u0026e=nx-s1-20261125-1900-long\u0026p=500005\u0026d=280\u0026size=4586729",
+              "time": "00:09 UTC",
+              "duration_min": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-25",
+      "label": "November 25, 2026",
+      "entries": [
         {
           "type": "links",
           "source_label": "🔗 Linkding",
-          "summary": "2 bookmarks",
+          "summary": "2 bookmark(s)",
           "items": [
             {
-              "title": "@mozilla/firefox-mcp: Model Context Protocol server for Firefox",
-              "url": "https://www.npmjs.com/package/@mozilla/firefox-mcp",
-              "tags": ["mcp", "webdev"]
+              "title": "The Answer to Slop is Accountability",
+              "url": "https://naildrivin5.com/blog/2026/11/18/the-answer-to-slop-is-accountability.html?ref=sidebar",
+              "tags": [
+                "ai",
+                "llms",
+                "slop"
+              ]
             },
             {
-              "title": "The Arcade 1971–1999: Stories Behind Classic Coin-Ops",
-              "url": "https://us.bitmapbooks.com/products/the-arcade-1971-1999-the-stories-behind-classic-coin-ops-told-by-their-creators",
-              "tags": ["arcade", "books"]
+              "title": "U.S. Forest Service releases Bigfoot files | Popular Science",
+              "url": "https://www.popsci.com/science/bigfoot-sightings-united-states-forest-service/?utm_source=firefox-newtab-en-us",
+              "tags": [
+                "bigfood",
+                "sasquatch",
+                "weird"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "fediverse",
+          "source_label": "🐘 Fediverse",
+          "summary": "2 post(s)",
+          "posts": [
+            {
+              "content_html": "\u003cp\u003e@wohali it's (takes a deep breath) The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life\u003c/p\u003e",
+              "url": "https://masto.hackers.town/@lmorchard/117675583832211821",
+              "time": "06:08 UTC"
+            },
+            {
+              "content_html": "\u003cp\u003eBro what even is this show?\u003c/p\u003e",
+              "url": "https://masto.hackers.town/@lmorchard/117675496921833591",
+              "time": "05:46 UTC"
+            }
+          ]
+        },
+        {
+          "type": "github",
+          "source_label": "🐙 GitHub",
+          "summary": "178 contribution(s)",
+          "content_html": "Active on lmorchard/ghflow (178 events/issues/PRs).",
+          "url": "https://github.com/lmorchard/ghflow"
+        },
+        {
+          "type": "podcast",
+          "source_label": "🎧 Pocket Casts",
+          "summary": "7 episode(s)",
+          "podcasts": [
+            {
+              "podcast_title": "NPR News Now",
+              "podcast_url": "https://pocketcasts.com/podcast/4511fb30-1f9e-012e-028c-00163e1b201c",
+              "episode_title": "3pm ET, November 25 | The latest headlines from NPR",
+              "episode_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/5af1e472-7508-4133-aeae-246d64cef771/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb\u0026awEpisodeId=5af1e472-7508-4133-aeae-246d64cef771\u0026feed=O9WlY7a5\u0026t=podcast\u0026e=nx-s1-20261125-1500-long\u0026p=500005\u0026d=280\u0026size=4586729",
+              "time": "20:09 UTC",
+              "duration_min": 5
+            },
+            {
+              "podcast_title": "NPR News Now",
+              "podcast_url": "https://pocketcasts.com/podcast/4511fb30-1f9e-012e-028c-00163e1b201c",
+              "episode_title": "2pm ET, November 25 | The latest headlines from NPR",
+              "episode_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/60031dc4-913c-4f85-a4b0-2a6427884efe/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb\u0026awEpisodeId=60031dc4-913c-4f85-a4b0-2a6427884efe\u0026feed=O9WlY7a5\u0026t=podcast\u0026e=nx-s1-20261125-1400-long\u0026p=500005\u0026d=280\u0026size=4586729",
+              "time": "19:09 UTC",
+              "duration_min": 5
+            },
+            {
+              "podcast_title": "Lovett or Leave It",
+              "podcast_url": "https://pocketcasts.com/podcast/dba7efa0-ecaf-0134-ec5e-4114446340cb",
+              "episode_title": "Carved Turkey, Cut Jokes",
+              "episode_url": "https://clrtpod.com/m/pscrb.fm/rss/p/mgln.ai/e/284/arttrk.com/p/CRMDA/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8981618.mp3?modified=1795629108\u0026sid=5166622\u0026source=rss",
+              "time": "19:00 UTC",
+              "duration_min": 51
+            },
+            {
+              "podcast_title": "NPR News Now",
+              "podcast_url": "https://pocketcasts.com/podcast/4511fb30-1f9e-012e-028c-00163e1b201c",
+              "episode_title": "12pm ET, November 25 | The latest headlines from NPR",
+              "episode_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/d2565491-80fb-4891-b5b7-625da2ad141f/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb\u0026awEpisodeId=d2565491-80fb-4891-b5b7-625da2ad141f\u0026feed=O9WlY7a5\u0026t=podcast\u0026e=nx-s1-20261125-1200-long\u0026p=500005\u0026d=280\u0026size=4586728",
+              "time": "17:09 UTC",
+              "duration_min": 5
+            },
+            {
+              "podcast_title": "Up First from NPR",
+              "podcast_url": "https://pocketcasts.com/podcast/0d90e750-fab5-0134-ec6b-4114446340cb",
+              "episode_title": "Army Explosives Detonation In Iowa, Abrego Garcia Leaves The US, Congress And Nvidia",
+              "episode_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/801857a0-f121-4480-9603-6098df5bb7b2/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632\u0026awEpisodeId=801857a0-f121-4480-9603-6098df5bb7b2\u0026feed=HMwRVgVt\u0026t=podcast\u0026e=nx-s1-6053785\u0026p=510318\u0026d=741\u0026size=11862143",
+              "time": "11:03 UTC",
+              "duration_min": 14
+            },
+            {
+              "podcast_title": "The Vergecast: Ad-Free Edition",
+              "podcast_url": "https://pocketcasts.com/podcast/8b0b13e0-8c29-013e-2d25-0ee3c75e9209",
+              "episode_title": "Big Tech is ready to spend even bigger to win in 2028",
+              "episode_url": "https://verge.supportingcast.fm/content/eyJ0IjoicyIsImMiOiIyMzM5NDc1OCIsInUiOiIyNjE4MjQ3IiwiZCI6IjE3OTU2MDA4NDUiLCJrIjoxMDQ5MX18ZjRjZWQ5YzMyNDgxMjE0MmFjNDhkOWU5YjVjOTAxMTY3Y2VjN2QyN2ZmY2MzZTAxYzQ0ODM4MWY1MWZlZmUyZQ.mp3",
+              "time": "10:00 UTC",
+              "duration_min": 34
+            },
+            {
+              "podcast_title": "The STARLOG Podcast",
+              "podcast_url": "https://pocketcasts.com/podcast/c32c37c0-5206-013f-1f83-0e98e27f20d9",
+              "episode_title": "023 - 3 Body Problem, Voyager, and Quantum Physics with David E. Kaplan, Part 1",
+              "episode_url": "https://pscrb.fm/rss/p/mgln.ai/e/1468/traffic.megaphone.fm/IMP7250334559.mp3",
+              "time": "06:50 UTC",
+              "duration_min": 69
             }
           ]
         }
@@ -91,28 +391,499 @@
       "label": "November 24, 2026",
       "entries": [
         {
-          "type": "youtube",
-          "source_label": "📺 YouTube",
-          "summary": "Watched",
-          "title": "Wilding the Personal Computer: Demonstration of an open source computer for the AI era",
-          "url": "https://www.youtube.com/watch?v=ps-VCoIo_FQ",
-          "channel": "Stephen Hood / Telepath · 42m",
-          "svg_thumb": "<svg viewBox=\"0 0 110 64\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"110\" height=\"64\" fill=\"#201a30\"/><rect x=\"8\" y=\"8\" width=\"94\" height=\"48\" rx=\"4\" fill=\"#14111f\" stroke=\"#353147\"/><path d=\"M 12 32 Q 35 15, 55 32 T 98 32\" fill=\"none\" stroke=\"#50fa7b\" stroke-width=\"1.5\" opacity=\"0.8\"/><polygon points=\"51,26 63,32 51,38\" fill=\"#ff5555\" /></svg>"
+          "type": "links",
+          "source_label": "🔗 Linkding",
+          "summary": "3 bookmark(s)",
+          "items": [
+            {
+              "title": "roypadina/NtfyBar: Native macOS menu-bar client for ntfy: notifications, popups, rules and sandboxed plugins for ntfy.sh or your own server.",
+              "url": "https://github.com/roypadina/NtfyBar",
+              "tags": [
+                "macos",
+                "notification",
+                "ntfy",
+                "tools",
+                "utils"
+              ]
+            },
+            {
+              "title": "Ladybird is now in alpha • Buttondown",
+              "url": "https://buttondown.com/ladybird/archive/ladybird-alpha/",
+              "tags": [
+                "browsers",
+                "ladybird",
+                "webdev"
+              ]
+            },
+            {
+              "title": "Prusa CORE One+ (Gen 2) Assembly kit | Original Prusa 3D printers directly from Josef Prusa",
+              "url": "https://www.prusa3d.com/product/prusa-core-one-kit/",
+              "tags": [
+                "3dprinting",
+                "prusa",
+                "wishlist"
+              ]
+            }
+          ]
         },
+        {
+          "type": "fediverse",
+          "source_label": "🐘 Fediverse",
+          "summary": "4 post(s)",
+          "posts": [
+            {
+              "content_html": "\u003cp\u003e\u003c/p\u003e",
+              "url": "https://masto.hackers.town/users/lmorchard/statuses/117673456639265079/activity",
+              "time": "21:07 UTC"
+            },
+            {
+              "content_html": "\u003cp\u003eSometimes I wonder if I should pipe my weeknotes-style blog posts into an email newsletter, if folks would like to read that? All the cool kids are doing it.\n\nBut also, maybe folks wouldn't care to read that, because I'm not one of the cool kids. I dunno, it's all flailing into the void anyway :blobSmileSweating: \n\nhttps://blog.lmorchard.com/tag/weeknotes/\u003c/p\u003e",
+              "url": "https://masto.hackers.town/@lmorchard/117673425270894215",
+              "time": "20:59 UTC"
+            },
+            {
+              "content_html": "\u003cp\u003eSo I'm back on Zephras Isle with my hunter in WoW Forever. Turns out the foxes? They're not really cute little critters.\u003c/p\u003e",
+              "url": "https://masto.hackers.town/@lmorchard/117669790518240206",
+              "time": "05:35 UTC"
+            },
+            {
+              "content_html": "\u003cp\u003e@siege this is the move, yes\u003c/p\u003e",
+              "url": "https://masto.hackers.town/@lmorchard/117668665732713702",
+              "time": "00:49 UTC"
+            }
+          ]
+        },
+        {
+          "type": "github",
+          "source_label": "🐙 GitHub",
+          "summary": "41 contribution(s)",
+          "content_html": "Active on lmorchard/decafclaw (41 events/issues/PRs).",
+          "url": "https://github.com/lmorchard/decafclaw/issues/1808"
+        },
+        {
+          "type": "podcast",
+          "source_label": "🎧 Pocket Casts",
+          "summary": "4 episode(s)",
+          "podcasts": [
+            {
+              "podcast_title": "The Vergecast: Ad-Free Edition",
+              "podcast_url": "https://pocketcasts.com/podcast/8b0b13e0-8c29-013e-2d25-0ee3c75e9209",
+              "episode_title": "Jensen Huang is Donald Trump’s Special Boy",
+              "episode_url": "https://verge.supportingcast.fm/content/eyJ0IjoicyIsImMiOiIyMzM4NTIzMyIsInUiOiIyNjE4MjQ3IiwiZCI6IjE3OTU1NTA3MjkiLCJrIjoxMDQ5MX18NzNhYjk2YzQyNTQwNmNlNjUwOTA1Y2M3MGM5MWM5MWJkMzE4Y2JjODJmNmZmNGJkMmQ2ODZiNGVlMWE0NjkzNQ.mp3",
+              "time": "20:00 UTC",
+              "duration_min": 31
+            },
+            {
+              "podcast_title": "NPR News Now",
+              "podcast_url": "https://pocketcasts.com/podcast/4511fb30-1f9e-012e-028c-00163e1b201c",
+              "episode_title": "11am ET, November 24 | The latest headlines from NPR",
+              "episode_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/9ecea4da-f049-486a-90ab-390751abd360/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb\u0026awEpisodeId=9ecea4da-f049-486a-90ab-390751abd360\u0026feed=O9WlY7a5\u0026t=podcast\u0026e=nx-s1-20261124-1100-long\u0026p=500005\u0026d=280\u0026size=4586728",
+              "time": "16:09 UTC",
+              "duration_min": 5
+            },
+            {
+              "podcast_title": "NPR News Now",
+              "podcast_url": "https://pocketcasts.com/podcast/4511fb30-1f9e-012e-028c-00163e1b201c",
+              "episode_title": "10am ET, November 24 | The latest headlines from NPR",
+              "episode_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/9f9dd313-c785-4a3a-86c2-5d87796da1e3/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb\u0026awEpisodeId=9f9dd313-c785-4a3a-86c2-5d87796da1e3\u0026feed=O9WlY7a5\u0026t=podcast\u0026e=nx-s1-20261124-1000-long\u0026p=500005\u0026d=280\u0026size=4586728",
+              "time": "15:09 UTC",
+              "duration_min": 5
+            },
+            {
+              "podcast_title": "Up First from NPR",
+              "podcast_url": "https://pocketcasts.com/podcast/0d90e750-fab5-0134-ec6b-4114446340cb",
+              "episode_title": "Trump's Push To Reinstate Huang, Market Reacts To Nvidia, Russia-Ukraine War Widening",
+              "episode_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/5e7452ac-2de2-4336-8d0b-8f08ad9a0495/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632\u0026awEpisodeId=5e7452ac-2de2-4336-8d0b-8f08ad9a0495\u0026feed=HMwRVgVt\u0026t=podcast\u0026e=nx-s1-6052075\u0026p=510318\u0026d=796\u0026size=12745709",
+              "time": "11:01 UTC",
+              "duration_min": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-23",
+      "label": "November 23, 2026",
+      "entries": [
         {
           "type": "links",
           "source_label": "🔗 Linkding",
-          "summary": "3 bookmarks",
+          "summary": "5 bookmark(s)",
           "items": [
             {
-              "title": "NtfyBar: Native macOS menu-bar client for ntfy",
-              "url": "https://github.com/roypadina/NtfyBar",
-              "tags": ["ntfy", "tools"]
+              "title": "\"Wilding the Personal Computer: A demonstration of an open source computer for the AI era\" - YouTube",
+              "url": "https://www.youtube.com/watch?v=ps-VCoIo_FQ",
+              "tags": [
+                "agents",
+                "ai",
+                "llms",
+                "telepath"
+              ]
             },
             {
-              "title": "Ladybird browser is now in alpha",
-              "url": "https://buttondown.com/ladybird/archive/ladybird-alpha/",
-              "tags": ["browsers", "webdev"]
+              "title": "telepath-computer/ai-computer-cookbook: Resources, links and materials for making your very own open-source AI computer.",
+              "url": "https://github.com/telepath-computer/ai-computer-cookbook",
+              "tags": [
+                "agents",
+                "ai",
+                "llms",
+                "telepath"
+              ]
+            },
+            {
+              "title": "Cat caress and simulator",
+              "url": "https://pet-the-cat.pages.dev/",
+              "tags": [
+                "cats",
+                "nifty",
+                "weird"
+              ]
+            }
+          ],
+          "more_url": "https://links.lmorchard.com/archive/2026/11/",
+          "more_label": "+ 2 more on links.lmorchard.com →"
+        },
+        {
+          "type": "fediverse",
+          "source_label": "🐘 Fediverse",
+          "summary": "3 post(s)",
+          "posts": [
+            {
+              "content_html": "\u003cp\u003eSpeaking of \"there are no rules\", we just re-watched the \"Shirt Brother\" episode of I Think You Should Leave, last night. (Ignore the bit about bros, also the lyric captions are entirely wrong, but the clip is good)\u003c/p\u003e",
+              "url": "https://masto.hackers.town/@lmorchard/117667265926179879",
+              "time": "18:53 UTC"
+            },
+            {
+              "content_html": "\u003cp\u003e@thomholwerda haha pp\u003c/p\u003e",
+              "url": "https://masto.hackers.town/@lmorchard/117667245016632079",
+              "time": "18:47 UTC"
+            },
+            {
+              "content_html": "\u003cp\u003eHahaha, nothing matters, there are no rules, everything is so unserious. What the fuck are we even doing? :blobSmileSweating: \n\nI mean, Jensen Huang returning to Nvidia didn't make me start feeling this just now. It just gave the widening gyre another little boost of angular momentum\n\nhttps://www.theverge.com/tech/1039937/nvidia-ceo-jensen-huang-reinstated\u003c/p\u003e",
+              "url": "https://masto.hackers.town/@lmorchard/117667231269369119",
+              "time": "18:44 UTC"
+            }
+          ]
+        },
+        {
+          "type": "github",
+          "source_label": "🐙 GitHub",
+          "summary": "28 contribution(s)",
+          "content_html": "Active on lmorchard/decafclaw (28 events/issues/PRs).",
+          "url": "https://github.com/lmorchard/decafclaw/issues/1683"
+        },
+        {
+          "type": "podcast",
+          "source_label": "🎧 Pocket Casts",
+          "summary": "4 episode(s)",
+          "podcasts": [
+            {
+              "podcast_title": "NPR News Now",
+              "podcast_url": "https://pocketcasts.com/podcast/4511fb30-1f9e-012e-028c-00163e1b201c",
+              "episode_title": "10am ET, November 23 | The latest headlines from NPR",
+              "episode_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/9ffbd747-aba7-441b-9d75-11b3fc36603b/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb\u0026awEpisodeId=9ffbd747-aba7-441b-9d75-11b3fc36603b\u0026feed=O9WlY7a5\u0026t=podcast\u0026e=nx-s1-20261123-1000-long\u0026p=500005\u0026d=280\u0026size=4586728",
+              "time": "15:09 UTC",
+              "duration_min": 5
+            },
+            {
+              "podcast_title": "The Vergecast: Ad-Free Edition",
+              "podcast_url": "https://pocketcasts.com/podcast/8b0b13e0-8c29-013e-2d25-0ee3c75e9209",
+              "episode_title": "Mike Schur has five minutes to get your attention",
+              "episode_url": "https://verge.supportingcast.fm/content/eyJ0IjoicyIsImMiOiIyMzM2ODU4MSIsInUiOiIyNjE4MjQ3IiwiZCI6IjE3OTU0NDYwNDciLCJrIjoxMDQ5MX18ZjhlYzYzYzkzNDVkMDg1NGQ4MGVkNGZkZWJmNjQ5NjliZmI1MTA1MDNlYmI1YzY5Y2Q3ZjYxYzQ5MWZkNmRhZA.mp3",
+              "time": "14:56 UTC",
+              "duration_min": 38
+            },
+            {
+              "podcast_title": "Decoder: Ad-Free Edition",
+              "podcast_url": "https://pocketcasts.com/podcast/a8a92810-8c29-013e-55da-025671e558a9",
+              "episode_title": "How one router caused the worst ground stop since 9/11",
+              "episode_url": "https://verge.supportingcast.fm/content/eyJ0IjoicyIsImMiOiIyMzM2NjY4OSIsInUiOiIyNjE4MjQ3IiwiZCI6IjE3OTU0MjgxODAiLCJrIjoxMDQ5MX18ZDU1ZmY2ZmQ3YjY3NDBiNjE5OTQ1MmM5MTNmOGM0MTlkYzVlZDJiNjBlMGNkOTllMWFkMzBlNTM2ZmIyMmQxNw.mp3",
+              "time": "10:00 UTC",
+              "duration_min": 41
+            },
+            {
+              "podcast_title": "NPR News Now",
+              "podcast_url": "https://pocketcasts.com/podcast/4511fb30-1f9e-012e-028c-00163e1b201c",
+              "episode_title": "9pm ET, November 22 | The latest headlines from NPR",
+              "episode_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/a48c8ea7-f205-44b9-a32a-c811f8401ea0/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb\u0026awEpisodeId=a48c8ea7-f205-44b9-a32a-c811f8401ea0\u0026feed=O9WlY7a5\u0026t=podcast\u0026e=nx-s1-20261122-2100-long\u0026p=500005\u0026d=280\u0026size=4586729",
+              "time": "02:09 UTC",
+              "duration_min": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-22",
+      "label": "November 22, 2026",
+      "entries": [
+        {
+          "type": "links",
+          "source_label": "🔗 Linkding",
+          "summary": "6 bookmark(s)",
+          "items": [
+            {
+              "title": "HTMAA 2026",
+              "url": "https://pub.cba.mit.edu/863.26/site/",
+              "tags": [
+                "diy",
+                "tinkering"
+              ]
+            },
+            {
+              "title": "gulivan/worker755: A browser game where an AI manager thinks you are its subagent. Play at worker755.com",
+              "url": "https://github.com/gulivan/worker755",
+              "tags": [
+                "ai",
+                "gaming",
+                "llms"
+              ]
+            },
+            {
+              "title": "Agentic AI Designs an Analog Synthesizer · Tim's Blog",
+              "url": "https://cpldcpu.github.io/2026/11/14/touchsynth/",
+              "tags": [
+                "ai",
+                "llms",
+                "music",
+                "synthesizers"
+              ]
+            }
+          ],
+          "more_url": "https://links.lmorchard.com/archive/2026/11/",
+          "more_label": "+ 3 more on links.lmorchard.com →"
+        },
+        {
+          "type": "fediverse",
+          "source_label": "🐘 Fediverse",
+          "summary": "1 post(s)",
+          "posts": [
+            {
+              "content_html": "\u003cp\u003eEight episodes in on Magic Repo Man, and shit's getting real. Also the compound interest from those loans.\u003c/p\u003e",
+              "url": "https://masto.hackers.town/@lmorchard/117658314501806633",
+              "time": "04:56 UTC"
+            }
+          ]
+        },
+        {
+          "type": "podcast",
+          "source_label": "🎧 Pocket Casts",
+          "summary": "2 episode(s)",
+          "podcasts": [
+            {
+              "podcast_title": "RSAudio",
+              "podcast_url": "https://pocketcasts.com/podcast/dd483b60-8be9-012e-44f3-00163e1b201c",
+              "episode_title": "RSA November 23rd 2026",
+              "episode_url": "https://www.industrial-video.com/rsa/2026/112326.mp3",
+              "time": "13:42 UTC",
+              "duration_min": 38
+            },
+            {
+              "podcast_title": "Version History: Ad-Free Edition",
+              "podcast_url": "https://pocketcasts.com/podcast/be6ed180-8c29-013e-232d-0affe4cc5571",
+              "episode_title": "Tamagotchi: 30 beeping years",
+              "episode_url": "https://verge.supportingcast.fm/content/eyJ0IjoicyIsImMiOiIyMzM1ODMyMiIsInUiOiIyNjE4MjQ3IiwiZCI6IjE3OTUzNTI0NTEiLCJrIjoxMDQ5MX18NmU5YmUyZTM0MDExNTRkZGZlMzI1N2IyYzEyMjc4Y2Y0M2E1NjI0ZjA0MjE4NDAxNjQwYzhiOTNiNTdhM2VhMg.mp3",
+              "time": "13:00 UTC",
+              "duration_min": 63
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-21",
+      "label": "November 21, 2026",
+      "entries": [
+        {
+          "type": "links",
+          "source_label": "🔗 Linkding",
+          "summary": "3 bookmark(s)",
+          "items": [
+            {
+              "title": "Qwen 3.8 27B on my laptop can interpret model weights, too",
+              "url": "https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights/",
+              "tags": [
+                "ai",
+                "llms",
+                "ml",
+                "qwen"
+              ]
+            },
+            {
+              "title": "Be Like a Crow: A solo RPG by Critical Kit",
+              "url": "https://criticalkit.itch.io/be-like-a-crow",
+              "tags": [
+                "corvids",
+                "crows",
+                "games",
+                "gaming",
+                "journaling",
+                "rpgs",
+                "solorpgs"
+              ]
+            },
+            {
+              "title": "SiDJ · SID player and live remixer for the M-VAVE FM-1",
+              "url": "https://thomasj.github.io/fm1-sidj/",
+              "tags": [
+                "c64",
+                "fm1",
+                "music",
+                "nifty",
+                "retro",
+                "sid"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "fediverse",
+          "source_label": "🐘 Fediverse",
+          "summary": "7 post(s)",
+          "posts": [
+            {
+              "content_html": "\u003cp\u003e1 Jameson 2:10\n\"Go forth and bring unto me likenesses of the wall-crawling menace, lest thy wages be withheld.\"\n\nEpistle of Osborn 1:23\n\"Know ye not that I am somewhat of a man of science myself?\"\n\nGospel of Morales 1:8\n\"When wilt thou know that thou art ready? Thou shalt not know, for it is naught but a leap of faith.\"\u003c/p\u003e",
+              "url": "https://masto.hackers.town/@lmorchard/117656385208949092",
+              "time": "20:46 UTC"
+            },
+            {
+              "content_html": "\u003cp\u003eA dumb internet trolling technique I've picked up lately: when someone randomly drops a biblical quotation into a thread as if it's supposed to be taken with great gravitas, i drop a spider-man quote in reponse\n\n1 Parker 15:11\n\"And lo, unto whomsoever great power is given, of him shall great responsibility also be required.\"\u003c/p\u003e",
+              "url": "https://masto.hackers.town/@lmorchard/117656247253433021",
+              "time": "20:10 UTC"
+            },
+            {
+              "content_html": "\u003cp\u003eMinnaloushe has discovered the furnace vents #cats #caturday\u003c/p\u003e",
+              "url": "https://masto.hackers.town/@lmorchard/117655759789901430",
+              "time": "18:07 UTC"
+            },
+            {
+              "content_html": "\u003cp\u003eAll hail the squirrel \n\nhttps://www.tiktok.com/t/ZPN2cS2RJ/\u003c/p\u003e",
+              "url": "https://masto.hackers.town/@lmorchard/117655747236818317",
+              "time": "18:03 UTC"
+            },
+            {
+              "content_html": "\u003cp\u003e\u003c/p\u003e",
+              "url": "https://masto.hackers.town/users/lmorchard/statuses/117655583714470213/activity",
+              "time": "17:22 UTC"
+            },
+            {
+              "content_html": "\u003cp\u003e@kf it doesn't help that it's dark out already\u003c/p\u003e",
+              "url": "https://masto.hackers.town/@lmorchard/117651632559913868",
+              "time": "00:37 UTC"
+            },
+            {
+              "content_html": "\u003cp\u003e@trevorflowers Thanks kindly for the offer!\u003c/p\u003e",
+              "url": "https://masto.hackers.town/@lmorchard/117651491607731552",
+              "time": "00:01 UTC"
+            }
+          ]
+        },
+        {
+          "type": "github",
+          "source_label": "🐙 GitHub",
+          "summary": "1 contribution(s)",
+          "content_html": "Active on lmorchard/decafclaw (1 events/issues/PRs).",
+          "url": "https://github.com/lmorchard/decafclaw"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-20",
+      "label": "November 20, 2026",
+      "entries": [
+        {
+          "type": "links",
+          "source_label": "🔗 Linkding",
+          "summary": "1 bookmark(s)",
+          "items": [
+            {
+              "title": "HYSHIKRA USB-A Microphone, Mic PTT and Four Programmable Key for American Truck Simulator, PC, Laptop, PC Game w/Microphone Holder and Programming Software (with Speaker Version)",
+              "url": "https://www.amazon.com/dp/B0D9LRC6HH",
+              "tags": [
+                "amazon",
+                "wishlist"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "fediverse",
+          "source_label": "🐘 Fediverse",
+          "summary": "4 post(s)",
+          "posts": [
+            {
+              "content_html": "\u003cp\u003e@wohali Thank you kindly! Hopefully I do not bring shame to your invite tree\u003c/p\u003e",
+              "url": "https://masto.hackers.town/@lmorchard/117651322625093893",
+              "time": "23:18 UTC"
+            },
+            {
+              "content_html": "\u003cp\u003e@wohali You can hit me up at me@lmorchard.com if you like, please and thank you\u003c/p\u003e",
+              "url": "https://masto.hackers.town/@lmorchard/117651296583280887",
+              "time": "23:11 UTC"
+            },
+            {
+              "content_html": "\u003cp\u003eAny friendos out there got a lobste.rs account and care to float me an invite? I've been meaning to beg someone for an invite for a few years, but keep putting it off.\u003c/p\u003e",
+              "url": "https://masto.hackers.town/@lmorchard/117651288919564922",
+              "time": "23:10 UTC"
+            },
+            {
+              "content_html": "\u003cp\u003eThis is dumb. But, I suddenly very very much want a USB CB Radio microphone to use for meetings at work. Why, brain? https://www.amazon.com/HYSHIKRA-Programmable-Without-Speaker-Function/dp/B0D9LRC6HH\u003c/p\u003e",
+              "url": "https://masto.hackers.town/@lmorchard/117650574361292852",
+              "time": "20:08 UTC"
+            }
+          ]
+        },
+        {
+          "type": "github",
+          "source_label": "🐙 GitHub",
+          "summary": "1 contribution(s)",
+          "content_html": "Active on lmorchard/ghflow (1 events/issues/PRs).",
+          "url": "https://github.com/lmorchard/ghflow"
+        },
+        {
+          "type": "podcast",
+          "source_label": "🎧 Pocket Casts",
+          "summary": "5 episode(s)",
+          "podcasts": [
+            {
+              "podcast_title": "NPR News Now",
+              "podcast_url": "https://pocketcasts.com/podcast/4511fb30-1f9e-012e-028c-00163e1b201c",
+              "episode_title": "11am ET, November 20 | The latest headlines from NPR",
+              "episode_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/84cf0dfd-d9d5-4dd7-97f4-071b3bd1e01a/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb\u0026awEpisodeId=84cf0dfd-d9d5-4dd7-97f4-071b3bd1e01a\u0026feed=O9WlY7a5\u0026t=podcast\u0026e=nx-s1-20261120-1100-long\u0026p=500005\u0026d=280\u0026size=4586729",
+              "time": "16:09 UTC",
+              "duration_min": 5
+            },
+            {
+              "podcast_title": "NPR News Now",
+              "podcast_url": "https://pocketcasts.com/podcast/4511fb30-1f9e-012e-028c-00163e1b201c",
+              "episode_title": "10am ET, November 20 | The latest headlines from NPR",
+              "episode_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/bc9180fa-dea9-4a14-8e63-076f967df905/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb\u0026awEpisodeId=bc9180fa-dea9-4a14-8e63-076f967df905\u0026feed=O9WlY7a5\u0026t=podcast\u0026e=nx-s1-20261120-1000-long\u0026p=500005\u0026d=280\u0026size=4586728",
+              "time": "15:09 UTC",
+              "duration_min": 5
+            },
+            {
+              "podcast_title": "Up First from NPR",
+              "podcast_url": "https://pocketcasts.com/podcast/0d90e750-fab5-0134-ec6b-4114446340cb",
+              "episode_title": "Government Funding Pressure On Iran War, National Security \u0026 Tech, Iowa Detonation",
+              "episode_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/7f325634-ed4b-4332-8204-e74e770ac411/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632\u0026awEpisodeId=7f325634-ed4b-4332-8204-e74e770ac411\u0026feed=HMwRVgVt\u0026t=podcast\u0026e=nx-s1-6048392\u0026p=510318\u0026d=771\u0026size=12349902",
+              "time": "10:54 UTC",
+              "duration_min": 15
+            },
+            {
+              "podcast_title": "The Vergecast: Ad-Free Edition",
+              "podcast_url": "https://pocketcasts.com/podcast/8b0b13e0-8c29-013e-2d25-0ee3c75e9209",
+              "episode_title": "The week everything fell apart",
+              "episode_url": "https://verge.supportingcast.fm/content/eyJ0IjoicyIsImMiOiIyMzMyNDUyNyIsInUiOiIyNjE4MjQ3IiwiZCI6IjE3OTUxNjg5MjciLCJrIjoxMDQ5MX18Y2EyZTc1OWZjZDllNDEyZGQwOTNmMDE4M2QwM2E3ZTEyMDA3NTg3N2JmOGZlZGI0M2UyZWQ3MjY3ZjA2ZjQwYw.mp3",
+              "time": "10:00 UTC",
+              "duration_min": 96
+            },
+            {
+              "podcast_title": "CORE",
+              "podcast_url": "https://pocketcasts.com/podcast/1baeadf0-9787-013b-f33c-0acc26574db2",
+              "episode_title": "CORE 546: Grand Theft Awardshow",
+              "episode_url": "https://www.patreon.com/api/rss/u/r1yxAhQRzx5M_8nZkMt_xilwY0QGKvbk/e/175840665.mp3?sig=6xB6KOJ9IyO6Go0FC9oxqBxRJMZv4iD-r71konxHCVY%3D",
+              "time": "00:11 UTC",
+              "duration_min": 288
             }
           ]
         }
@@ -128,8 +899,121 @@
           "summary": "blog.lmorchard.com",
           "title": "Radio snooping, cow people, and the anxious GPU (Week 47)",
           "url": "https://blog.lmorchard.com/2026/11/19/w47/",
-          "excerpt": "Cloned a proprietary 2.4GHz motorized kitchen blind remote using an nRF24L01+ and brute-force packet sniffing, tortured my basement gaming PC into a local LLM box, and started a Vyvanse trial.",
-          "svg_thumb": "<svg viewBox=\"0 0 140 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"140\" height=\"96\" fill=\"#1a1726\"/><rect x=\"15\" y=\"14\" width=\"110\" height=\"68\" rx=\"4\" fill=\"#ede8df\" stroke=\"#353147\"/><g fill=\"#2d2642\" opacity=\"0.6\"><circle cx=\"28\" cy=\"26\" r=\"1.5\"/><circle cx=\"36\" cy=\"26\" r=\"1.5\"/><circle cx=\"44\" cy=\"26\" r=\"1.5\"/><circle cx=\"52\" cy=\"26\" r=\"1.5\"/><circle cx=\"60\" cy=\"26\" r=\"1.5\"/><circle cx=\"68\" cy=\"26\" r=\"1.5\"/><circle cx=\"76\" cy=\"26\" r=\"1.5\"/><circle cx=\"84\" cy=\"26\" r=\"1.5\"/><circle cx=\"92\" cy=\"26\" r=\"1.5\"/><circle cx=\"100\" cy=\"26\" r=\"1.5\"/><circle cx=\"108\" cy=\"26\" r=\"1.5\"/><circle cx=\"28\" cy=\"70\" r=\"1.5\"/><circle cx=\"36\" cy=\"70\" r=\"1.5\"/><circle cx=\"44\" cy=\"70\" r=\"1.5\"/><circle cx=\"52\" cy=\"70\" r=\"1.5\"/><circle cx=\"60\" cy=\"70\" r=\"1.5\"/><circle cx=\"68\" cy=\"70\" r=\"1.5\"/><circle cx=\"76\" cy=\"70\" r=\"1.5\"/><circle cx=\"84\" cy=\"70\" r=\"1.5\"/><circle cx=\"92\" cy=\"70\" r=\"1.5\"/><circle cx=\"100\" cy=\"70\" r=\"1.5\"/><circle cx=\"108\" cy=\"70\" r=\"1.5\"/></g><rect x=\"36\" y=\"34\" width=\"48\" height=\"28\" rx=\"2\" fill=\"#21202e\" stroke=\"#50fa7b\" stroke-width=\"1.2\"/><rect x=\"42\" y=\"38\" width=\"16\" height=\"20\" fill=\"#797593\" opacity=\"0.5\"/><path d=\"M 82 40 C 95 24, 110 32, 112 50\" fill=\"none\" stroke=\"#ff79c6\" stroke-width=\"1.8\"/><path d=\"M 82 46 C 92 34, 105 40, 108 62\" fill=\"none\" stroke=\"#8be9fd\" stroke-width=\"1.8\"/><path d=\"M 82 52 C 90 60, 100 58, 104 68\" fill=\"none\" stroke=\"#ffb86c\" stroke-width=\"1.8\"/></svg>"
+          "excerpt": "TL;DR: Cloned a proprietary 2.4GHz motorized kitchen blind remote using an nRF24L01+ and brute-force Claude packet sniffing, tortured my basement gaming PC into an anxiety-ridden 4-token-per-second..."
+        },
+        {
+          "type": "links",
+          "source_label": "🔗 Linkding",
+          "summary": "6 bookmark(s)",
+          "items": [
+            {
+              "title": "LLM assisted reverse engineering · Slow Chronicle",
+              "url": "https://www.slowchronicle.com/posts/llm-assisted-reverse-engineering",
+              "tags": [
+                "ai",
+                "diy",
+                "hardware",
+                "llms",
+                "reverseengineering",
+                "tech"
+              ]
+            },
+            {
+              "title": "[2607.29378] PTP: Previous-Token Prediction based LLM Inversion for Near-Exact Prompt Reconstruction",
+              "url": "https://arxiv.org/abs/2607.29378",
+              "tags": [
+                "ai",
+                "llms",
+                "nifty"
+              ]
+            },
+            {
+              "title": "AI Will Not Make You Rich - Colossus",
+              "url": "https://colossus.com/article/ai-will-not-make-you-rich/",
+              "tags": [
+                "ai",
+                "business",
+                "economy",
+                "llms",
+                "tech"
+              ]
+            }
+          ],
+          "more_url": "https://links.lmorchard.com/archive/2026/11/",
+          "more_label": "+ 3 more on links.lmorchard.com →"
+        },
+        {
+          "type": "fediverse",
+          "source_label": "🐘 Fediverse",
+          "summary": "4 post(s)",
+          "posts": [
+            {
+              "content_html": "\u003cp\u003e\u003c/p\u003e",
+              "url": "https://masto.hackers.town/users/lmorchard/statuses/117644559620290846/activity",
+              "time": "18:38 UTC"
+            },
+            {
+              "content_html": "\u003cp\u003e@thomasfuchs A slopmake, like a demake?\u003c/p\u003e",
+              "url": "https://masto.hackers.town/@lmorchard/117644484792644187",
+              "time": "18:19 UTC"
+            },
+            {
+              "content_html": "\u003cp\u003e@zygmyd well, the main game comes with the subscription. The upgrade is $30\u003c/p\u003e",
+              "url": "https://masto.hackers.town/@lmorchard/117643910827317355",
+              "time": "15:53 UTC"
+            },
+            {
+              "content_html": "\u003cp\u003eUpdate: I made it to Valanaar. Turns out nobody wants to talk to me about quests unless I pay for the DLC upgrade. Sigh. Guess I'm hoofing it back to Mulgore. Very pretty here, though.\u003c/p\u003e",
+              "url": "https://masto.hackers.town/@lmorchard/117641685918352204",
+              "time": "06:27 UTC"
+            }
+          ]
+        },
+        {
+          "type": "github",
+          "source_label": "🐙 GitHub",
+          "summary": "95 contribution(s)",
+          "content_html": "Active on lmorchard/decafclaw (95 events/issues/PRs).",
+          "url": "https://github.com/lmorchard/decafclaw"
+        },
+        {
+          "type": "podcast",
+          "source_label": "🎧 Pocket Casts",
+          "summary": "4 episode(s)",
+          "podcasts": [
+            {
+              "podcast_title": "The Vergecast: Ad-Free Edition",
+              "podcast_url": "https://pocketcasts.com/podcast/8b0b13e0-8c29-013e-2d25-0ee3c75e9209",
+              "episode_title": "The gaming business after GTA VI",
+              "episode_url": "https://verge.supportingcast.fm/content/eyJ0IjoicyIsImMiOiIyMzMxNDA3MiIsInUiOiIyNjE4MjQ3IiwiZCI6IjE3OTUxMDE2MjYiLCJrIjoxMDQ5MX18YTZhMWRmZWI5MTI0MmJmNWZkNjZmZDBlM2NmZWE3OTIxNjc4NTA2MmE3M2NlZjY5Y2MwNjk4ZWY3Nzg1OWMzZA.mp3",
+              "time": "15:14 UTC",
+              "duration_min": 40
+            },
+            {
+              "podcast_title": "NPR News Now",
+              "podcast_url": "https://pocketcasts.com/podcast/4511fb30-1f9e-012e-028c-00163e1b201c",
+              "episode_title": "10am ET, November 19 | The latest headlines from NPR",
+              "episode_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/daa02acd-11fd-4d65-bf7c-6470a4d0570e/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb\u0026awEpisodeId=daa02acd-11fd-4d65-bf7c-6470a4d0570e\u0026feed=O9WlY7a5\u0026t=podcast\u0026e=nx-s1-20261119-1000-long\u0026p=500005\u0026d=280\u0026size=4586728",
+              "time": "15:09 UTC",
+              "duration_min": 5
+            },
+            {
+              "podcast_title": "Up First from NPR",
+              "podcast_url": "https://pocketcasts.com/podcast/0d90e750-fab5-0134-ec6b-4114446340cb",
+              "episode_title": "Trump Trilateral Summit In China, House Democratic Leadership, Anthropic IPO",
+              "episode_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/d5a5447c-a547-45a6-8612-df73d1b9b56e/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632\u0026awEpisodeId=d5a5447c-a547-45a6-8612-df73d1b9b56e\u0026feed=HMwRVgVt\u0026t=podcast\u0026e=nx-s1-6047056\u0026p=510318\u0026d=772\u0026size=12362858",
+              "time": "11:03 UTC",
+              "duration_min": 14
+            },
+            {
+              "podcast_title": "NPR News Now",
+              "podcast_url": "https://pocketcasts.com/podcast/4511fb30-1f9e-012e-028c-00163e1b201c",
+              "episode_title": "9pm ET, November 18 | The latest headlines from NPR",
+              "episode_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/3ca34b83-97ad-4f4e-baa7-680c044653df/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb\u0026awEpisodeId=3ca34b83-97ad-4f4e-baa7-680c044653df\u0026feed=O9WlY7a5\u0026t=podcast\u0026e=nx-s1-20261118-2100-long\u0026p=500005\u0026d=280\u0026size=4586728",
+              "time": "02:09 UTC",
+              "duration_min": 5
+            }
+          ]
         }
       ]
     }

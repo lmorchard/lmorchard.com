@@ -543,6 +543,7 @@
       color: var(--text-faint);
     }
 
+    /* Item sublinks for bookmarks, podcasts, posts */
     .item-group {
       margin-top: 8px;
       display: flex;
@@ -558,14 +559,59 @@
       flex-wrap: wrap;
     }
 
-    .item-sublink a {
-      color: var(--text);
-      text-decoration: none;
+    /* Distinguishable Links in Stream */
+    .item-sublink a,
+    .podcast-episode-link,
+    .podcast-show-link,
+    .entry-main a {
+      color: var(--accent-cyan);
+      text-decoration: underline;
+      text-decoration-color: rgba(139, 233, 253, 0.4);
+      text-underline-offset: 2px;
+      transition: color 0.15s, text-decoration-color 0.15s;
     }
 
-    .item-sublink a:hover {
+    .item-sublink a:hover,
+    .podcast-episode-link:hover,
+    .podcast-show-link:hover,
+    .entry-main a:hover {
       color: var(--accent-hover);
+      text-decoration-color: var(--accent-hover);
+    }
+
+    .podcast-show-link {
+      color: var(--text) !important;
+      font-weight: 600;
       text-decoration: underline;
+      text-decoration-color: rgba(248, 248, 242, 0.35) !important;
+    }
+    .podcast-show-link:hover {
+      color: var(--accent-cyan) !important;
+      text-decoration-color: var(--accent-cyan) !important;
+    }
+
+    .podcast-duration {
+      font-family: var(--mono);
+      font-size: 11.5px;
+      color: var(--text-faint);
+    }
+
+    .social-post-item {
+      font-size: 15px;
+      line-height: 1.5;
+      padding-bottom: 6px;
+      border-bottom: 1px dashed var(--border-subtle);
+    }
+    .social-post-item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .social-post-meta {
+      font-family: var(--mono);
+      font-size: 11.5px;
+      color: var(--text-faint);
+      margin-top: 2px;
     }
 
     .item-tag {
@@ -789,6 +835,40 @@
                   <span class="yt-channel">{{ .Channel }}</span>
                 </div>
               </a>
+              {{ else if eq .Type "podcast" }}
+                {{ if .Podcasts }}
+                <div class="item-group">
+                  {{ range .Podcasts }}
+                  <div class="item-sublink">
+                    {{ if .PodcastURL }}
+                    <a class="podcast-show-link" href="{{ .PodcastURL }}">{{ .PodcastTitle }}</a>
+                    {{ else }}
+                    <span class="podcast-show-link">{{ .PodcastTitle }}</span>
+                    {{ end }}
+                    <span>—</span>
+                    <a class="podcast-episode-link" href="{{ .EpisodeURL }}">{{ .EpisodeTitle }}</a>
+                    {{ if .DurationMin }}<span class="podcast-duration">({{ .DurationMin }} min)</span>{{ end }}
+                  </div>
+                  {{ end }}
+                </div>
+                {{ else if .ContentHTML }}
+                <div class="entry-main">{{ .ContentHTML | safeHTML }}</div>
+                {{ end }}
+              {{ else if eq .Type "fediverse" }}
+                {{ if .Posts }}
+                <div class="item-group">
+                  {{ range .Posts }}
+                  <div class="social-post-item">
+                    {{ .ContentHTML | safeHTML }}
+                    <div class="social-post-meta">
+                      <a href="{{ .URL }}">{{ .Time }} ↗</a>
+                    </div>
+                  </div>
+                  {{ end }}
+                </div>
+                {{ else if .ContentHTML }}
+                <div class="entry-main">{{ .ContentHTML | safeHTML }}</div>
+                {{ end }}
               {{ else }}
                 {{ if .ContentHTML }}
                 <div class="entry-main">{{ .ContentHTML | safeHTML }}</div>

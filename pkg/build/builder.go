@@ -128,6 +128,9 @@ func updatePlanFile(buildPath string, bench models.BenchStatus) {
 	foundPlanHeader := false
 
 	for _, line := range lines {
+		if strings.HasPrefix(line, "On the bench:") {
+			continue // skip existing bench line if already in source
+		}
 		newLines = append(newLines, line)
 		if strings.HasPrefix(line, "Plan:") {
 			foundPlanHeader = true

@@ -1,0 +1,365 @@
+package main
+
+import (
+	"encoding/json"
+	"encoding/xml"
+	"flag"
+	"fmt"
+	"net/http"
+	"os"
+	"os/exec"
+	"path/filepath"
+	"sort"
+	"strings"
+	"time"
+
+	"lmorchard.com/pkg/models"
+)
+
+// RawItem mirrors me-to-markdown export JSON items
+type RawItem struct {
+	ID         string                 `json:"id"`
+	Source     string                 `json:"source"`
+	Timestamp  string                 `json:"timestamp"`
+	URL        string                 `json:"url"`
+	Title      string                 `json:"title"`
+	Summary    string                 `json:"summary"`
+	Tags       []string               `json:"tags"`
+	Metadata   map[string]interface{} `json:"metadata"`
+	RawPayload map[string]interface{} `json:"raw_payload"`
+}
+
+// Blog RSS Feed XML
+type BlogRSS struct {
+	Channel struct {
+		Items []struct {
+			Title       string `xml:"title"`
+			Link        string `xml:"link"`
+			PubDate     string `xml:"pubDate"`
+			Description string `xml:"description"`
+		} `xml:"item"`
+	} `xml:"channel"`
+}
+
+func main() {
+	var (
+		sinceDays  = flag.Int("days", 7, "Number of past days to roll up")
+		blogRSSURL = flag.String("blog-rss", "https://blog.lmorchard.com/index.rss", "URL for blog RSS feed")
+		outFile    = flag.String("out", "data/vitality.json", "Output vitality.json path")
+	)
+	flag.Parse()
+
+	now := time.Now().UTC()
+	cutoff := now.AddDate(0, 0, -*sinceDays)
+
+	// 1. Fetch from me-to-markdown export
+	exhaustItems, err := fetchExhaust(*sinceDays)
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Warning: failed to export exhaust: %v\n", err)
+	}
+
+	// 2. Fetch Blog posts from RSS
+	blogItems, err := fetchBlogPosts(*blogRSSURL, cutoff)
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Warning: failed to fetch blog posts: %v\n", err)
+	}
+
+	// 3. Bucket into days (YYYY-MM-DD)
+	dayMap := make(map[string]*models.DayBucket)
+
+	// Pre-populate days
+	for i := 0; i <= *sinceDays; i++ {
+		d := now.AddDate(0, 0, -i)
+		dateStr := d.Format("2006-01-02")
+		label := d.Format("January 02, 2006")
+		badge := ""
+		if i == 0 {
+			badge = "Today"
+		} else if i == 1 {
+			badge = "Yesterday"
+		}
+		dayMap[dateStr] = &models.DayBucket{
+			Date:    dateStr,
+			Label:   label,
+			Badge:   badge,
+			Entries: []models.Entry{},
+		}
+	}
+
+	// Group blog items
+	for _, b := range blogItems {
+		dateStr := b.Date.Format("2006-01-02")
+		if bucket, exists := dayMap[dateStr]; exists {
+			bucket.Entries = append(bucket.Entries, models.Entry{
+				Type:        "blog",
+				SourceLabel: "🧾 Blog Post",
+				Summary:     "blog.lmorchard.com",
+				Title:       b.Title,
+				URL:         b.URL,
+				Excerpt:     b.Excerpt,
+				SVGThumb:    b.SVGThumb,
+			})
+		}
+	}
+
+	// Group Linkding bookmarks by day
+	linkdingByDay := make(map[string][]models.BookmarkItem)
+	for _, item := range exhaustItems["linkding"] {
+		t, err := time.Parse(time.RFC3339, item.Timestamp)
+		if err != nil {
+			continue
+		}
+		dateStr := t.Format("2006-01-02")
+		linkdingByDay[dateStr] = append(linkdingByDay[dateStr], models.BookmarkItem{
+			Title: item.Title,
+			URL:   item.URL,
+			Tags:  item.Tags,
+		})
+	}
+	for dateStr, items := range linkdingByDay {
+		if bucket, exists := dayMap[dateStr]; exists && len(items) > 0 {
+			maxShow := 3
+			shown := items
+			moreURL := ""
+			moreLabel := ""
+			if len(items) > maxShow {
+				shown = items[:maxShow]
+				moreURL = fmt.Sprintf("https://links.lmorchard.com/archive/%s/", strings.ReplaceAll(dateStr[:7], "-", "/"))
+				moreLabel = fmt.Sprintf("+ %d more on links.lmorchard.com →", len(items)-maxShow)
+			}
+			bucket.Entries = append(bucket.Entries, models.Entry{
+				Type:        "links",
+				SourceLabel: "🔗 Linkding",
+				Summary:     fmt.Sprintf("%d bookmark(s)", len(items)),
+				Items:       shown,
+				MoreURL:     moreURL,
+				MoreLabel:   moreLabel,
+			})
+		}
+	}
+
+	// Group Mastodon toots by day
+	mastodonByDay := make(map[string][]models.SocialItem)
+	for _, item := range exhaustItems["mastodon"] {
+		t, err := time.Parse(time.RFC3339, item.Timestamp)
+		if err != nil {
+			continue
+		}
+		dateStr := t.Format("2006-01-02")
+		content := item.Summary
+		if !strings.HasPrefix(content, "<p>") {
+			content = fmt.Sprintf("<p>%s</p>", content)
+		}
+		mastodonByDay[dateStr] = append(mastodonByDay[dateStr], models.SocialItem{
+			ContentHTML: content,
+			URL:         item.URL,
+			Time:        t.Format("15:04 UTC"),
+		})
+	}
+	for dateStr, posts := range mastodonByDay {
+		if bucket, exists := dayMap[dateStr]; exists && len(posts) > 0 {
+			bucket.Entries = append(bucket.Entries, models.Entry{
+				Type:        "fediverse",
+				SourceLabel: "🐘 Fediverse",
+				Summary:     fmt.Sprintf("%d post(s)", len(posts)),
+				Posts:       posts,
+			})
+		}
+	}
+
+	// Group GitHub events
+	githubByDay := make(map[string][]RawItem)
+	for _, item := range exhaustItems["github"] {
+		t, err := time.Parse(time.RFC3339, item.Timestamp)
+		if err != nil {
+			continue
+		}
+		dateStr := t.Format("2006-01-02")
+		githubByDay[dateStr] = append(githubByDay[dateStr], item)
+	}
+	for dateStr, ghItems := range githubByDay {
+		if bucket, exists := dayMap[dateStr]; exists && len(ghItems) > 0 {
+			bucket.Entries = append(bucket.Entries, models.Entry{
+				Type:        "github",
+				SourceLabel: "🐙 GitHub",
+				Summary:     fmt.Sprintf("%d contribution(s)", len(ghItems)),
+				ContentHTML: fmt.Sprintf("Active on %s (%d events/issues/PRs).", ghItems[0].Tags[0], len(ghItems)),
+				URL:         ghItems[0].URL,
+			})
+		}
+	}
+
+	// Group Pocket Casts listens by day
+	podcastsByDay := make(map[string][]models.PodcastItem)
+	for _, item := range exhaustItems["pocketcasts"] {
+		t, err := time.Parse(time.RFC3339, item.Timestamp)
+		if err != nil {
+			continue
+		}
+		dateStr := t.Format("2006-01-02")
+
+		podcastTitle, _ := item.Metadata["podcast"].(string)
+		if podcastTitle == "" && len(item.Tags) > 0 {
+			podcastTitle = item.Tags[0]
+		}
+		if podcastTitle == "" {
+			if pt, ok := item.RawPayload["podcastTitle"].(string); ok && pt != "" {
+				podcastTitle = pt
+			}
+		}
+		if podcastTitle == "" && strings.Contains(item.Title, "NPR") {
+			podcastTitle = "NPR News Now"
+		}
+		if podcastTitle == "" {
+			podcastTitle = "Podcast"
+		}
+		durationSec, _ := item.Metadata["duration"].(float64)
+		if durationSec == 0 {
+			if dInt, ok := item.Metadata["duration"].(int); ok {
+				durationSec = float64(dInt)
+			}
+		}
+
+		podcastUUID, _ := item.Metadata["podcast_uuid"].(string)
+		podcastURL := ""
+		if podcastUUID != "" {
+			podcastURL = fmt.Sprintf("https://pocketcasts.com/podcast/%s", podcastUUID)
+		}
+
+		podcastsByDay[dateStr] = append(podcastsByDay[dateStr], models.PodcastItem{
+			PodcastTitle: podcastTitle,
+			PodcastURL:   podcastURL,
+			EpisodeTitle: item.Title,
+			EpisodeURL:   item.URL,
+			Time:         t.Format("15:04 UTC"),
+			DurationMin:  int(durationSec) / 60,
+		})
+	}
+	for dateStr, pods := range podcastsByDay {
+		if bucket, exists := dayMap[dateStr]; exists && len(pods) > 0 {
+			bucket.Entries = append(bucket.Entries, models.Entry{
+				Type:        "podcast",
+				SourceLabel: "🎧 Pocket Casts",
+				Summary:     fmt.Sprintf("%d episode(s)", len(pods)),
+				Podcasts:    pods,
+			})
+		}
+	}
+
+	// Collect and sort dates newest first
+	var sortedDates []string
+	for d := range dayMap {
+		sortedDates = append(sortedDates, d)
+	}
+	sort.Sort(sort.Reverse(sort.StringSlice(sortedDates)))
+
+	var finalDays []models.DayBucket
+	for _, d := range sortedDates {
+		bucket := dayMap[d]
+		if len(bucket.Entries) > 0 {
+			finalDays = append(finalDays, *bucket)
+		}
+	}
+
+	store := models.VitalityStore{
+		UpdatedAt: now.Format(time.RFC3339),
+		Days:      finalDays,
+	}
+
+	outBytes, err := json.MarshalIndent(store, "", "  ")
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error serializing vitality store: %v\n", err)
+		os.Exit(1)
+	}
+
+	if err := os.MkdirAll(filepath.Dir(*outFile), 0755); err != nil {
+		fmt.Fprintf(os.Stderr, "Error creating output dir: %v\n", err)
+		os.Exit(1)
+	}
+
+	if err := os.WriteFile(*outFile, outBytes, 0644); err != nil {
+		fmt.Fprintf(os.Stderr, "Error writing %s: %v\n", *outFile, err)
+		os.Exit(1)
+	}
+
+	fmt.Printf("Successfully generated %s with %d active day(s).\n", *outFile, len(finalDays))
+}
+
+func fetchExhaust(days int) (map[string][]RawItem, error) {
+	binPath := "me-to-markdown"
+	candidates := []string{
+		"me-to-markdown",
+		"../me-to-markdown/bin/me-to-markdown",
+		"./me-to-markdown/bin/me-to-markdown",
+		"/home/lmorchard/.decafclaw/decafclaw/workspace/me-to-markdown/bin/me-to-markdown",
+	}
+	for _, c := range candidates {
+		if p, err := exec.LookPath(c); err == nil {
+			binPath = p
+			break
+		}
+	}
+
+	cmd := exec.Command(binPath, "export", "--format", "json", "--since", fmt.Sprintf("%dd", days))
+	out, err := cmd.Output()
+	if err != nil {
+		return nil, fmt.Errorf("failed running %s: %w", binPath, err)
+	}
+	var res map[string][]RawItem
+	if err := json.Unmarshal(out, &res); err != nil {
+		return nil, err
+	}
+	return res, nil
+}
+
+type BlogItem struct {
+	Title    string
+	URL      string
+	Date     time.Time
+	Excerpt  string
+	SVGThumb string
+}
+
+func fetchBlogPosts(rssURL string, cutoff time.Time) ([]BlogItem, error) {
+	resp, err := http.Get(rssURL)
+	if err != nil {
+		return nil, err
+	}
+	defer resp.Body.Close()
+
+	var feed BlogRSS
+	if err := xml.NewDecoder(resp.Body).Decode(&feed); err != nil {
+		return nil, err
+	}
+
+	var results []BlogItem
+	for _, it := range feed.Channel.Items {
+		t, err := time.Parse(time.RFC1123Z, it.PubDate)
+		if err != nil {
+			t, _ = time.Parse(time.RFC1123, it.PubDate)
+		}
+		if t.Before(cutoff) {
+			continue
+		}
+
+		desc := it.Description
+		// Extract clean text snippet for excerpt
+		desc = strings.ReplaceAll(desc, "<p>", "")
+		desc = strings.ReplaceAll(desc, "</p>", " ")
+		if idx := strings.Index(desc, "<!--more-->"); idx != -1 {
+			desc = desc[:idx]
+		}
+		desc = strings.TrimSpace(desc)
+		if len(desc) > 200 {
+			desc = desc[:197] + "..."
+		}
+
+		results = append(results, BlogItem{
+			Title:   it.Title,
+			URL:     it.Link,
+			Date:    t,
+			Excerpt: desc,
+		})
+	}
+	return results, nil
+}
