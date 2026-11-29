@@ -35,9 +35,17 @@ jobs:
       - name: Verify there is something to publish
         run: |
           test -d site || { echo "site/ is missing"; exit 1; }
-          count=$(find site -type f | wc -l)
-          echo "site/ contains $count files"
-          test "$count" -gt 0 || { echo "site/ is empty; refusing"; exit 1; }
+
+      - name: Set up Go
+        uses: actions/setup-go@v5
+        with:
+          go-version: '1.24'
+
+      - name: Build site
+        run: |
+          go run ./cmd/site-builder -out-dir dist
+          test -f dist/index.html || { echo "dist/index.html missing"; exit 1; }
+          test -f dist/feed.xml || { echo "dist/feed.xml missing"; exit 1; }
 
       - name: Set up SSH key
         run: |
@@ -46,37 +54,9 @@ jobs:
           chmod 600 ~/.ssh/id_ed25519
           ssh-keyscan -H aerostat02.lmorchard.com >> ~/.ssh/known_hosts
 
-      # Flags are load-bearing and documented in the aerostat02 README:
-      # -rlptvz or -a exit 23 on the root-owned site directory, after
-      # transferring every file correctly -- a red build on a successful deploy,
-      # where the natural response (retry) reproduces it exactly.
-      #
-      # --max-delete stops a broken commit from erasing the site. --exclude
-      # '.git' is defence in depth; the generated Caddy block also hides it.
-      # The excludes are load-bearing, not tidiness. lmorchard.com has a second
-      # publisher: lmorchard/about-me regenerates the front page hourly and
-      # rsyncs it into this same directory. Those paths are not in this repo, so
-      # without the excludes `--delete` would remove them from the live site
-      # within minutes of any push here -- and if they were in this repo, it
-      # would instead revert a fresh build to a stale commit.
-      #
-      # `--exclude` also protects a path from deletion, which is exactly the
-      # property needed. Anchored with a leading slash so `/index.html` does not
-      # also match a deeper `about-me/assets/fxemoji-symbols/index.html`.
-      #
-      # Three entries, and it stays three: everything that generator emits apart
-      # from the two root files goes under about-me/, so a new asset lands inside
-      # an already-excluded directory. This used to enumerate seven files, which
-      # meant any new output was one push away from being deleted here.
-      #
-      # about-me's scripts/publish.sh fails its build if its output stops
-      # matching this list. Change the two together.
       - name: Publish
         run: |
           rsync -rltvz --omit-dir-times --delete --max-delete=500 \
             --exclude '.git' \
-            --exclude '/index.html' \
-            --exclude '/index.json' \
-            --exclude '/about-me/' \
             -e 'ssh -i ~/.ssh/id_ed25519 -o IdentitiesOnly=yes' \
-            ./site/ webdeploy@aerostat02.lmorchard.com:
+            ./dist/ webdeploy@aerostat02.lmorchard.com:

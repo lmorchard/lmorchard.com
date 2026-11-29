@@ -6,6 +6,7 @@ import (
 	"flag"
 	"fmt"
 	"net/http"
+	"net/url"
 	"os"
 	"os/exec"
 	"path/filepath"
@@ -105,6 +106,7 @@ func main() {
 				Title:       b.Title,
 				URL:         b.URL,
 				Excerpt:     b.Excerpt,
+				CoverImage:  b.CoverImage,
 				SVGThumb:    b.SVGThumb,
 			})
 		}
@@ -118,10 +120,15 @@ func main() {
 			continue
 		}
 		dateStr := t.Format("2006-01-02")
+		favURL := ""
+		if item.URL != "" {
+			favURL = fmt.Sprintf("https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=%s&size=32", url.QueryEscape(item.URL))
+		}
 		linkdingByDay[dateStr] = append(linkdingByDay[dateStr], models.BookmarkItem{
-			Title: item.Title,
-			URL:   item.URL,
-			Tags:  item.Tags,
+			Title:      item.Title,
+			URL:        item.URL,
+			FaviconURL: favURL,
+			Tags:       item.Tags,
 		})
 	}
 	for dateStr, items := range linkdingByDay {
@@ -246,8 +253,10 @@ func main() {
 
 		podcastUUID, _ := item.Metadata["podcast_uuid"].(string)
 		podcastURL := ""
+		podcastImg := ""
 		if podcastUUID != "" {
 			podcastURL = fmt.Sprintf("https://pocketcasts.com/podcast/%s", podcastUUID)
+			podcastImg = fmt.Sprintf("https://static.pocketcasts.com/discover/images/400/%s.jpg", podcastUUID)
 		}
 
 		// Sanitize private/subscription episode URLs (Patreon, SupportingCast, signed media URLs)
@@ -259,6 +268,7 @@ func main() {
 		podcastsByDay[dateStr] = append(podcastsByDay[dateStr], models.PodcastItem{
 			PodcastTitle: podcastTitle,
 			PodcastURL:   podcastURL,
+			PodcastImage: podcastImg,
 			EpisodeTitle: item.Title,
 			EpisodeURL:   episodeURL,
 			Time:         t.Format("15:04 UTC"),
@@ -342,11 +352,12 @@ func fetchExhaust(days int) (map[string][]RawItem, error) {
 	return res, nil
 }
 type BlogItem struct {
-	Title    string
-	URL      string
-	Date     time.Time
-	Excerpt  string
-	SVGThumb string
+	Title      string
+	URL        string
+	Date       time.Time
+	Excerpt    string
+	CoverImage string
+	SVGThumb   string
 }
 
 func isPrivatePodcastURL(rawURL string) bool {
@@ -389,6 +400,18 @@ func fetchBlogPosts(rssURL string, cutoff time.Time) ([]BlogItem, error) {
 		}
 
 		desc := it.Description
+
+		// Extract first image if present before or after more
+		coverImg := ""
+		if imgStart := strings.Index(desc, "<img"); imgStart != -1 {
+			if srcStart := strings.Index(desc[imgStart:], "src=\""); srcStart != -1 {
+				srcSub := desc[imgStart+srcStart+5:]
+				if srcEnd := strings.Index(srcSub, "\""); srcEnd != -1 {
+					coverImg = srcSub[:srcEnd]
+				}
+			}
+		}
+
 		// Extract clean text snippet for excerpt
 		desc = strings.ReplaceAll(desc, "<p>", "")
 		desc = strings.ReplaceAll(desc, "</p>", " ")
@@ -401,10 +424,11 @@ func fetchBlogPosts(rssURL string, cutoff time.Time) ([]BlogItem, error) {
 		}
 
 		results = append(results, BlogItem{
-			Title:   it.Title,
-			URL:     it.Link,
-			Date:    t,
-			Excerpt: desc,
+			Title:      it.Title,
+			URL:        it.Link,
+			Date:       t,
+			Excerpt:    desc,
+			CoverImage: coverImg,
 		})
 	}
 	return results, nil

@@ -27,6 +27,7 @@ type Entry struct {
 	Title       string         `json:"title,omitempty"`
 	URL         string         `json:"url,omitempty"`
 	Excerpt     string         `json:"excerpt,omitempty"`
+	CoverImage  string         `json:"cover_image,omitempty"`
 	Channel     string         `json:"channel,omitempty"`
 	SVGThumb    string         `json:"svg_thumb,omitempty"`
 	Items       []BookmarkItem `json:"items,omitempty"`
@@ -38,14 +39,16 @@ type Entry struct {
 }
 
 type BookmarkItem struct {
-	Title string   `json:"title"`
-	URL   string   `json:"url"`
-	Tags  []string `json:"tags,omitempty"`
+	Title      string   `json:"title"`
+	URL        string   `json:"url"`
+	FaviconURL string   `json:"favicon_url,omitempty"`
+	Tags       []string `json:"tags,omitempty"`
 }
 
 type PodcastItem struct {
 	PodcastTitle string `json:"podcast_title"`
 	PodcastURL   string `json:"podcast_url,omitempty"`
+	PodcastImage string `json:"podcast_image,omitempty"`
 	EpisodeTitle string `json:"episode_title"`
 	EpisodeURL   string `json:"episode_url"`
 	Time         string `json:"time,omitempty"`
