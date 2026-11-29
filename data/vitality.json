@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T04:44:46Z",
+  "updated_at": "2026-11-29T05:23:35Z",
   "days": [
     {
       "date": "2026-11-28",
@@ -51,8 +51,8 @@
           "type": "github",
           "source_label": "🐙 GitHub",
           "summary": "1 contribution(s)",
-          "content_html": "Active on lmorchard/decafclaw (1 events/issues/PRs).",
-          "url": "https://github.com/lmorchard/decafclaw/issues/2033"
+          "content_html": "Active on \u003ca href=\"https://github.com/lmorchard/decafclaw\"\u003elmorchard/decafclaw\u003c/a\u003e (1).",
+          "url": "https://github.com/lmorchard"
         },
         {
           "type": "podcast",
@@ -88,7 +88,6 @@
             },
             {
               "podcast_title": "CORE",
-              "podcast_url": "https://pocketcasts.com/podcast/1baeadf0-9787-013b-f33c-0acc26574db2",
               "podcast_image": "https://static.pocketcasts.com/discover/images/400/1baeadf0-9787-013b-f33c-0acc26574db2.jpg",
               "episode_title": "CORE 547: Skunk Ape Yacht Club",
               "episode_url": "",
@@ -144,12 +143,12 @@
               "time": "03:21 UTC"
             },
             {
-              "content_html": "\u003cp\u003e@liz venus hum mentioned yesssss\u003c/p\u003e",
+              "content_html": "\u003cp\u003e\u003cspan class=\"h-card\" translate=\"no\"\u003e\u003ca href=\"https://masto.hackers.town/@liz\" class=\"u-url mention\"\u003e@\u003cspan\u003eliz\u003c/span\u003e\u003c/a\u003e\u003c/span\u003e venus hum mentioned yesssss\u003c/p\u003e",
               "url": "https://masto.hackers.town/@lmorchard/117686249727978651",
               "time": "03:21 UTC"
             },
             {
-              "content_html": "\u003cp\u003eIt is dark and raining. Half my coals went out. Turkey is at 160f. Retreating to the indoors where there's an oven that can take it across the finish line 😔\u003c/p\u003e",
+              "content_html": "\u003cp\u003eIt is dark and raining. Half my coals went out. Turkey is at 160f. Retreating to the indoors where there\u0026#39;s an oven that can take it across the finish line 😔\u003c/p\u003e",
               "url": "https://masto.hackers.town/@lmorchard/117685862807353196",
               "time": "01:42 UTC"
             }
@@ -159,8 +158,8 @@
           "type": "github",
           "source_label": "🐙 GitHub",
           "summary": "156 contribution(s)",
-          "content_html": "Active on lmorchard/ghflow (156 events/issues/PRs).",
-          "url": "https://github.com/lmorchard/ghflow/issues/279"
+          "content_html": "Active on \u003ca href=\"https://github.com/lmorchard/ghflow\"\u003elmorchard/ghflow\u003c/a\u003e (23), \u003ca href=\"https://github.com/lmorchard/decafclaw\"\u003elmorchard/decafclaw\u003c/a\u003e (119), \u003ca href=\"https://github.com/lmorchard/linkding-wishlist-ssg\"\u003elmorchard/linkding-wishlist-ssg\u003c/a\u003e (14).",
+          "url": "https://github.com/lmorchard"
         },
         {
           "type": "podcast",
@@ -178,7 +177,6 @@
             },
             {
               "podcast_title": "The Retro Hour VIP Episodes",
-              "podcast_url": "https://pocketcasts.com/podcast/f025c170-ae7d-013b-f3af-0acc26574db2",
               "podcast_image": "https://static.pocketcasts.com/discover/images/400/f025c170-ae7d-013b-f3af-0acc26574db2.jpg",
               "episode_title": "Spectrum Next Racing Games, Enhanced Amiga Classics and SNES Online - The Retro Hour EP562",
               "episode_url": "",
@@ -238,12 +236,12 @@
               ]
             },
             {
-              "content_html": "\u003cp\u003ePreviously, we'll see how it goes this time https://masto.hackers.town/@lmorchard/115623621673211286\u003c/p\u003e",
+              "content_html": "\u003cp\u003ePreviously, we\u0026#39;ll see how it goes this time \u003ca href=\"https://masto.hackers.town/@lmorchard/115623621673211286\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"\u003e\u003cspan class=\"invisible\"\u003ehttps://\u003c/span\u003e\u003cspan class=\"ellipsis\"\u003emasto.hackers.town/@lmorchard/\u003c/span\u003e\u003cspan class=\"invisible\"\u003e115623621673211286\u003c/span\u003e\u003c/a\u003e\u003c/p\u003e",
               "url": "https://masto.hackers.town/@lmorchard/117685201943546908",
               "time": "22:54 UTC"
             },
             {
-              "content_html": "\u003cp\u003eThe annual grill turkey roast begins. Later than I'd like after a comedy of errors, but heat is applied to bird now. I look bewildered\u003c/p\u003e",
+              "content_html": "\u003cp\u003eThe annual grill turkey roast begins. Later than I\u0026#39;d like after a comedy of errors, but heat is applied to bird now. I look bewildered\u003c/p\u003e",
               "url": "https://masto.hackers.town/@lmorchard/117685189521804670",
               "time": "22:51 UTC",
               "photos": [
@@ -270,8 +268,8 @@
           "type": "github",
           "source_label": "🐙 GitHub",
           "summary": "148 contribution(s)",
-          "content_html": "Active on lmorchard/linkding-wishlist-ssg (148 events/issues/PRs).",
-          "url": "https://github.com/lmorchard/linkding-wishlist-ssg"
+          "content_html": "Active on \u003ca href=\"https://github.com/lmorchard/linkding-wishlist-ssg\"\u003elmorchard/linkding-wishlist-ssg\u003c/a\u003e (22), \u003ca href=\"https://github.com/lmorchard/ghflow\"\u003elmorchard/ghflow\u003c/a\u003e (28), \u003ca href=\"https://github.com/lmorchard/decafclaw\"\u003elmorchard/decafclaw\u003c/a\u003e (98).",
+          "url": "https://github.com/lmorchard"
         },
         {
           "type": "podcast",
@@ -346,7 +344,7 @@
           "summary": "2 post(s)",
           "posts": [
             {
-              "content_html": "\u003cp\u003e@wohali it's (takes a deep breath) The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life\u003c/p\u003e",
+              "content_html": "\u003cp\u003e\u003cspan class=\"h-card\" translate=\"no\"\u003e\u003ca href=\"https://timeloop.cafe/@wohali\" class=\"u-url mention\"\u003e@\u003cspan\u003ewohali\u003c/span\u003e\u003c/a\u003e\u003c/span\u003e it\u0026#39;s (takes a deep breath) The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life\u003c/p\u003e",
               "url": "https://masto.hackers.town/@lmorchard/117675583832211821",
               "time": "06:08 UTC"
             },
@@ -368,8 +366,8 @@
           "type": "github",
           "source_label": "🐙 GitHub",
           "summary": "178 contribution(s)",
-          "content_html": "Active on lmorchard/ghflow (178 events/issues/PRs).",
-          "url": "https://github.com/lmorchard/ghflow"
+          "content_html": "Active on \u003ca href=\"https://github.com/lmorchard/ghflow\"\u003elmorchard/ghflow\u003c/a\u003e (9), \u003ca href=\"https://github.com/lmorchard/linkding-wishlist-ssg\"\u003elmorchard/linkding-wishlist-ssg\u003c/a\u003e (18), \u003ca href=\"https://github.com/lmorchard/decafclaw\"\u003elmorchard/decafclaw\u003c/a\u003e (150), \u003ca href=\"https://github.com/lmorchard/amazon-wishlist-sync\"\u003elmorchard/amazon-wishlist-sync\u003c/a\u003e (1).",
+          "url": "https://github.com/lmorchard"
         },
         {
           "type": "podcast",
@@ -423,7 +421,6 @@
             },
             {
               "podcast_title": "The Vergecast: Ad-Free Edition",
-              "podcast_url": "https://pocketcasts.com/podcast/8b0b13e0-8c29-013e-2d25-0ee3c75e9209",
               "podcast_image": "https://static.pocketcasts.com/discover/images/400/8b0b13e0-8c29-013e-2d25-0ee3c75e9209.jpg",
               "episode_title": "Big Tech is ready to spend even bigger to win in 2028",
               "episode_url": "",
@@ -509,12 +506,12 @@
               ]
             },
             {
-              "content_html": "\u003cp\u003eSometimes I wonder if I should pipe my weeknotes-style blog posts into an email newsletter, if folks would like to read that? All the cool kids are doing it.\n\nBut also, maybe folks wouldn't care to read that, because I'm not one of the cool kids. I dunno, it's all flailing into the void anyway :blobSmileSweating: \n\nhttps://blog.lmorchard.com/tag/weeknotes/\u003c/p\u003e",
+              "content_html": "\u003cp\u003eSometimes I wonder if I should pipe my weeknotes-style blog posts into an email newsletter, if folks would like to read that? All the cool kids are doing it.\u003c/p\u003e\u003cp\u003eBut also, maybe folks wouldn\u0026#39;t care to read that, because I\u0026#39;m not one of the cool kids. I dunno, it\u0026#39;s all flailing into the void anyway :blobSmileSweating: \u003c/p\u003e\u003cp\u003e\u003ca href=\"https://blog.lmorchard.com/tag/weeknotes/\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"\u003e\u003cspan class=\"invisible\"\u003ehttps://\u003c/span\u003e\u003cspan class=\"ellipsis\"\u003eblog.lmorchard.com/tag/weeknot\u003c/span\u003e\u003cspan class=\"invisible\"\u003ees/\u003c/span\u003e\u003c/a\u003e\u003c/p\u003e",
               "url": "https://masto.hackers.town/@lmorchard/117673425270894215",
               "time": "20:59 UTC"
             },
             {
-              "content_html": "\u003cp\u003eSo I'm back on Zephras Isle with my hunter in WoW Forever. Turns out the foxes? They're not really cute little critters.\u003c/p\u003e",
+              "content_html": "\u003cp\u003eSo I\u0026#39;m back on Zephras Isle with my hunter in WoW Forever. Turns out the foxes? They\u0026#39;re not really cute little critters.\u003c/p\u003e",
               "url": "https://masto.hackers.town/@lmorchard/117669790518240206",
               "time": "05:35 UTC",
               "photos": [
@@ -526,7 +523,7 @@
               ]
             },
             {
-              "content_html": "\u003cp\u003e@siege this is the move, yes\u003c/p\u003e",
+              "content_html": "\u003cp\u003e\u003cspan class=\"h-card\" translate=\"no\"\u003e\u003ca href=\"https://masto.hackers.town/@siege\" class=\"u-url mention\"\u003e@\u003cspan\u003esiege\u003c/span\u003e\u003c/a\u003e\u003c/span\u003e this is the move, yes\u003c/p\u003e",
               "url": "https://masto.hackers.town/@lmorchard/117668665732713702",
               "time": "00:49 UTC"
             }
@@ -536,8 +533,8 @@
           "type": "github",
           "source_label": "🐙 GitHub",
           "summary": "41 contribution(s)",
-          "content_html": "Active on lmorchard/decafclaw (41 events/issues/PRs).",
-          "url": "https://github.com/lmorchard/decafclaw/issues/1808"
+          "content_html": "Active on \u003ca href=\"https://github.com/lmorchard/decafclaw\"\u003elmorchard/decafclaw\u003c/a\u003e (35), \u003ca href=\"https://github.com/lmorchard/feed-to-mastodon\"\u003elmorchard/feed-to-mastodon\u003c/a\u003e (1), \u003ca href=\"https://github.com/lmorchard/ghflow\"\u003elmorchard/ghflow\u003c/a\u003e (3), \u003ca href=\"https://github.com/lmorchard/linkding-ssg\"\u003elmorchard/linkding-ssg\u003c/a\u003e (2).",
+          "url": "https://github.com/lmorchard"
         },
         {
           "type": "podcast",
@@ -546,7 +543,6 @@
           "podcasts": [
             {
               "podcast_title": "The Vergecast: Ad-Free Edition",
-              "podcast_url": "https://pocketcasts.com/podcast/8b0b13e0-8c29-013e-2d25-0ee3c75e9209",
               "podcast_image": "https://static.pocketcasts.com/discover/images/400/8b0b13e0-8c29-013e-2d25-0ee3c75e9209.jpg",
               "episode_title": "Jensen Huang is Donald Trump’s Special Boy",
               "episode_url": "",
@@ -635,17 +631,17 @@
           "summary": "3 post(s)",
           "posts": [
             {
-              "content_html": "\u003cp\u003eSpeaking of \"there are no rules\", we just re-watched the \"Shirt Brother\" episode of I Think You Should Leave, last night. (Ignore the bit about bros, also the lyric captions are entirely wrong, but the clip is good)\u003c/p\u003e",
+              "content_html": "\u003cp\u003eSpeaking of \u0026quot;there are no rules\u0026quot;, we just re-watched the \u0026quot;Shirt Brother\u0026quot; episode of I Think You Should Leave, last night. (Ignore the bit about bros, also the lyric captions are entirely wrong, but the clip is good)\u003c/p\u003e",
               "url": "https://masto.hackers.town/@lmorchard/117667265926179879",
               "time": "18:53 UTC"
             },
             {
-              "content_html": "\u003cp\u003e@thomholwerda haha pp\u003c/p\u003e",
+              "content_html": "\u003cp\u003e\u003cspan class=\"h-card\" translate=\"no\"\u003e\u003ca href=\"https://exquisite.social/@thomholwerda\" class=\"u-url mention\"\u003e@\u003cspan\u003ethomholwerda\u003c/span\u003e\u003c/a\u003e\u003c/span\u003e haha pp\u003c/p\u003e",
               "url": "https://masto.hackers.town/@lmorchard/117667245016632079",
               "time": "18:47 UTC"
             },
             {
-              "content_html": "\u003cp\u003eHahaha, nothing matters, there are no rules, everything is so unserious. What the fuck are we even doing? :blobSmileSweating: \n\nI mean, Jensen Huang returning to Nvidia didn't make me start feeling this just now. It just gave the widening gyre another little boost of angular momentum\n\nhttps://www.theverge.com/tech/1039937/nvidia-ceo-jensen-huang-reinstated\u003c/p\u003e",
+              "content_html": "\u003cp\u003eHahaha, nothing matters, there are no rules, everything is so unserious. What the fuck are we even doing? :blobSmileSweating: \u003c/p\u003e\u003cp\u003eI mean, Jensen Huang returning to Nvidia didn\u0026#39;t make me start feeling this just now. It just gave the widening gyre another little boost of angular momentum\u003c/p\u003e\u003cp\u003e\u003ca href=\"https://www.theverge.com/tech/1039937/nvidia-ceo-jensen-huang-reinstated\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"\u003e\u003cspan class=\"invisible\"\u003ehttps://www.\u003c/span\u003e\u003cspan class=\"ellipsis\"\u003etheverge.com/tech/1039937/nvid\u003c/span\u003e\u003cspan class=\"invisible\"\u003eia-ceo-jensen-huang-reinstated\u003c/span\u003e\u003c/a\u003e\u003c/p\u003e",
               "url": "https://masto.hackers.town/@lmorchard/117667231269369119",
               "time": "18:44 UTC"
             }
@@ -655,8 +651,8 @@
           "type": "github",
           "source_label": "🐙 GitHub",
           "summary": "28 contribution(s)",
-          "content_html": "Active on lmorchard/decafclaw (28 events/issues/PRs).",
-          "url": "https://github.com/lmorchard/decafclaw/issues/1683"
+          "content_html": "Active on \u003ca href=\"https://github.com/lmorchard/decafclaw\"\u003elmorchard/decafclaw\u003c/a\u003e (26), \u003ca href=\"https://github.com/lmorchard/ghflow\"\u003elmorchard/ghflow\u003c/a\u003e (2).",
+          "url": "https://github.com/lmorchard"
         },
         {
           "type": "podcast",
@@ -674,7 +670,6 @@
             },
             {
               "podcast_title": "The Vergecast: Ad-Free Edition",
-              "podcast_url": "https://pocketcasts.com/podcast/8b0b13e0-8c29-013e-2d25-0ee3c75e9209",
               "podcast_image": "https://static.pocketcasts.com/discover/images/400/8b0b13e0-8c29-013e-2d25-0ee3c75e9209.jpg",
               "episode_title": "Mike Schur has five minutes to get your attention",
               "episode_url": "",
@@ -683,7 +678,6 @@
             },
             {
               "podcast_title": "Decoder: Ad-Free Edition",
-              "podcast_url": "https://pocketcasts.com/podcast/a8a92810-8c29-013e-55da-025671e558a9",
               "podcast_image": "https://static.pocketcasts.com/discover/images/400/a8a92810-8c29-013e-55da-025671e558a9.jpg",
               "episode_title": "How one router caused the worst ground stop since 9/11",
               "episode_url": "",
@@ -752,7 +746,7 @@
           "summary": "1 post(s)",
           "posts": [
             {
-              "content_html": "\u003cp\u003eEight episodes in on Magic Repo Man, and shit's getting real. Also the compound interest from those loans.\u003c/p\u003e",
+              "content_html": "\u003cp\u003eEight episodes in on Magic Repo Man, and shit\u0026#39;s getting real. Also the compound interest from those loans.\u003c/p\u003e",
               "url": "https://masto.hackers.town/@lmorchard/117658314501806633",
               "time": "04:56 UTC"
             }
@@ -774,7 +768,6 @@
             },
             {
               "podcast_title": "Version History: Ad-Free Edition",
-              "podcast_url": "https://pocketcasts.com/podcast/be6ed180-8c29-013e-232d-0affe4cc5571",
               "podcast_image": "https://static.pocketcasts.com/discover/images/400/be6ed180-8c29-013e-232d-0affe4cc5571.jpg",
               "episode_title": "Tamagotchi: 30 beeping years",
               "episode_url": "",
@@ -840,17 +833,17 @@
           "summary": "7 post(s)",
           "posts": [
             {
-              "content_html": "\u003cp\u003e1 Jameson 2:10\n\"Go forth and bring unto me likenesses of the wall-crawling menace, lest thy wages be withheld.\"\n\nEpistle of Osborn 1:23\n\"Know ye not that I am somewhat of a man of science myself?\"\n\nGospel of Morales 1:8\n\"When wilt thou know that thou art ready? Thou shalt not know, for it is naught but a leap of faith.\"\u003c/p\u003e",
+              "content_html": "\u003cp\u003e1 Jameson 2:10\u003cbr /\u003e\u0026quot;Go forth and bring unto me likenesses of the wall-crawling menace, lest thy wages be withheld.\u0026quot;\u003c/p\u003e\u003cp\u003eEpistle of Osborn 1:23\u003cbr /\u003e\u0026quot;Know ye not that I am somewhat of a man of science myself?\u0026quot;\u003c/p\u003e\u003cp\u003eGospel of Morales 1:8\u003cbr /\u003e\u0026quot;When wilt thou know that thou art ready? Thou shalt not know, for it is naught but a leap of faith.\u0026quot;\u003c/p\u003e",
               "url": "https://masto.hackers.town/@lmorchard/117656385208949092",
               "time": "20:46 UTC"
             },
             {
-              "content_html": "\u003cp\u003eA dumb internet trolling technique I've picked up lately: when someone randomly drops a biblical quotation into a thread as if it's supposed to be taken with great gravitas, i drop a spider-man quote in reponse\n\n1 Parker 15:11\n\"And lo, unto whomsoever great power is given, of him shall great responsibility also be required.\"\u003c/p\u003e",
+              "content_html": "\u003cp\u003eA dumb internet trolling technique I\u0026#39;ve picked up lately: when someone randomly drops a biblical quotation into a thread as if it\u0026#39;s supposed to be taken with great gravitas, i drop a spider-man quote in reponse\u003c/p\u003e\u003cp\u003e1 Parker 15:11\u003cbr /\u003e\u0026quot;And lo, unto whomsoever great power is given, of him shall great responsibility also be required.\u0026quot;\u003c/p\u003e",
               "url": "https://masto.hackers.town/@lmorchard/117656247253433021",
               "time": "20:10 UTC"
             },
             {
-              "content_html": "\u003cp\u003eMinnaloushe has discovered the furnace vents #cats #caturday\u003c/p\u003e",
+              "content_html": "\u003cp\u003eMinnaloushe has discovered the furnace vents \u003ca href=\"https://masto.hackers.town/tags/cats\" class=\"mention hashtag\" rel=\"tag\"\u003e#\u003cspan\u003ecats\u003c/span\u003e\u003c/a\u003e \u003ca href=\"https://masto.hackers.town/tags/caturday\" class=\"mention hashtag\" rel=\"tag\"\u003e#\u003cspan\u003ecaturday\u003c/span\u003e\u003c/a\u003e\u003c/p\u003e",
               "url": "https://masto.hackers.town/@lmorchard/117655759789901430",
               "time": "18:07 UTC",
               "photos": [
@@ -862,7 +855,7 @@
               ]
             },
             {
-              "content_html": "\u003cp\u003eAll hail the squirrel \n\nhttps://www.tiktok.com/t/ZPN2cS2RJ/\u003c/p\u003e",
+              "content_html": "\u003cp\u003eAll hail the squirrel \u003c/p\u003e\u003cp\u003e\u003ca href=\"https://www.tiktok.com/t/ZPN2cS2RJ/\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"\u003e\u003cspan class=\"invisible\"\u003ehttps://www.\u003c/span\u003e\u003cspan class=\"\"\u003etiktok.com/t/ZPN2cS2RJ/\u003c/span\u003e\u003cspan class=\"invisible\"\u003e\u003c/span\u003e\u003c/a\u003e\u003c/p\u003e",
               "url": "https://masto.hackers.town/@lmorchard/117655747236818317",
               "time": "18:03 UTC"
             },
@@ -872,12 +865,12 @@
               "time": "17:22 UTC"
             },
             {
-              "content_html": "\u003cp\u003e@kf it doesn't help that it's dark out already\u003c/p\u003e",
+              "content_html": "\u003cp\u003e\u003cspan class=\"h-card\" translate=\"no\"\u003e\u003ca href=\"https://666.glitchwit.ch/@kf\" class=\"u-url mention\"\u003e@\u003cspan\u003ekf\u003c/span\u003e\u003c/a\u003e\u003c/span\u003e it doesn\u0026#39;t help that it\u0026#39;s dark out already\u003c/p\u003e",
               "url": "https://masto.hackers.town/@lmorchard/117651632559913868",
               "time": "00:37 UTC"
             },
             {
-              "content_html": "\u003cp\u003e@trevorflowers Thanks kindly for the offer!\u003c/p\u003e",
+              "content_html": "\u003cp\u003e\u003cspan class=\"h-card\" translate=\"no\"\u003e\u003ca href=\"https://hachyderm.io/@trevorflowers\" class=\"u-url mention\"\u003e@\u003cspan\u003etrevorflowers\u003c/span\u003e\u003c/a\u003e\u003c/span\u003e Thanks kindly for the offer!\u003c/p\u003e",
               "url": "https://masto.hackers.town/@lmorchard/117651491607731552",
               "time": "00:01 UTC"
             }
@@ -887,8 +880,8 @@
           "type": "github",
           "source_label": "🐙 GitHub",
           "summary": "1 contribution(s)",
-          "content_html": "Active on lmorchard/decafclaw (1 events/issues/PRs).",
-          "url": "https://github.com/lmorchard/decafclaw"
+          "content_html": "Active on \u003ca href=\"https://github.com/lmorchard/decafclaw\"\u003elmorchard/decafclaw\u003c/a\u003e (1).",
+          "url": "https://github.com/lmorchard"
         }
       ]
     },
@@ -918,22 +911,22 @@
           "summary": "4 post(s)",
           "posts": [
             {
-              "content_html": "\u003cp\u003e@wohali Thank you kindly! Hopefully I do not bring shame to your invite tree\u003c/p\u003e",
+              "content_html": "\u003cp\u003e\u003cspan class=\"h-card\" translate=\"no\"\u003e\u003ca href=\"https://timeloop.cafe/@wohali\" class=\"u-url mention\"\u003e@\u003cspan\u003ewohali\u003c/span\u003e\u003c/a\u003e\u003c/span\u003e Thank you kindly! Hopefully I do not bring shame to your invite tree\u003c/p\u003e",
               "url": "https://masto.hackers.town/@lmorchard/117651322625093893",
               "time": "23:18 UTC"
             },
             {
-              "content_html": "\u003cp\u003e@wohali You can hit me up at me@lmorchard.com if you like, please and thank you\u003c/p\u003e",
+              "content_html": "\u003cp\u003e\u003cspan class=\"h-card\" translate=\"no\"\u003e\u003ca href=\"https://timeloop.cafe/@wohali\" class=\"u-url mention\"\u003e@\u003cspan\u003ewohali\u003c/span\u003e\u003c/a\u003e\u003c/span\u003e You can hit me up at me@lmorchard.com if you like, please and thank you\u003c/p\u003e",
               "url": "https://masto.hackers.town/@lmorchard/117651296583280887",
               "time": "23:11 UTC"
             },
             {
-              "content_html": "\u003cp\u003eAny friendos out there got a lobste.rs account and care to float me an invite? I've been meaning to beg someone for an invite for a few years, but keep putting it off.\u003c/p\u003e",
+              "content_html": "\u003cp\u003eAny friendos out there got a lobste.rs account and care to float me an invite? I\u0026#39;ve been meaning to beg someone for an invite for a few years, but keep putting it off.\u003c/p\u003e",
               "url": "https://masto.hackers.town/@lmorchard/117651288919564922",
               "time": "23:10 UTC"
             },
             {
-              "content_html": "\u003cp\u003eThis is dumb. But, I suddenly very very much want a USB CB Radio microphone to use for meetings at work. Why, brain? https://www.amazon.com/HYSHIKRA-Programmable-Without-Speaker-Function/dp/B0D9LRC6HH\u003c/p\u003e",
+              "content_html": "\u003cp\u003eThis is dumb. But, I suddenly very very much want a USB CB Radio microphone to use for meetings at work. Why, brain? \u003ca href=\"https://www.amazon.com/HYSHIKRA-Programmable-Without-Speaker-Function/dp/B0D9LRC6HH\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"\u003e\u003cspan class=\"invisible\"\u003ehttps://www.\u003c/span\u003e\u003cspan class=\"ellipsis\"\u003eamazon.com/HYSHIKRA-Programmab\u003c/span\u003e\u003cspan class=\"invisible\"\u003ele-Without-Speaker-Function/dp/B0D9LRC6HH\u003c/span\u003e\u003c/a\u003e\u003c/p\u003e",
               "url": "https://masto.hackers.town/@lmorchard/117650574361292852",
               "time": "20:08 UTC",
               "photos": [
@@ -950,8 +943,8 @@
           "type": "github",
           "source_label": "🐙 GitHub",
           "summary": "1 contribution(s)",
-          "content_html": "Active on lmorchard/ghflow (1 events/issues/PRs).",
-          "url": "https://github.com/lmorchard/ghflow"
+          "content_html": "Active on \u003ca href=\"https://github.com/lmorchard/ghflow\"\u003elmorchard/ghflow\u003c/a\u003e (1).",
+          "url": "https://github.com/lmorchard"
         },
         {
           "type": "podcast",
@@ -987,7 +980,6 @@
             },
             {
               "podcast_title": "The Vergecast: Ad-Free Edition",
-              "podcast_url": "https://pocketcasts.com/podcast/8b0b13e0-8c29-013e-2d25-0ee3c75e9209",
               "podcast_image": "https://static.pocketcasts.com/discover/images/400/8b0b13e0-8c29-013e-2d25-0ee3c75e9209.jpg",
               "episode_title": "The week everything fell apart",
               "episode_url": "",
@@ -996,7 +988,6 @@
             },
             {
               "podcast_title": "CORE",
-              "podcast_url": "https://pocketcasts.com/podcast/1baeadf0-9787-013b-f33c-0acc26574db2",
               "podcast_image": "https://static.pocketcasts.com/discover/images/400/1baeadf0-9787-013b-f33c-0acc26574db2.jpg",
               "episode_title": "CORE 546: Grand Theft Awardshow",
               "episode_url": "",
@@ -1031,17 +1022,17 @@
               "time": "18:38 UTC"
             },
             {
-              "content_html": "\u003cp\u003e@thomasfuchs A slopmake, like a demake?\u003c/p\u003e",
+              "content_html": "\u003cp\u003e\u003cspan class=\"h-card\" translate=\"no\"\u003e\u003ca href=\"https://hachyderm.io/@thomasfuchs\" class=\"u-url mention\"\u003e@\u003cspan\u003ethomasfuchs\u003c/span\u003e\u003c/a\u003e\u003c/span\u003e A slopmake, like a demake?\u003c/p\u003e",
               "url": "https://masto.hackers.town/@lmorchard/117644484792644187",
               "time": "18:19 UTC"
             },
             {
-              "content_html": "\u003cp\u003e@zygmyd well, the main game comes with the subscription. The upgrade is $30\u003c/p\u003e",
+              "content_html": "\u003cp\u003e\u003cspan class=\"h-card\" translate=\"no\"\u003e\u003ca href=\"https://toot.cat/@zygmyd\" class=\"u-url mention\"\u003e@\u003cspan\u003ezygmyd\u003c/span\u003e\u003c/a\u003e\u003c/span\u003e well, the main game comes with the subscription. The upgrade is $30\u003c/p\u003e",
               "url": "https://masto.hackers.town/@lmorchard/117643910827317355",
               "time": "15:53 UTC"
             },
             {
-              "content_html": "\u003cp\u003eUpdate: I made it to Valanaar. Turns out nobody wants to talk to me about quests unless I pay for the DLC upgrade. Sigh. Guess I'm hoofing it back to Mulgore. Very pretty here, though.\u003c/p\u003e",
+              "content_html": "\u003cp\u003eUpdate: I made it to Valanaar. Turns out nobody wants to talk to me about quests unless I pay for the DLC upgrade. Sigh. Guess I\u0026#39;m hoofing it back to Mulgore. Very pretty here, though.\u003c/p\u003e",
               "url": "https://masto.hackers.town/@lmorchard/117641685918352204",
               "time": "06:27 UTC"
             }
@@ -1051,8 +1042,8 @@
           "type": "github",
           "source_label": "🐙 GitHub",
           "summary": "76 contribution(s)",
-          "content_html": "Active on lmorchard/decafclaw (76 events/issues/PRs).",
-          "url": "https://github.com/lmorchard/decafclaw"
+          "content_html": "Active on \u003ca href=\"https://github.com/lmorchard/decafclaw\"\u003elmorchard/decafclaw\u003c/a\u003e (76).",
+          "url": "https://github.com/lmorchard"
         },
         {
           "type": "podcast",
@@ -1061,7 +1052,6 @@
           "podcasts": [
             {
               "podcast_title": "The Vergecast: Ad-Free Edition",
-              "podcast_url": "https://pocketcasts.com/podcast/8b0b13e0-8c29-013e-2d25-0ee3c75e9209",
               "podcast_image": "https://static.pocketcasts.com/discover/images/400/8b0b13e0-8c29-013e-2d25-0ee3c75e9209.jpg",
               "episode_title": "The gaming business after GTA VI",
               "episode_url": "",

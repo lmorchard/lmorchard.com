@@ -135,7 +135,8 @@ func updatePlanFile(buildPath string, bench models.BenchStatus) {
 		if strings.HasPrefix(line, "Plan:") {
 			foundPlanHeader = true
 			if bench.Status != "" {
-				newLines = append(newLines, fmt.Sprintf("On the bench: %s", bench.Status))
+				plainStatus := stripHTMLTags(bench.Status)
+				newLines = append(newLines, fmt.Sprintf("On the bench: %s", plainStatus))
 				newLines = append(newLines, "")
 			}
 		}
@@ -144,6 +145,25 @@ func updatePlanFile(buildPath string, bench models.BenchStatus) {
 	if foundPlanHeader {
 		_ = os.WriteFile(planPath, []byte(strings.Join(newLines, "\n")), 0644)
 	}
+}
+
+func stripHTMLTags(s string) string {
+	var b strings.Builder
+	inTag := false
+	for _, r := range s {
+		if r == '<' {
+			inTag = true
+			continue
+		}
+		if r == '>' {
+			inTag = false
+			continue
+		}
+		if !inTag {
+			b.WriteRune(r)
+		}
+	}
+	return b.String()
 }
 
 func copyFile(src, dest string) error {

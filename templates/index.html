@@ -193,45 +193,23 @@
       border-color: var(--accent);
     }
 
-    .bench-banner {
-      background: rgba(30, 26, 42, 0.7);
-      border: 1px solid var(--border);
-      border-left: 3px solid var(--accent-green);
-      border-radius: 4px;
-      padding: 14px 18px;
-      margin-bottom: 48px;
-      display: flex;
-      align-items: baseline;
-      gap: 14px;
+    .bench-content {
+      font-size: 15.5px;
+      color: var(--text);
+      line-height: 1.6;
     }
 
-    .bench-label {
-      font-family: var(--mono);
-      font-size: 11px;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--accent-green);
-      flex-shrink: 0;
-      display: flex;
-      align-items: center;
-      gap: 6px;
+    .bench-content a {
+      color: var(--accent-cyan);
+      text-decoration: underline;
+      text-decoration-color: rgba(139, 233, 253, 0.4);
+      text-underline-offset: 2px;
+      transition: color 0.15s, text-decoration-color 0.15s;
     }
 
-    .bench-label::before {
-      content: "";
-      display: inline-block;
-      width: 7px;
-      height: 7px;
-      background: var(--accent-green);
-      border-radius: 50%;
-      box-shadow: 0 0 6px var(--accent-green);
-    }
-
-    .bench-text {
-      font-size: 14.5px;
-      color: var(--text-muted);
-      line-height: 1.45;
+    .bench-content a:hover {
+      color: var(--accent-hover);
+      text-decoration-color: var(--accent-hover);
     }
 
     section {
@@ -411,6 +389,12 @@
       font-weight: 600;
       padding: 2px 7px 2px 0;
       border-radius: 3px;
+      text-decoration: none;
+      transition: opacity 0.15s;
+    }
+    .source-label:hover {
+      opacity: 0.8;
+      text-decoration: underline;
     }
     .source-blog { color: var(--accent-orange); }
     .source-links { color: var(--accent-cyan); }
@@ -665,8 +649,28 @@
     .social-post-item {
       font-size: 15px;
       line-height: 1.5;
-      padding-bottom: 6px;
+      padding-bottom: 8px;
       border-bottom: 1px dashed var(--border-subtle);
+    }
+    .social-post-item p {
+      margin-bottom: 6px;
+    }
+    .social-post-item p:last-of-type {
+      margin-bottom: 0;
+    }
+    .social-post-item a {
+      color: var(--accent-cyan);
+      text-decoration: underline;
+      text-decoration-color: rgba(139, 233, 253, 0.4);
+      text-underline-offset: 2px;
+      transition: color 0.15s, text-decoration-color 0.15s;
+    }
+    .social-post-item a:hover {
+      color: var(--accent-hover);
+      text-decoration-color: var(--accent-hover);
+    }
+    .social-post-item .invisible {
+      display: none;
     }
     .social-post-item:last-child {
       border-bottom: none;
@@ -816,15 +820,18 @@
     </header>
 
     {{ if .Bench.Status }}
-    <div class="bench-banner">
-      <span class="bench-label">On the bench</span>
-      <div class="bench-text">{{ .Bench.Status }}</div>
-    </div>
+    <section class="bench-section">
+      <div class="section-header">
+        <span class="section-title">Status</span>
+        <span class="section-meta">On the bench</span>
+      </div>
+      <div class="bench-content">{{ .Bench.Status | safeHTML }}</div>
+    </section>
     {{ end }}
 
     <section class="outposts">
       <div class="section-header">
-        <span class="section-title">Outposts &amp; Collections</span>
+        <span class="section-title">Outposts</span>
         <span class="section-meta">Independent Nodes</span>
       </div>
       <div class="outposts-grid">
@@ -868,7 +875,7 @@
 
     <section class="vitality">
       <div class="section-header">
-        <span class="section-title">Vitality Log</span>
+        <span class="section-title">Log</span>
         <div class="section-meta">
           <span>Rolling 7-day Digest</span>
           <a class="feed-badge" href="/feed.xml">RSS Feed</a>
@@ -886,7 +893,21 @@
             {{ range .Entries }}
             <li class="entry">
               <div class="entry-meta">
-                <span class="source-label source-{{ .Type }}">{{ .SourceLabel }}</span>
+                {{ if eq .Type "blog" }}
+                <a class="source-label source-blog" href="https://blog.lmorchard.com">{{ .SourceLabel }}</a>
+                {{ else if eq .Type "links" }}
+                <a class="source-label source-links" href="https://links.lmorchard.com">{{ .SourceLabel }}</a>
+                {{ else if eq .Type "fediverse" }}
+                <a class="source-label source-fediverse" href="https://masto.hackers.town/@lmorchard">{{ .SourceLabel }}</a>
+                {{ else if eq .Type "github" }}
+                <a class="source-label source-github" href="https://github.com/lmorchard">{{ .SourceLabel }}</a>
+                {{ else if eq .Type "podcast" }}
+                <a class="source-label source-podcast" href="https://pocketcasts.com">{{ .SourceLabel }}</a>
+                {{ else if eq .Type "youtube" }}
+                <a class="source-label source-youtube" href="https://www.youtube.com/@LesOrchard">{{ .SourceLabel }}</a>
+                {{ else }}
+                <span class="source-label">{{ .SourceLabel }}</span>
+                {{ end }}
                 {{ if .Summary }}<span>· {{ .Summary }}</span>{{ end }}
                 {{ if .Time }}<span>· {{ .Time }}</span>{{ end }}
               </div>
@@ -1017,12 +1038,12 @@
         <span class="identity-val"><code>finger lmorchard@lmorchard.com</code> (<a href="/plan.txt">plan.txt</a>)</span>
       </div>
       <div class="identity-item">
-        <span class="identity-label">Cryptographic Identity</span>
-        <span class="identity-val"><a href="/pubkey.asc">PGP Key</a> · <a href="/.well-known/webfinger">Webfinger</a></span>
+        <span class="identity-label">Machine Feeds</span>
+        <span class="identity-val"><a href="/feed.xml">RSS Omnibus</a> · <a href="/index.json">Vitality JSON</a> · <a href="/subs.opml">Feeds OPML</a></span>
       </div>
       <div class="identity-item">
-        <span class="identity-label">Machine Feeds</span>
-        <span class="identity-val"><a href="/feed.xml">RSS Omnibus</a> · <a href="/index.json">Vitality JSON</a> · <a href="/subs.opml">OPML</a></span>
+        <span class="identity-label">Fediverse Discovery</span>
+        <span class="identity-val"><a href="/.well-known/webfinger">RFC 7033 Webfinger</a></span>
       </div>
     </div>
 

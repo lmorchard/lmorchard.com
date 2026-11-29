@@ -1,0 +1,29 @@
+{
+  "subject": "acct:lmorchard@lmorchard.com",
+  "aliases": [
+    "https://masto.hackers.town/@lmorchard",
+    "https://masto.hackers.town/users/lmorchard",
+    "acct:lmorchard@masto.hackers.town"
+  ],
+  "links": [
+    {
+      "rel": "http://webfinger.net/rel/profile-page",
+      "type": "text/html",
+      "href": "https://masto.hackers.town/@lmorchard"
+    },
+    {
+      "rel": "self",
+      "type": "application/activity+json",
+      "href": "https://masto.hackers.town/users/lmorchard"
+    },
+    {
+      "rel": "http://ostatus.org/schema/1.0/subscribe",
+      "template": "https://masto.hackers.town/authorize_interaction?uri={uri}"
+    },
+    {
+      "rel": "http://webfinger.net/rel/avatar",
+      "type": "image/jpeg",
+      "href": "https://cdn.masto.host/mastohackerstown/accounts/avatars/114/325/975/993/066/577/original/0a94aca11347fa4e.jpg"
+    }
+  ]
+}

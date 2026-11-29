@@ -161,7 +161,12 @@ func main() {
 			continue
 		}
 		dateStr := t.Format("2006-01-02")
-		content := item.Summary
+		content := ""
+		if rawContent, ok := item.RawPayload["content"].(string); ok && rawContent != "" {
+			content = rawContent
+		} else {
+			content = item.Summary
+		}
 		if !strings.HasPrefix(content, "<p>") {
 			content = fmt.Sprintf("<p>%s</p>", content)
 		}
@@ -210,12 +215,37 @@ func main() {
 	}
 	for dateStr, ghItems := range githubByDay {
 		if bucket, exists := dayMap[dateStr]; exists && len(ghItems) > 0 {
+			repoCounts := make(map[string]int)
+			for _, it := range ghItems {
+				r := ""
+				if len(it.Tags) > 0 {
+					r = it.Tags[0]
+				}
+				if r == "" {
+					if repoMap, ok := it.RawPayload["repo"].(map[string]interface{}); ok {
+						if name, ok := repoMap["Name"].(string); ok {
+							r = name
+						}
+					}
+				}
+				if r == "" {
+					r = "lmorchard"
+				}
+				repoCounts[r]++
+			}
+
+			var parts []string
+			for repoName, count := range repoCounts {
+				repoURL := fmt.Sprintf("https://github.com/%s", repoName)
+				parts = append(parts, fmt.Sprintf("<a href=\"%s\">%s</a> (%d)", repoURL, repoName, count))
+			}
+
 			bucket.Entries = append(bucket.Entries, models.Entry{
 				Type:        "github",
 				SourceLabel: "🐙 GitHub",
 				Summary:     fmt.Sprintf("%d contribution(s)", len(ghItems)),
-				ContentHTML: fmt.Sprintf("Active on %s (%d events/issues/PRs).", ghItems[0].Tags[0], len(ghItems)),
-				URL:         ghItems[0].URL,
+				ContentHTML: fmt.Sprintf("Active on %s.", strings.Join(parts, ", ")),
+				URL:         "https://github.com/lmorchard",
 			})
 		}
 	}
@@ -251,18 +281,21 @@ func main() {
 			}
 		}
 
+		// Sanitize private/subscription episode URLs (Patreon, SupportingCast, signed media URLs)
+		episodeURL := item.URL
+		isPrivate := isPrivatePodcastURL(episodeURL)
+		if isPrivate {
+			episodeURL = ""
+		}
+
 		podcastUUID, _ := item.Metadata["podcast_uuid"].(string)
 		podcastURL := ""
 		podcastImg := ""
 		if podcastUUID != "" {
-			podcastURL = fmt.Sprintf("https://pocketcasts.com/podcast/%s", podcastUUID)
+			if !isPrivate {
+				podcastURL = fmt.Sprintf("https://pocketcasts.com/podcast/%s", podcastUUID)
+			}
 			podcastImg = fmt.Sprintf("https://static.pocketcasts.com/discover/images/400/%s.jpg", podcastUUID)
-		}
-
-		// Sanitize private/subscription episode URLs (Patreon, SupportingCast, signed media URLs)
-		episodeURL := item.URL
-		if isPrivatePodcastURL(episodeURL) {
-			episodeURL = ""
 		}
 
 		podcastsByDay[dateStr] = append(podcastsByDay[dateStr], models.PodcastItem{

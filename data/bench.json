@@ -1,5 +1,5 @@
 {
-  "status": "Cloning 2.4GHz motorized blind remotes with ESP32, headless KiCad carrier boards on the scavenger fleet, and building a Go apex site.",
+  "status": "Cloning 2.4GHz motorized blind remotes with ESP32 (<a href=\"https://blog.lmorchard.com/2026/11/19/w47/#the-sun-was-a-deadly-laser\">writeup</a>, <a href=\"https://github.com/lmorchard/kitchen-blinds-controller\">repo</a>), headless KiCad carrier boards on the scavenger fleet, and building a Go apex site.",
   "updated_at": "2026-11-29T00:32:45Z",
   "source": "decafclaw-bench-sync"
 }
