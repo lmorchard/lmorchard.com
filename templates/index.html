@@ -590,23 +590,21 @@
       margin-top: 8px;
       display: flex;
       flex-direction: column;
-      gap: 10px;
+      gap: 12px;
     }
 
     .item-sublink {
       font-size: 15px;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      flex-wrap: wrap;
+      line-height: 1.5;
     }
 
     .link-favicon {
       width: 16px;
       height: 16px;
       border-radius: 3px;
-      flex-shrink: 0;
-      vertical-align: middle;
+      margin-right: 7px;
+      vertical-align: -2px;
+      display: inline-block;
       opacity: 0.85;
     }
 
@@ -614,8 +612,9 @@
       width: 20px;
       height: 20px;
       border-radius: 4px;
-      flex-shrink: 0;
-      vertical-align: middle;
+      margin-right: 7px;
+      vertical-align: -4px;
+      display: inline-block;
       border: 1px solid var(--border-subtle);
     }
 
@@ -684,6 +683,9 @@
       border-radius: 3px;
       text-decoration: none !important;
       display: inline-block;
+      white-space: nowrap;
+      margin-left: 4px;
+      vertical-align: baseline;
       transition: color 0.15s, border-color 0.15s;
     }
     .item-tag:hover {
@@ -964,7 +966,7 @@
                     <img class="link-favicon" src="{{ .FaviconURL }}" alt="" loading="lazy" />
                     {{ end }}
                     <a href="{{ .URL }}">{{ .Title }}</a>
-                    {{ range .Tags }}<a class="item-tag" href="https://links.lmorchard.com/tags/{{ . }}/">#{{ . }}</a>{{ end }}
+                    {{ range .Tags }} <a class="item-tag" href="https://links.lmorchard.com/tags/{{ . }}/">#{{ . }}</a>{{ end }}
                   </div>
                   {{ end }}
                   {{ if .MoreURL }}
