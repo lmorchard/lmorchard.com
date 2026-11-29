@@ -21,7 +21,7 @@
 
       resolveInk() {
         const probe = document.createElement("div");
-        probe.style.color = "var(--pattern-ink)";
+        probe.style.color = "var(--theme-pattern-ink)";
         probe.style.display = "none";
         document.documentElement.appendChild(probe);
         const ink = getComputedStyle(probe).color;
