@@ -1,48 +1,25 @@
 # lmorchard.com
 
-This repo holds the hand-maintained content for lmorchard.com. There is no build
-step. Edit the files in `site/` directly.
+The apex outpost and personal directory for Les Orchard.
 
-`site/plan.txt` also answers `finger lmorchard@lmorchard.com`, through a symlink
-that the aerostat02 repo declares.
+Contains:
+- Static roots: `site/` (`resume.*`, `images/`, `plan.txt`, `.well-known/`, etc.)
+- Ingestion tool: `cmd/ingest-vitality` (harvests `me-to-markdown` exhaust cache + blog RSS)
+- Site builder: `cmd/site-builder` (Go static site generator compiling `dist/` with 10 PRINT maze & vitality log)
 
-## Publish
+## Building & Publishing
 
-Push to `main`. The workflow in `.github/workflows/publish.yml` then rsyncs
-`site/` to the server.
-
-To publish by hand, use the helper in the
-[aerostat02](https://github.com/lmorchard/aerostat02.lmorchard.com) repo:
+Builds locally or from homelab cron without Docker:
 
 ```bash
-make publish SITE=lmorchard.com     # add DRY_RUN=1 to preview
+make ingest     # optional: pull latest exhaust into data/vitality.json
+make build      # compiles static assets + templates into dist/
+make run        # preview locally on port 8000
+make deploy     # rsyncs dist/ to aerostat02 via SSH key
 ```
 
-Use the flags `-rltvz --omit-dir-times`. Do not use `-a` or `-p`. The site
-directory belongs to root, so those two flags exit 23 after they transfer every
-file correctly.
+## Architecture
 
-## Excluding paths
-
-`lmorchard/about-me` rebuilds the front page every hour. It writes three paths
-into the same directory:
-
-- `index.html`
-- `index.json`
-- `about-me/`
-
-This repo publishes with `rsync --delete` and excludes those three paths. Do not
-add them here. If a file is committed here and generated there, every push
-replaces the fresh copy with a stale one.
-
-## Rotate the deploy key
-
-`sshd` forces the `DEPLOY_SSH_KEY` secret through `rrsync` and confines it to
-`/srv/www/lmorchard.com`. That limit matters because aerostat02 is a Tailscale
-node.
-
-1. Make a new key pair.
-2. Put the public half in `deploy_keys` on the `lmorchard.com` entry in the
-   aerostat02 repo.
-3. Run the playbook.
-4. Replace the `DEPLOY_SSH_KEY` secret.
+1. `data/vitality.json`: Rolling 7–10 day digest of Linkding bookmarks, Mastodon posts, blog writeups, podcasts, and GitHub events.
+2. `data/bench.json`: Current maker status ("On the bench") synthesized from explicit Obsidian `# on the bench` notes and public exhaust.
+3. `dist/`: Single source of truth rsynced with `--delete` to `/srv/www/lmorchard.com`.

@@ -117,7 +117,11 @@ func GenerateVitalityRSS(baseURL string, store models.VitalityStore, bench model
 					} else {
 						sb.WriteString(fmt.Sprintf("<strong>%s</strong>: ", pod.PodcastTitle))
 					}
-					sb.WriteString(fmt.Sprintf("<a href=\"%s\">%s</a>", pod.EpisodeURL, pod.EpisodeTitle))
+					if pod.EpisodeURL != "" {
+						sb.WriteString(fmt.Sprintf("<a href=\"%s\">%s</a>", pod.EpisodeURL, pod.EpisodeTitle))
+					} else {
+						sb.WriteString(fmt.Sprintf("<span>%s</span>", pod.EpisodeTitle))
+					}
 					if pod.DurationMin > 0 {
 						sb.WriteString(fmt.Sprintf(" (%d min)", pod.DurationMin))
 					}
