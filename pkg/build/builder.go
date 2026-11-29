@@ -9,6 +9,7 @@ import (
 	"path/filepath"
 	"strings"
 
+	"lmorchard.com/design"
 	"lmorchard.com/pkg/feed"
 	"lmorchard.com/pkg/models"
 )
@@ -25,6 +26,12 @@ type TemplateData struct {
 	BaseURL  string
 	Bench    models.BenchStatus
 	Vitality models.VitalityStore
+
+	// DesignCSS and DesignJS are the shared outpost design language, inlined
+	// into the page rather than fetched. Typed template.CSS / template.JS so
+	// html/template does not run them through its contextual escapers.
+	DesignCSS template.CSS
+	DesignJS  template.JS
 }
 
 func BuildSite(cfg Config) error {
@@ -103,9 +110,11 @@ func BuildSite(cfg Config) error {
 	defer outFile.Close()
 
 	data := TemplateData{
-		BaseURL:  cfg.BaseURL,
-		Bench:    bench,
-		Vitality: vitality,
+		BaseURL:   cfg.BaseURL,
+		Bench:     bench,
+		Vitality:  vitality,
+		DesignCSS: design.CSS(),
+		DesignJS:  design.MazeJS(),
 	}
 
 	if err := tmpl.Execute(outFile, data); err != nil {
