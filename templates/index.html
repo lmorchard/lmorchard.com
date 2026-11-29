@@ -409,9 +409,8 @@
 
     .source-label {
       font-weight: 600;
-      padding: 2px 7px;
+      padding: 2px 7px 2px 0;
       border-radius: 3px;
-      background: rgba(255, 255, 255, 0.04);
     }
     .source-blog { color: var(--accent-orange); }
     .source-links { color: var(--accent-cyan); }
@@ -596,15 +595,19 @@
     .item-sublink {
       font-size: 15px;
       line-height: 1.5;
+      display: grid;
+      grid-template-columns: 20px 1fr;
+      align-items: baseline;
+      gap: 10px;
     }
 
     .link-favicon {
       width: 16px;
       height: 16px;
       border-radius: 3px;
-      margin-right: 7px;
-      vertical-align: -2px;
-      display: inline-block;
+      justify-self: center;
+      align-self: center;
+      display: block;
       opacity: 0.85;
     }
 
@@ -612,10 +615,14 @@
       width: 20px;
       height: 20px;
       border-radius: 4px;
-      margin-right: 7px;
-      vertical-align: -4px;
-      display: inline-block;
+      justify-self: center;
+      align-self: center;
+      display: block;
       border: 1px solid var(--border-subtle);
+    }
+
+    .item-sublink-body {
+      min-width: 0;
     }
 
     /* Distinguishable Links in Stream */
@@ -671,6 +678,19 @@
       font-size: 11.5px;
       color: var(--text-faint);
       margin-top: 2px;
+    }
+
+    .social-post-meta a {
+      color: var(--accent-cyan);
+      text-decoration: underline;
+      text-decoration-color: rgba(139, 233, 253, 0.4);
+      text-underline-offset: 2px;
+      transition: color 0.15s, text-decoration-color 0.15s;
+    }
+
+    .social-post-meta a:hover {
+      color: var(--accent-hover);
+      text-decoration-color: var(--accent-hover);
     }
 
     .item-tag {
@@ -900,19 +920,23 @@
                   <div class="item-sublink">
                     {{ if .PodcastImage }}
                     <img class="podcast-logo" src="{{ .PodcastImage }}" alt="{{ .PodcastTitle }}" loading="lazy" />
-                    {{ end }}
-                    {{ if .PodcastURL }}
-                    <a class="podcast-show-link" href="{{ .PodcastURL }}">{{ .PodcastTitle }}</a>
                     {{ else }}
-                    <span class="podcast-show-link">{{ .PodcastTitle }}</span>
+                    <span></span>
                     {{ end }}
-                    <span>—</span>
-                    {{ if .EpisodeURL }}
-                    <a class="podcast-episode-link" href="{{ .EpisodeURL }}">{{ .EpisodeTitle }}</a>
-                    {{ else }}
-                    <span class="entry-title">{{ .EpisodeTitle }}</span>
-                    {{ end }}
-                    {{ if .DurationMin }}<span class="podcast-duration">({{ .DurationMin }} min)</span>{{ end }}
+                    <div class="item-sublink-body">
+                      {{ if .PodcastURL }}
+                      <a class="podcast-show-link" href="{{ .PodcastURL }}">{{ .PodcastTitle }}</a>
+                      {{ else }}
+                      <span class="podcast-show-link">{{ .PodcastTitle }}</span>
+                      {{ end }}
+                      <span>—</span>
+                      {{ if .EpisodeURL }}
+                      <a class="podcast-episode-link" href="{{ .EpisodeURL }}">{{ .EpisodeTitle }}</a>
+                      {{ else }}
+                      <span class="entry-title">{{ .EpisodeTitle }}</span>
+                      {{ end }}
+                      {{ if .DurationMin }}<span class="podcast-duration">({{ .DurationMin }} min)</span>{{ end }}
+                    </div>
                   </div>
                   {{ end }}
                 </div>
@@ -964,9 +988,13 @@
                   <div class="item-sublink">
                     {{ if .FaviconURL }}
                     <img class="link-favicon" src="{{ .FaviconURL }}" alt="" loading="lazy" />
+                    {{ else }}
+                    <span></span>
                     {{ end }}
-                    <a href="{{ .URL }}">{{ .Title }}</a>
-                    {{ range .Tags }} <a class="item-tag" href="https://links.lmorchard.com/tags/{{ . }}/">#{{ . }}</a>{{ end }}
+                    <div class="item-sublink-body">
+                      <a href="{{ .URL }}">{{ .Title }}</a>
+                      {{ range .Tags }} <a class="item-tag" href="https://links.lmorchard.com/tags/{{ . }}/">#{{ . }}</a>{{ end }}
+                    </div>
                   </div>
                   {{ end }}
                   {{ if .MoreURL }}
