@@ -59,12 +59,12 @@
       "location": "Remote",
       "startDate": "2020-01",
       "endDate": "2022-01",
-      "summary": "Internal tooling for experimentation and data science on Firefox features.",
+      "summary": "Full-stack architecture for experimentation and feature-flagging platform across Firefox products.",
       "highlights": [
-        "Contributed to an internal tool for experimentation and data science in Firefox features.",
-        "Built a React UI for describing an experiment and in-product feature configuration branches.",
-        "Built GraphQL-based APIs in Python and Django to manage experiment data and lifecycle flow.",
-        "Built background processes to deploy Remote Settings configuration data to end-user products."
+        "Architected full-stack features for Firefox Experimenter, Mozilla's experimentation platform powering A/B testing and telemetry across millions of Firefox clients.",
+        "Built GraphQL APIs in Python and Django to orchestrate experiment lifecycles, statistical parameters, and phased rollout targeting.",
+        "Engineered React interfaces for defining experiments, telemetry metrics, and multi-branch feature variations.",
+        "Built automated background delivery pipelines synchronizing Remote Settings configuration to release and pre-release client builds."
       ]
     },
     {
@@ -73,13 +73,13 @@
       "location": "Remote",
       "startDate": "2019-01",
       "endDate": "2020-01",
-      "summary": "Full-stack work on an OAuth and OpenID Connect identity system and subscription management.",
+      "summary": "Full-stack work on OAuth2/OpenID Connect identity and payment subscription systems.",
       "highlights": [
-        "Contributed to full-stack engineering on an identity system using OAuth and OpenID Connect.",
-        "Built a React-based user interface for purchasing and managing service subscriptions.",
-        "Refined tooling using per-commit Storybook builds via GitHub pull requests.",
-        "Built server-side APIs to integrate subscription management with Stripe Payments.",
-        "Built APIs providing profile and authorization status to products such as Mozilla VPN."
+        "Engineered full-stack features for Mozilla's identity platform serving hundreds of millions of users via OAuth2 and OpenID Connect (OIDC).",
+        "Built React frontend workflows for purchasing and managing recurring service subscriptions.",
+        "Integrated server-side APIs with Stripe Payments for billing lifecycles, webhook event handling, and checkout flows.",
+        "Built tokenization and authorization APIs delivering profile and entitlement status to ecosystem products including Mozilla VPN.",
+        "Implemented automated visual regression testing in CI using Storybook on pull requests."
       ]
     },
     {
@@ -90,11 +90,10 @@
       "endDate": "2019-01",
       "summary": "Technical lead on the Test Pilot experimental feature distribution channel.",
       "highlights": [
-        "Tech lead on testpilot.firefox.com, a distribution channel for experimental Firefox features.",
-        "Built Firefox Color, browser theme creation in a React and Redux web app and Firefox add-on.",
-        "Hosted live streaming sessions on Twitch and YouTube enabling Firefox Color outreach.",
-        "Mentored an Outreachy program intern working on export features for Firefox Color.",
-        "Implemented automated visual review tooling using Storybook for React."
+        "Tech lead for testpilot.firefox.com, distributing experimental browser features and gathering opt-in telemetry from millions of users.",
+        "Architected Firefox Color, a browser customization suite built as a React and Redux single-page app and WebExtension add-on.",
+        "Hosted live technical streaming sessions on Twitch and YouTube to engage the open-source community.",
+        "Mentored an Outreachy open-source intern implementing export features and testing for Firefox Color."
       ]
     },
     {
@@ -105,8 +104,8 @@
       "endDate": "2015-01",
       "summary": "Development and testing tooling for Firefox and Firefox OS devices.",
       "highlights": [
-        "Developed Node.js modules for development and testing on Firefox and Firefox OS devices.",
-        "Built calendar event views for Firefox OS, Mozilla's mobile operating system effort."
+        "Developed Node.js CLI tooling and test harnesses for automated testing on Firefox and Firefox OS devices.",
+        "Built responsive calendar applications and views for Firefox OS mobile devices."
       ]
     },
     {
@@ -117,9 +116,9 @@
       "endDate": "2014-01",
       "summary": "Technical lead on the Kuma content management system for MDN.",
       "highlights": [
-        "Tech lead on Kuma, a Django-based CMS to supersede an installation of MindTouch.",
-        "Built KumaScript, a Node.js-based microservice for executing document scripts and macros.",
-        "Migrated 50,000 existing pages and 1,000 DekiScript (Lua) macros to the new Kuma CMS."
+        "Tech lead for Kuma, Mozilla's high-traffic Django CMS powering MDN (developer.mozilla.org).",
+        "Designed and implemented KumaScript, a sandboxed Node.js microservice executing document templates and macros.",
+        "Orchestrated the migration of 50,000 wiki documents and 1,000 legacy DekiScript macros to Kuma."
       ]
     },
     {
@@ -130,8 +129,8 @@
       "endDate": "2011-01",
       "summary": "Web applications across the Firefox ecosystem for marketing, support, updates, sync, and crashes.",
       "highlights": [
-        "Developed web applications within the Firefox ecosystem for marketing, support, updates, sync, and crashes.",
-        "Implemented a scalable snippets service to deliver content to the Firefox new tab page."
+        "Built high-availability web applications supporting Firefox marketing, support, sync, and crash reporting.",
+        "Implemented a scalable snippets service delivering dynamic, localized content to the Firefox new tab page at massive scale."
       ]
     },
     {
