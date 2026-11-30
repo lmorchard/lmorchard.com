@@ -31,14 +31,12 @@
       "position": "Staff Engineer, New Products Team",
       "location": "Remote",
       "startDate": "2023-01",
-      "summary": "Product and prototype development around machine learning, generative AI, and social media.",
+      "summary": "Product and prototype development around machine learning, generative AI, and browser automation.",
       "highlights": [
-        "Developed products and prototypes around machine learning, generative AI, and social media.",
-        "Built APIs, agent integrations, and evals for a headless browser service.",
-        "Built APIs and service integrations for Tabstack.ai, a web content transformation service for AI.",
-        "Built agent evaluation infrastructure using LLM-as-Judge for browser automation APIs in Tabstack.ai.",
-        "Built UX and service integrations for Soloist.ai, an AI-powered website builder.",
-        "Built web and mobile clients and a Discord integration for Didthis.app, a hobby journaling product."
+        "Architected scalable headless browser execution services in Go, Python, and containers managed on Kubernetes, supporting Playwright, Puppeteer, CDP, and WebDriver BiDi protocols.",
+        "Built APIs, agent integrations, and content extraction pipelines for Tabstack.ai, a web transformation engine for AI workflows.",
+        "Designed agent evaluation infrastructure using LLM-as-Judge to benchmark accuracy, latency, and cost across OpenAI, Anthropic, and local Ollama models.",
+        "Engineered full-stack features and service integrations for Soloist.ai (AI site generation) and Didthis.app (social hobby journaling with Discord bot integration)."
       ]
     },
     {
@@ -47,13 +45,12 @@
       "location": "Remote",
       "startDate": "2022-01",
       "endDate": "2023-01",
-      "summary": "Led work on a hierarchical task tracking platform integrated with GitHub Issues and Projects.",
+      "summary": "Led architecture on a hierarchical task tracking platform integrated with GitHub Issues and Projects.",
       "highlights": [
-        "Led efforts on a hierarchical task tracking platform integrated with GitHub Issues and Projects.",
-        "Full-stack engineering within a mixed microservices architecture using TypeScript, Ruby, Go, and C#.",
-        "Built GitHub-Flavored Markdown parsing and React UI to manage hierarchical task relationships.",
-        "Applied the Azure CosmosDB graph database to manage relationships between tasks and issues.",
-        "Built GraphQL-based APIs to expose issue hierarchy to mobile and React-based web clients."
+        "Led cross-service engineering on hierarchical task tracking integrated with GitHub Issues and GitHub Projects across TypeScript, Ruby on Rails, Go, and C#/.NET microservices.",
+        "Designed and optimized Azure CosmosDB graph queries to manage arbitrary task dependency trees at enterprise scale.",
+        "Built GitHub-Flavored Markdown parsing and React UI to render and manipulate interactive hierarchical task lists.",
+        "Built high-throughput GraphQL APIs delivering real-time issue hierarchy to web and mobile clients."
       ]
     },
     {
