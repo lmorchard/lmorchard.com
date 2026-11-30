@@ -261,65 +261,71 @@
   ],
   "skills": [
     {
-      "name": "Web Development",
-      "level": "Expert",
+      "name": "Languages",
       "keywords": [
         "TypeScript",
         "JavaScript",
-        "React",
-        "Redux",
-        "Node.js",
         "Python",
-        "Django",
         "Go",
         "Ruby",
         "C#",
-        "ASP.NET",
-        "PHP",
+        "SQL",
+        "HTML/CSS"
+      ]
+    },
+    {
+      "name": "Frameworks & Runtimes",
+      "keywords": [
+        "Node.js",
+        "React",
+        "Redux",
+        "FastAPI",
+        "Django",
         "GraphQL",
-        "REST APIs",
-        "HTML",
-        "CSS"
+        "REST APIs"
       ]
     },
     {
-      "name": "Tooling, Automation & Delivery",
+      "name": "AI & Automation",
       "keywords": [
-        "Developer tooling",
-        "Automation",
-        "Testing infrastructure",
-        "CI/CD",
-        "Storybook",
-        "Evaluation harnesses"
+        "LLM-as-Judge Evals",
+        "Agent Integrations",
+        "Headless Browsers (Playwright, Puppeteer, CDP, WebDriver BiDi)",
+        "Prompt Engineering",
+        "Benchmarking (Latency & Cost)"
       ]
     },
     {
-      "name": "Data & Services",
+      "name": "Architecture & Data",
       "keywords": [
+        "Distributed Systems",
         "Microservices",
-        "Azure CosmosDB",
-        "Graph databases",
-        "OAuth",
-        "OpenID Connect",
+        "Graph Databases (Azure CosmosDB)",
+        "PostgreSQL",
+        "OAuth2 / OpenID Connect",
         "Stripe Payments"
       ]
     },
     {
-      "name": "AI & LLM Workflows",
+      "name": "Cloud & Infrastructure",
       "keywords": [
-        "LLM-as-Judge evaluation",
-        "Agent integrations",
-        "Browser automation APIs",
-        "Generative AI prototypes"
+        "Docker",
+        "Kubernetes",
+        "AWS",
+        "GCP",
+        "Fly.io",
+        "CI/CD (GitHub Actions)",
+        "Linux"
       ]
     },
     {
-      "name": "Leadership",
+      "name": "Leadership & Practices",
       "keywords": [
-        "Technical leadership",
-        "Asynchronous remote collaboration",
-        "Open source outreach and mentoring",
-        "Technical writing"
+        "Technical Leadership",
+        "Asynchronous Remote Collaboration",
+        "System Architecture & RFCs",
+        "Open Source Mentorship",
+        "Technical Writing"
       ]
     }
   ],
