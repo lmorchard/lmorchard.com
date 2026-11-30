@@ -162,17 +162,17 @@ func render(doc *fpdf.Fpdf, r *resume.Resume) {
 		text(doc, r.Basics.Summary)
 	}
 
-	if len(r.Work) > 0 {
-		heading(doc, "Experience")
-		for i := range r.Work {
-			renderWork(doc, &r.Work[i])
-		}
-	}
-
 	if len(r.Skills) > 0 {
 		heading(doc, "Skills")
 		for _, s := range r.Skills {
 			bullet(doc, s.Name+": "+strings.Join(s.Keywords, ", "))
+		}
+	}
+
+	if len(r.Work) > 0 {
+		heading(doc, "Experience")
+		for i := range r.Work {
+			renderWork(doc, &r.Work[i])
 		}
 	}
 
@@ -294,7 +294,7 @@ func publicationLine(p *resume.Publication) string {
 		rest = append(rest, p.Publisher)
 	}
 	if p.ReleaseDate != "" {
-		rest = append(rest, yearOf(p.ReleaseDate))
+		rest = append(rest, formatDate(p.ReleaseDate))
 	}
 	if len(rest) > 0 {
 		line += " - " + strings.Join(rest, ", ")
@@ -322,24 +322,32 @@ func isbnOf(summary string) string {
 	return strings.TrimSuffix(isbn, ".")
 }
 
-// yearOf trims an ISO date down to its year for inline display.
-func yearOf(iso string) string {
+// formatDate formats an ISO date (e.g. "2023-01" or "2023") as "Jan 2023" or "2023".
+func formatDate(iso string) string {
+	iso = strings.TrimSpace(iso)
+	if iso == "" {
+		return ""
+	}
+	if t, err := time.Parse("2006-01", iso); err == nil {
+		return t.Format("Jan 2006")
+	}
+	if t, err := time.Parse("2006-01-02", iso); err == nil {
+		return t.Format("Jan 2006")
+	}
 	if i := strings.IndexByte(iso, '-'); i > 0 {
 		return iso[:i]
 	}
 	return iso
 }
 
-// dateSpan renders "2019 - 2023" or "2023 - Present". Years only: a month can
-// be stored in the JSON, but a year span is what parsers normalize to and what
-// reads cleanest inline.
+// dateSpan renders "Jan 2019 - Jan 2023" or "Jan 2023 - Present".
 func dateSpan(start, end string) string {
 	if start == "" {
 		return ""
 	}
-	s := yearOf(start)
+	s := formatDate(start)
 	if end == "" {
 		return s + " - Present"
 	}
-	return s + " - " + yearOf(end)
+	return s + " - " + formatDate(end)
 }
