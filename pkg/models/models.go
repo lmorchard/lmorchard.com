@@ -41,6 +41,7 @@ type Entry struct {
 type BookmarkItem struct {
 	Title      string   `json:"title"`
 	URL        string   `json:"url"`
+	Notes      string   `json:"notes,omitempty"`
 	FaviconURL string   `json:"favicon_url,omitempty"`
 	Tags       []string `json:"tags,omitempty"`
 }

@@ -1,15 +1,259 @@
 {
-  "updated_at": "2026-11-29T05:23:35Z",
+  "updated_at": "2026-11-30T19:31:37Z",
   "days": [
     {
-      "date": "2026-11-28",
-      "label": "November 28, 2026",
+      "date": "2026-11-30",
+      "label": "November 30, 2026",
+      "badge": "Today",
+      "entries": [
+        {
+          "type": "links",
+          "source_label": "🔗 Linkding",
+          "summary": "5 bookmark(s)",
+          "items": [
+            {
+              "title": "Slime \u0026 Steel: building a tiny MMORPG in the browser - Gamedev.js",
+              "url": "https://gamedevjs.com/articles/slime-and-steel-building-browser-mmorpg/?utm_source=gamedevjsweekly\u0026utm_medium=email",
+              "favicon_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL\u0026type=FAVICON\u0026fallback_opts=TYPE,SIZE,URL\u0026url=https%3A%2F%2Fgamedevjs.com%2Farticles%2Fslime-and-steel-building-browser-mmorpg%2F%3Futm_source%3Dgamedevjsweekly%26utm_medium%3Demail\u0026size=32",
+              "tags": [
+                "gamedev",
+                "mmorpg",
+                "webdev"
+              ]
+            },
+            {
+              "title": "3 in 1 Handheld Oscilloscope Automotive Dual Channel 50MHz with Digital Multimeter and Signal Generator",
+              "url": "https://www.amazon.com/dp/B0CWN8283P",
+              "favicon_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL\u0026type=FAVICON\u0026fallback_opts=TYPE,SIZE,URL\u0026url=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB0CWN8283P\u0026size=32",
+              "tags": [
+                "amazon",
+                "wishlist"
+              ]
+            },
+            {
+              "title": "gumyr/build123d: A python CAD programming library",
+              "url": "https://github.com/gumyr/build123d",
+              "favicon_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL\u0026type=FAVICON\u0026fallback_opts=TYPE,SIZE,URL\u0026url=https%3A%2F%2Fgithub.com%2Fgumyr%2Fbuild123d\u0026size=32",
+              "tags": [
+                "3dprinting",
+                "cad",
+                "cam",
+                "python"
+              ]
+            }
+          ],
+          "more_url": "https://links.lmorchard.com/archive/2026/11/",
+          "more_label": "+ 2 more on links.lmorchard.com →"
+        },
+        {
+          "type": "fediverse",
+          "source_label": "🐘 Fediverse",
+          "summary": "1 post(s)",
+          "posts": [
+            {
+              "content_html": "\u003cp\u003eThis PC case looks like a porta potty\u003c/p\u003e\u003cp\u003e\u003ca href=\"https://www.youtube.com/watch?v=d-GGLIyui4o\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"\u003e\u003cspan class=\"invisible\"\u003ehttps://www.\u003c/span\u003e\u003cspan class=\"\"\u003eyoutube.com/watch?v=d-GGLIyui4o\u003c/span\u003e\u003cspan class=\"invisible\"\u003e\u003c/span\u003e\u003c/a\u003e\u003c/p\u003e",
+              "url": "https://masto.hackers.town/@lmorchard/117706827930862586",
+              "time": "18:34 UTC"
+            }
+          ]
+        },
+        {
+          "type": "github",
+          "source_label": "🐙 GitHub",
+          "summary": "3 contribution(s)",
+          "content_html": "Active on \u003ca href=\"https://github.com/lmorchard/decafclaw\"\u003elmorchard/decafclaw\u003c/a\u003e (2), \u003ca href=\"https://github.com/lmorchard/printables-linkding-sync\"\u003elmorchard/printables-linkding-sync\u003c/a\u003e (1).",
+          "url": "https://github.com/lmorchard"
+        },
+        {
+          "type": "podcast",
+          "source_label": "🎧 Pocket Casts",
+          "summary": "4 episode(s)",
+          "podcasts": [
+            {
+              "podcast_title": "NPR News Now",
+              "podcast_url": "https://pocketcasts.com/podcast/4511fb30-1f9e-012e-028c-00163e1b201c",
+              "podcast_image": "https://static.pocketcasts.com/discover/images/400/4511fb30-1f9e-012e-028c-00163e1b201c.jpg",
+              "episode_title": "11am ET, November 30 | The latest headlines from NPR",
+              "episode_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/893aa05b-472b-4534-8921-8543918d45ab/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb\u0026awEpisodeId=893aa05b-472b-4534-8921-8543918d45ab\u0026feed=O9WlY7a5\u0026t=podcast\u0026e=nx-s1-20261130-1100-long\u0026p=500005\u0026d=280\u0026size=4586729",
+              "time": "16:09 UTC",
+              "duration_min": 5
+            },
+            {
+              "podcast_title": "Up First from NPR",
+              "podcast_url": "https://pocketcasts.com/podcast/0d90e750-fab5-0134-ec6b-4114446340cb",
+              "podcast_image": "https://static.pocketcasts.com/discover/images/400/0d90e750-fab5-0134-ec6b-4114446340cb.jpg",
+              "episode_title": "Congress' Busy Week Ahead, Conservatives Win Spain Election, Record Holiday Spending",
+              "episode_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/b46fb749-0710-46f4-bec9-9e5cb9ceca8d/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632\u0026awEpisodeId=b46fb749-0710-46f4-bec9-9e5cb9ceca8d\u0026feed=HMwRVgVt\u0026t=podcast\u0026e=nx-s1-6057832\u0026p=510318\u0026d=829\u0026size=13270667",
+              "time": "10:44 UTC",
+              "duration_min": 16
+            },
+            {
+              "podcast_title": "The Vergecast: Ad-Free Edition",
+              "podcast_image": "https://static.pocketcasts.com/discover/images/400/8b0b13e0-8c29-013e-2d25-0ee3c75e9209.jpg",
+              "episode_title": "The best and worst of tech in 2026",
+              "episode_url": "",
+              "time": "10:00 UTC",
+              "duration_min": 37
+            },
+            {
+              "podcast_title": "NPR News Now",
+              "podcast_url": "https://pocketcasts.com/podcast/4511fb30-1f9e-012e-028c-00163e1b201c",
+              "podcast_image": "https://static.pocketcasts.com/discover/images/400/4511fb30-1f9e-012e-028c-00163e1b201c.jpg",
+              "episode_title": "8pm ET, November 29 | The latest headlines from NPR",
+              "episode_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/3e2fad70-b6a1-45ed-9c9d-3eba7bf35e41/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb\u0026awEpisodeId=3e2fad70-b6a1-45ed-9c9d-3eba7bf35e41\u0026feed=O9WlY7a5\u0026t=podcast\u0026e=nx-s1-20261129-2000-long\u0026p=500005\u0026d=280\u0026size=4586728",
+              "time": "01:09 UTC",
+              "duration_min": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "label": "November 29, 2026",
       "badge": "Yesterday",
       "entries": [
         {
           "type": "links",
           "source_label": "🔗 Linkding",
-          "summary": "7 bookmark(s)",
+          "summary": "4 bookmark(s)",
+          "items": [
+            {
+              "title": "A2Pico 2 – Multi-Function Card – Joe's Computer Museum",
+              "url": "https://jcm-1.com/product/a2pico2/",
+              "favicon_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL\u0026type=FAVICON\u0026fallback_opts=TYPE,SIZE,URL\u0026url=https%3A%2F%2Fjcm-1.com%2Fproduct%2Fa2pico2%2F\u0026size=32",
+              "tags": [
+                "apple",
+                "hardware",
+                "retro",
+                "wishlist"
+              ]
+            },
+            {
+              "title": "A2Pico2 WE – Multi-Function Card – Joe's Computer Museum",
+              "url": "https://jcm-1.com/product/a2pico2-we-multi-function-card/",
+              "favicon_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL\u0026type=FAVICON\u0026fallback_opts=TYPE,SIZE,URL\u0026url=https%3A%2F%2Fjcm-1.com%2Fproduct%2Fa2pico2-we-multi-function-card%2F\u0026size=32",
+              "tags": [
+                "appleii",
+                "hardware",
+                "retro",
+                "wishlist"
+              ]
+            },
+            {
+              "title": "FujiNet for Apple II (Base Unit) – Joe's Computer Museum",
+              "url": "https://jcm-1.com/product/fujinet-for-apple-ii/",
+              "favicon_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL\u0026type=FAVICON\u0026fallback_opts=TYPE,SIZE,URL\u0026url=https%3A%2F%2Fjcm-1.com%2Fproduct%2Ffujinet-for-apple-ii%2F\u0026size=32",
+              "tags": [
+                "appleii",
+                "fujinet",
+                "retro",
+                "wishlist"
+              ]
+            }
+          ],
+          "more_url": "https://links.lmorchard.com/archive/2026/11/",
+          "more_label": "+ 1 more on links.lmorchard.com →"
+        },
+        {
+          "type": "fediverse",
+          "source_label": "🐘 Fediverse",
+          "summary": "4 post(s)",
+          "posts": [
+            {
+              "content_html": "\u003cp\u003e\u003cspan class=\"h-card\" translate=\"no\"\u003e\u003ca href=\"https://mastodon.social/@megatronicthronbanks\" class=\"u-url mention\"\u003e@\u003cspan\u003emegatronicthronbanks\u003c/span\u003e\u003c/a\u003e\u003c/span\u003e It\u0026#39;s a roll of LED strip that I just sort of shoved in there in a jumble, not sure if I\u0026#39;ll stick with that though\u003c/p\u003e",
+              "url": "https://masto.hackers.town/@lmorchard/117702311161621808",
+              "time": "23:25 UTC"
+            },
+            {
+              "content_html": "\u003cp\u003eSmart fridges were a mistake \u003ca href=\"https://masto.hackers.town/tags/iot\" class=\"mention hashtag\" rel=\"tag\"\u003e#\u003cspan\u003eiot\u003c/span\u003e\u003c/a\u003e\u003c/p\u003e",
+              "url": "https://masto.hackers.town/@lmorchard/117701387945856797",
+              "time": "19:30 UTC"
+            },
+            {
+              "content_html": "\u003cp\u003eUpdate: against all odds, i soldered the blinds controller up on perfboard and made a little case for it! \u003ca href=\"https://masto.hackers.town/tags/3dprinting\" class=\"mention hashtag\" rel=\"tag\"\u003e#\u003cspan\u003e3dprinting\u003c/span\u003e\u003c/a\u003e \u003ca href=\"https://masto.hackers.town/tags/homeassistant\" class=\"mention hashtag\" rel=\"tag\"\u003e#\u003cspan\u003ehomeassistant\u003c/span\u003e\u003c/a\u003e \u003ca href=\"https://masto.hackers.town/tags/esp32\" class=\"mention hashtag\" rel=\"tag\"\u003e#\u003cspan\u003eesp32\u003c/span\u003e\u003c/a\u003e \u003ca href=\"https://masto.hackers.town/tags/esp8266\" class=\"mention hashtag\" rel=\"tag\"\u003e#\u003cspan\u003eesp8266\u003c/span\u003e\u003c/a\u003e\u003c/p\u003e",
+              "url": "https://masto.hackers.town/@lmorchard/117697651840993879",
+              "time": "03:40 UTC",
+              "photos": [
+                {
+                  "url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/697/651/675/692/538/original/a75e044448a70741.jpg",
+                  "alt": "A green circuit board (perfboard) with various colored wires soldered to its holes, forming a complex connection pattern.",
+                  "svg": "\u003cimg class=\"photo-thumb\" src=\"https://cdn.masto.host/mastohackerstown/media_attachments/files/117/697/651/675/692/538/small/a75e044448a70741.jpg\" alt=\"A green circuit board (perfboard) with various colored wires soldered to its holes, forming a complex connection pattern.\" loading=\"lazy\" /\u003e"
+                },
+                {
+                  "url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/697/651/653/403/860/original/9f800ff28d8d0d62.jpg",
+                  "alt": "An open black electronics case revealing a blue circuit board with a Wi-Fi module, microcontroller, and 16.000 MHz crystal.",
+                  "svg": "\u003cimg class=\"photo-thumb\" src=\"https://cdn.masto.host/mastohackerstown/media_attachments/files/117/697/651/653/403/860/small/9f800ff28d8d0d62.jpg\" alt=\"An open black electronics case revealing a blue circuit board with a Wi-Fi module, microcontroller, and 16.000 MHz crystal.\" loading=\"lazy\" /\u003e"
+                },
+                {
+                  "url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/697/651/647/675/786/original/7cd79e1af330474c.jpg",
+                  "alt": "A black rectangular 3D-printed object sits on a polished wooden surface, showing wood grain and some scratches.",
+                  "svg": "\u003cimg class=\"photo-thumb\" src=\"https://cdn.masto.host/mastohackerstown/media_attachments/files/117/697/651/647/675/786/small/7cd79e1af330474c.jpg\" alt=\"A black rectangular 3D-printed object sits on a polished wooden surface, showing wood grain and some scratches.\" loading=\"lazy\" /\u003e"
+                },
+                {
+                  "url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/697/651/603/574/840/original/b0f8445fc5241520.jpg",
+                  "alt": "A Fosi Audio mini power amplifier, a Netgear router with green and blue lights, and two squirrel figurines on a wooden surface.",
+                  "svg": "\u003cimg class=\"photo-thumb\" src=\"https://cdn.masto.host/mastohackerstown/media_attachments/files/117/697/651/603/574/840/small/b0f8445fc5241520.jpg\" alt=\"A Fosi Audio mini power amplifier, a Netgear router with green and blue lights, and two squirrel figurines on a wooden surface.\" loading=\"lazy\" /\u003e"
+                }
+              ]
+            },
+            {
+              "content_html": "\u003cp\u003ePlaying around with making a lamp. I think I need to print a more opaque core. Also having trouble keeping the lid open with this big screw driver \u003ca href=\"https://masto.hackers.town/tags/3dprinting\" class=\"mention hashtag\" rel=\"tag\"\u003e#\u003cspan\u003e3dprinting\u003c/span\u003e\u003c/a\u003e\u003c/p\u003e",
+              "url": "https://masto.hackers.town/@lmorchard/117696877064253483",
+              "time": "00:23 UTC",
+              "photos": [
+                {
+                  "url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/696/876/900/640/830/original/3e3767e2fcbee4b0.jpg",
+                  "alt": "A screwdriver is wedged between two 3D-printed gray hemispheres, revealing a purple sphere with embedded LEDs.",
+                  "svg": "\u003cimg class=\"photo-thumb\" src=\"https://cdn.masto.host/mastohackerstown/media_attachments/files/117/696/876/900/640/830/small/3e3767e2fcbee4b0.jpg\" alt=\"A screwdriver is wedged between two 3D-printed gray hemispheres, revealing a purple sphere with embedded LEDs.\" loading=\"lazy\" /\u003e"
+                },
+                {
+                  "url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/696/876/894/374/526/original/d22f25afbd0d3120.jpg",
+                  "alt": "A close-up of a DIY light-up sphere with a gray dome cover lifted by a tool, emitting blue light.",
+                  "svg": "\u003cimg class=\"photo-thumb\" src=\"https://cdn.masto.host/mastohackerstown/media_attachments/files/117/696/876/894/374/526/small/d22f25afbd0d3120.jpg\" alt=\"A close-up of a DIY light-up sphere with a gray dome cover lifted by a tool, emitting blue light.\" loading=\"lazy\" /\u003e"
+                },
+                {
+                  "url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/696/876/899/527/466/original/914d5e69775ec7dd.jpg",
+                  "alt": "A close-up of a DIY light-up sphere with a gray dome cover barely lifted by a tool, emitting blue light. Hope it doesn't slip",
+                  "svg": "\u003cimg class=\"photo-thumb\" src=\"https://cdn.masto.host/mastohackerstown/media_attachments/files/117/696/876/899/527/466/small/914d5e69775ec7dd.jpg\" alt=\"A close-up of a DIY light-up sphere with a gray dome cover barely lifted by a tool, emitting blue light. Hope it doesn't slip\" loading=\"lazy\" /\u003e"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "github",
+          "source_label": "🐙 GitHub",
+          "summary": "8 contribution(s)",
+          "content_html": "Active on \u003ca href=\"https://github.com/lmorchard/lmorchard.com\"\u003elmorchard/lmorchard.com\u003c/a\u003e (1), \u003ca href=\"https://github.com/lmorchard/decafclaw\"\u003elmorchard/decafclaw\u003c/a\u003e (7).",
+          "url": "https://github.com/lmorchard"
+        },
+        {
+          "type": "podcast",
+          "source_label": "🎧 Pocket Casts",
+          "summary": "1 episode(s)",
+          "podcasts": [
+            {
+              "podcast_title": "NPR News Now",
+              "podcast_url": "https://pocketcasts.com/podcast/4511fb30-1f9e-012e-028c-00163e1b201c",
+              "podcast_image": "https://static.pocketcasts.com/discover/images/400/4511fb30-1f9e-012e-028c-00163e1b201c.jpg",
+              "episode_title": "8pm ET, November 28 | The latest headlines from NPR",
+              "episode_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/faff1dcb-ebc4-4c2f-aeaa-b773677f3188/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb\u0026awEpisodeId=faff1dcb-ebc4-4c2f-aeaa-b773677f3188\u0026feed=O9WlY7a5\u0026t=podcast\u0026e=nx-s1-20261128-2000-long\u0026p=500005\u0026d=280\u0026size=4586728",
+              "time": "01:09 UTC",
+              "duration_min": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "label": "November 28, 2026",
+      "entries": [
+        {
+          "type": "links",
+          "source_label": "🔗 Linkding",
+          "summary": "8 bookmark(s)",
           "items": [
             {
               "title": "Wavepal · The personal CRM for friends and family",
@@ -45,7 +289,7 @@
             }
           ],
           "more_url": "https://links.lmorchard.com/archive/2026/11/",
-          "more_label": "+ 4 more on links.lmorchard.com →"
+          "more_label": "+ 5 more on links.lmorchard.com →"
         },
         {
           "type": "github",
@@ -366,7 +610,7 @@
           "type": "github",
           "source_label": "🐙 GitHub",
           "summary": "178 contribution(s)",
-          "content_html": "Active on \u003ca href=\"https://github.com/lmorchard/ghflow\"\u003elmorchard/ghflow\u003c/a\u003e (9), \u003ca href=\"https://github.com/lmorchard/linkding-wishlist-ssg\"\u003elmorchard/linkding-wishlist-ssg\u003c/a\u003e (18), \u003ca href=\"https://github.com/lmorchard/decafclaw\"\u003elmorchard/decafclaw\u003c/a\u003e (150), \u003ca href=\"https://github.com/lmorchard/amazon-wishlist-sync\"\u003elmorchard/amazon-wishlist-sync\u003c/a\u003e (1).",
+          "content_html": "Active on \u003ca href=\"https://github.com/lmorchard/linkding-wishlist-ssg\"\u003elmorchard/linkding-wishlist-ssg\u003c/a\u003e (18), \u003ca href=\"https://github.com/lmorchard/decafclaw\"\u003elmorchard/decafclaw\u003c/a\u003e (150), \u003ca href=\"https://github.com/lmorchard/amazon-wishlist-sync\"\u003elmorchard/amazon-wishlist-sync\u003c/a\u003e (1), \u003ca href=\"https://github.com/lmorchard/ghflow\"\u003elmorchard/ghflow\u003c/a\u003e (9).",
           "url": "https://github.com/lmorchard"
         },
         {
@@ -452,6 +696,7 @@
             {
               "title": "roypadina/NtfyBar: Native macOS menu-bar client for ntfy: notifications, popups, rules and sandboxed plugins for ntfy.sh or your own server.",
               "url": "https://github.com/roypadina/NtfyBar",
+              "notes": "Going to try this thing out on my laptop with my self-hosted instance",
               "favicon_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL\u0026type=FAVICON\u0026fallback_opts=TYPE,SIZE,URL\u0026url=https%3A%2F%2Fgithub.com%2Froypadina%2FNtfyBar\u0026size=32",
               "tags": [
                 "macos",
@@ -464,6 +709,7 @@
             {
               "title": "Ladybird is now in alpha • Buttondown",
               "url": "https://buttondown.com/ladybird/archive/ladybird-alpha/",
+              "notes": "Surprisingly competent already, for an alpha!",
               "favicon_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL\u0026type=FAVICON\u0026fallback_opts=TYPE,SIZE,URL\u0026url=https%3A%2F%2Fbuttondown.com%2Fladybird%2Farchive%2Fladybird-alpha%2F\u0026size=32",
               "tags": [
                 "browsers",
@@ -533,7 +779,7 @@
           "type": "github",
           "source_label": "🐙 GitHub",
           "summary": "41 contribution(s)",
-          "content_html": "Active on \u003ca href=\"https://github.com/lmorchard/decafclaw\"\u003elmorchard/decafclaw\u003c/a\u003e (35), \u003ca href=\"https://github.com/lmorchard/feed-to-mastodon\"\u003elmorchard/feed-to-mastodon\u003c/a\u003e (1), \u003ca href=\"https://github.com/lmorchard/ghflow\"\u003elmorchard/ghflow\u003c/a\u003e (3), \u003ca href=\"https://github.com/lmorchard/linkding-ssg\"\u003elmorchard/linkding-ssg\u003c/a\u003e (2).",
+          "content_html": "Active on \u003ca href=\"https://github.com/lmorchard/feed-to-mastodon\"\u003elmorchard/feed-to-mastodon\u003c/a\u003e (1), \u003ca href=\"https://github.com/lmorchard/ghflow\"\u003elmorchard/ghflow\u003c/a\u003e (3), \u003ca href=\"https://github.com/lmorchard/linkding-ssg\"\u003elmorchard/linkding-ssg\u003c/a\u003e (2), \u003ca href=\"https://github.com/lmorchard/decafclaw\"\u003elmorchard/decafclaw\u003c/a\u003e (35).",
           "url": "https://github.com/lmorchard"
         },
         {
@@ -651,7 +897,7 @@
           "type": "github",
           "source_label": "🐙 GitHub",
           "summary": "28 contribution(s)",
-          "content_html": "Active on \u003ca href=\"https://github.com/lmorchard/decafclaw\"\u003elmorchard/decafclaw\u003c/a\u003e (26), \u003ca href=\"https://github.com/lmorchard/ghflow\"\u003elmorchard/ghflow\u003c/a\u003e (2).",
+          "content_html": "Active on \u003ca href=\"https://github.com/lmorchard/ghflow\"\u003elmorchard/ghflow\u003c/a\u003e (2), \u003ca href=\"https://github.com/lmorchard/decafclaw\"\u003elmorchard/decafclaw\u003c/a\u003e (26).",
           "url": "https://github.com/lmorchard"
         },
         {
@@ -890,22 +1136,6 @@
       "label": "November 20, 2026",
       "entries": [
         {
-          "type": "links",
-          "source_label": "🔗 Linkding",
-          "summary": "1 bookmark(s)",
-          "items": [
-            {
-              "title": "HYSHIKRA USB-A Microphone, Mic PTT and Four Programmable Key for American Truck Simulator, PC, Laptop, PC Game w/Microphone Holder and Programming Software (with Speaker Version)",
-              "url": "https://www.amazon.com/dp/B0D9LRC6HH",
-              "favicon_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL\u0026type=FAVICON\u0026fallback_opts=TYPE,SIZE,URL\u0026url=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB0D9LRC6HH\u0026size=32",
-              "tags": [
-                "amazon",
-                "wishlist"
-              ]
-            }
-          ]
-        },
-        {
           "type": "fediverse",
           "source_label": "🐘 Fediverse",
           "summary": "4 post(s)",
@@ -945,138 +1175,6 @@
           "summary": "1 contribution(s)",
           "content_html": "Active on \u003ca href=\"https://github.com/lmorchard/ghflow\"\u003elmorchard/ghflow\u003c/a\u003e (1).",
           "url": "https://github.com/lmorchard"
-        },
-        {
-          "type": "podcast",
-          "source_label": "🎧 Pocket Casts",
-          "summary": "5 episode(s)",
-          "podcasts": [
-            {
-              "podcast_title": "NPR News Now",
-              "podcast_url": "https://pocketcasts.com/podcast/4511fb30-1f9e-012e-028c-00163e1b201c",
-              "podcast_image": "https://static.pocketcasts.com/discover/images/400/4511fb30-1f9e-012e-028c-00163e1b201c.jpg",
-              "episode_title": "11am ET, November 20 | The latest headlines from NPR",
-              "episode_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/84cf0dfd-d9d5-4dd7-97f4-071b3bd1e01a/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb\u0026awEpisodeId=84cf0dfd-d9d5-4dd7-97f4-071b3bd1e01a\u0026feed=O9WlY7a5\u0026t=podcast\u0026e=nx-s1-20261120-1100-long\u0026p=500005\u0026d=280\u0026size=4586729",
-              "time": "16:09 UTC",
-              "duration_min": 5
-            },
-            {
-              "podcast_title": "NPR News Now",
-              "podcast_url": "https://pocketcasts.com/podcast/4511fb30-1f9e-012e-028c-00163e1b201c",
-              "podcast_image": "https://static.pocketcasts.com/discover/images/400/4511fb30-1f9e-012e-028c-00163e1b201c.jpg",
-              "episode_title": "10am ET, November 20 | The latest headlines from NPR",
-              "episode_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/bc9180fa-dea9-4a14-8e63-076f967df905/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb\u0026awEpisodeId=bc9180fa-dea9-4a14-8e63-076f967df905\u0026feed=O9WlY7a5\u0026t=podcast\u0026e=nx-s1-20261120-1000-long\u0026p=500005\u0026d=280\u0026size=4586728",
-              "time": "15:09 UTC",
-              "duration_min": 5
-            },
-            {
-              "podcast_title": "Up First from NPR",
-              "podcast_url": "https://pocketcasts.com/podcast/0d90e750-fab5-0134-ec6b-4114446340cb",
-              "podcast_image": "https://static.pocketcasts.com/discover/images/400/0d90e750-fab5-0134-ec6b-4114446340cb.jpg",
-              "episode_title": "Government Funding Pressure On Iran War, National Security \u0026 Tech, Iowa Detonation",
-              "episode_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/7f325634-ed4b-4332-8204-e74e770ac411/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632\u0026awEpisodeId=7f325634-ed4b-4332-8204-e74e770ac411\u0026feed=HMwRVgVt\u0026t=podcast\u0026e=nx-s1-6048392\u0026p=510318\u0026d=771\u0026size=12349902",
-              "time": "10:54 UTC",
-              "duration_min": 15
-            },
-            {
-              "podcast_title": "The Vergecast: Ad-Free Edition",
-              "podcast_image": "https://static.pocketcasts.com/discover/images/400/8b0b13e0-8c29-013e-2d25-0ee3c75e9209.jpg",
-              "episode_title": "The week everything fell apart",
-              "episode_url": "",
-              "time": "10:00 UTC",
-              "duration_min": 96
-            },
-            {
-              "podcast_title": "CORE",
-              "podcast_image": "https://static.pocketcasts.com/discover/images/400/1baeadf0-9787-013b-f33c-0acc26574db2.jpg",
-              "episode_title": "CORE 546: Grand Theft Awardshow",
-              "episode_url": "",
-              "time": "00:11 UTC",
-              "duration_min": 288
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-11-19",
-      "label": "November 19, 2026",
-      "entries": [
-        {
-          "type": "blog",
-          "source_label": "🧾 Blog Post",
-          "summary": "blog.lmorchard.com",
-          "title": "Radio snooping, cow people, and the anxious GPU (Week 47)",
-          "url": "https://blog.lmorchard.com/2026/11/19/w47/",
-          "excerpt": "TL;DR: Cloned a proprietary 2.4GHz motorized kitchen blind remote using an nRF24L01+ and brute-force Claude packet sniffing, tortured my basement gaming PC into an anxiety-ridden 4-token-per-second...",
-          "cover_image": "https://blog.lmorchard.com/2026/11/19/w47/235ccb84058a.jpg"
-        },
-        {
-          "type": "fediverse",
-          "source_label": "🐘 Fediverse",
-          "summary": "4 post(s)",
-          "posts": [
-            {
-              "content_html": "\u003cp\u003e\u003c/p\u003e",
-              "url": "https://masto.hackers.town/users/lmorchard/statuses/117644559620290846/activity",
-              "time": "18:38 UTC"
-            },
-            {
-              "content_html": "\u003cp\u003e\u003cspan class=\"h-card\" translate=\"no\"\u003e\u003ca href=\"https://hachyderm.io/@thomasfuchs\" class=\"u-url mention\"\u003e@\u003cspan\u003ethomasfuchs\u003c/span\u003e\u003c/a\u003e\u003c/span\u003e A slopmake, like a demake?\u003c/p\u003e",
-              "url": "https://masto.hackers.town/@lmorchard/117644484792644187",
-              "time": "18:19 UTC"
-            },
-            {
-              "content_html": "\u003cp\u003e\u003cspan class=\"h-card\" translate=\"no\"\u003e\u003ca href=\"https://toot.cat/@zygmyd\" class=\"u-url mention\"\u003e@\u003cspan\u003ezygmyd\u003c/span\u003e\u003c/a\u003e\u003c/span\u003e well, the main game comes with the subscription. The upgrade is $30\u003c/p\u003e",
-              "url": "https://masto.hackers.town/@lmorchard/117643910827317355",
-              "time": "15:53 UTC"
-            },
-            {
-              "content_html": "\u003cp\u003eUpdate: I made it to Valanaar. Turns out nobody wants to talk to me about quests unless I pay for the DLC upgrade. Sigh. Guess I\u0026#39;m hoofing it back to Mulgore. Very pretty here, though.\u003c/p\u003e",
-              "url": "https://masto.hackers.town/@lmorchard/117641685918352204",
-              "time": "06:27 UTC"
-            }
-          ]
-        },
-        {
-          "type": "github",
-          "source_label": "🐙 GitHub",
-          "summary": "76 contribution(s)",
-          "content_html": "Active on \u003ca href=\"https://github.com/lmorchard/decafclaw\"\u003elmorchard/decafclaw\u003c/a\u003e (76).",
-          "url": "https://github.com/lmorchard"
-        },
-        {
-          "type": "podcast",
-          "source_label": "🎧 Pocket Casts",
-          "summary": "3 episode(s)",
-          "podcasts": [
-            {
-              "podcast_title": "The Vergecast: Ad-Free Edition",
-              "podcast_image": "https://static.pocketcasts.com/discover/images/400/8b0b13e0-8c29-013e-2d25-0ee3c75e9209.jpg",
-              "episode_title": "The gaming business after GTA VI",
-              "episode_url": "",
-              "time": "15:14 UTC",
-              "duration_min": 40
-            },
-            {
-              "podcast_title": "NPR News Now",
-              "podcast_url": "https://pocketcasts.com/podcast/4511fb30-1f9e-012e-028c-00163e1b201c",
-              "podcast_image": "https://static.pocketcasts.com/discover/images/400/4511fb30-1f9e-012e-028c-00163e1b201c.jpg",
-              "episode_title": "10am ET, November 19 | The latest headlines from NPR",
-              "episode_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/daa02acd-11fd-4d65-bf7c-6470a4d0570e/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb\u0026awEpisodeId=daa02acd-11fd-4d65-bf7c-6470a4d0570e\u0026feed=O9WlY7a5\u0026t=podcast\u0026e=nx-s1-20261119-1000-long\u0026p=500005\u0026d=280\u0026size=4586728",
-              "time": "15:09 UTC",
-              "duration_min": 5
-            },
-            {
-              "podcast_title": "Up First from NPR",
-              "podcast_url": "https://pocketcasts.com/podcast/0d90e750-fab5-0134-ec6b-4114446340cb",
-              "podcast_image": "https://static.pocketcasts.com/discover/images/400/0d90e750-fab5-0134-ec6b-4114446340cb.jpg",
-              "episode_title": "Trump Trilateral Summit In China, House Democratic Leadership, Anthropic IPO",
-              "episode_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/d5a5447c-a547-45a6-8612-df73d1b9b56e/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632\u0026awEpisodeId=d5a5447c-a547-45a6-8612-df73d1b9b56e\u0026feed=HMwRVgVt\u0026t=podcast\u0026e=nx-s1-6047056\u0026p=510318\u0026d=772\u0026size=12362858",
-              "time": "11:03 UTC",
-              "duration_min": 14
-            }
-          ]
         }
       ]
     }

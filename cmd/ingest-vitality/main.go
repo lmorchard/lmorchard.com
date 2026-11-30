@@ -124,9 +124,14 @@ func main() {
 		if item.URL != "" {
 			favURL = fmt.Sprintf("https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=%s&size=32", url.QueryEscape(item.URL))
 		}
+		notes := ""
+		if n, ok := item.RawPayload["notes"].(string); ok && strings.TrimSpace(n) != "" {
+			notes = strings.TrimSpace(n)
+		}
 		linkdingByDay[dateStr] = append(linkdingByDay[dateStr], models.BookmarkItem{
 			Title:      item.Title,
 			URL:        item.URL,
+			Notes:      notes,
 			FaviconURL: favURL,
 			Tags:       item.Tags,
 		})

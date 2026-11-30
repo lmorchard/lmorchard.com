@@ -100,6 +100,9 @@ func GenerateVitalityRSS(baseURL string, store models.VitalityStore, bench model
 				sb.WriteString("<ul>\n")
 				for _, item := range entry.Items {
 					sb.WriteString(fmt.Sprintf("<li><a href=\"%s\">%s</a>", item.URL, item.Title))
+					if item.Notes != "" {
+						sb.WriteString(fmt.Sprintf(" — <em>%s</em>", item.Notes))
+					}
 					if len(item.Tags) > 0 {
 						sb.WriteString(fmt.Sprintf(" (<em>#%s</em>)", strings.Join(item.Tags, " #")))
 					}

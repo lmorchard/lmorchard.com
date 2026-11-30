@@ -251,6 +251,9 @@
                     <div class="item-sublink-body">
                       <a href="{{ .URL }}">{{ .Title }}</a>
                       {{ range .Tags }} <a class="item-tag" href="https://links.lmorchard.com/tags/{{ . }}/">#{{ . }}</a>{{ end }}
+                      {{ if .Notes }}
+                      <div class="item-note">{{ .Notes }}</div>
+                      {{ end }}
                     </div>
                   </div>
                   {{ end }}

@@ -125,9 +125,8 @@
     }
 
     header.masthead {
-      padding-bottom: 36px;
-      border-bottom: 1px solid var(--theme-border);
-      margin-bottom: 36px;
+      padding-bottom: 8px;
+      margin-bottom: 40px;
     }
 
     .masthead-identity {
@@ -634,6 +633,14 @@
 
     .item-sublink-body {
       min-width: 0;
+    }
+
+    .item-note {
+      font-size: 13.5px;
+      color: var(--theme-text-muted);
+      line-height: 1.45;
+      margin-top: 3px;
+      font-style: italic;
     }
 
     /* Distinguishable Links in Stream */
