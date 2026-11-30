@@ -34,7 +34,7 @@ func main() {
 	}
 
 	// Verify build outputs
-	reqFiles := []string{"index.html", "feed.xml", "index.json", "plan.txt", "resume.html"}
+	reqFiles := []string{"index.html", "feed.xml", "index.json", "plan.txt", "resume.pdf"}
 	for _, req := range reqFiles {
 		p := filepath.Join(*outDir, req)
 		if _, err := os.Stat(p); err != nil {
