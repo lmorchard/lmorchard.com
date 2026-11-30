@@ -2,7 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
   "basics": {
     "name": "Les Orchard",
-    "label": "Staff Engineer",
+    "label": "Staff Software Engineer",
     "email": "me@lmorchard.com",
     "phone": "(586) 871-4617",
     "url": "https://lmorchard.com/",
@@ -251,7 +251,7 @@
         "Microservices",
         "Graph Databases (Azure CosmosDB)",
         "PostgreSQL",
-        "OAuth2 / OpenID Connect",
+        "OAuth2 / OpenID Connect (OIDC)",
         "Stripe Payments"
       ]
     },
@@ -263,7 +263,7 @@
         "AWS",
         "GCP",
         "Fly.io",
-        "CI/CD (GitHub Actions)",
+        "CI/CD (Continuous Integration / GitHub Actions)",
         "Linux"
       ]
     },
