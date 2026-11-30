@@ -145,64 +145,17 @@
       ]
     },
     {
-      "name": "Organic",
-      "position": "Senior Interface Engineer",
+      "name": "Earlier Engineering Roles",
+      "position": "Technical Lead & Senior Engineer",
       "location": "Detroit, MI",
-      "startDate": "2005-01",
-      "endDate": "2006-01",
-      "highlights": [
-        "Implemented RSS-based Auto Show news portals with AJAX, PHP, and Interwoven CMS APIs.",
-        "Developed a Flash framework to consume localized XHTML content for CMS integration."
-      ]
-    },
-    {
-      "name": "J. Walter Thompson",
-      "position": "Technical Lead",
-      "location": "Detroit, MI",
-      "startDate": "2003-01",
-      "endDate": "2005-01",
-      "highlights": [
-        "Developed ASP.NET web applications and content for fordvehicles.com, White Castle, and other clients."
-      ]
-    },
-    {
-      "name": "ePrize LLC",
-      "position": "Lead Software Architect",
-      "location": "Farmington Hills, MI",
-      "startDate": "2000-01",
-      "endDate": "2003-01",
-      "highlights": [
-        "Created a component framework for rapidly deploying gamified promotions from an intranet web UI."
-      ]
-    },
-    {
-      "name": "impiric / Wunderman Cato Johnson",
-      "position": "Technical Lead",
-      "location": "Detroit, MI",
-      "startDate": "1998-01",
-      "endDate": "2000-01",
-      "highlights": [
-        "Developed web content for Visteon, Ford, MGM Grand Casino, and other clients."
-      ]
-    },
-    {
-      "name": "Bowne Internet Solutions",
-      "position": "Multimedia Specialist",
-      "location": "Birmingham, MI",
-      "startDate": "1997-01",
-      "endDate": "1998-01",
-      "highlights": [
-        "Developed CD-ROM and web multimedia with Macromedia Director, Flash, and Java."
-      ]
-    },
-    {
-      "name": "The Industry Network",
-      "position": "Webmaster",
-      "location": "Mount Clemens, MI",
       "startDate": "1995-01",
-      "endDate": "1997-01",
+      "endDate": "2006-01",
+      "summary": "Technical leadership and full-stack engineering across digital agencies and internet services.",
       "highlights": [
-        "Deployed services for web, mail, dialup, and billing at an Internet Service Provider."
+        "Organic (2005 - 2006): Senior Interface Engineer. Built RSS news portals with AJAX and PHP for automotive clients.",
+        "J. Walter Thompson (2003 - 2005): Technical Lead. Developed ASP.NET web applications and content for fordvehicles.com and White Castle.",
+        "ePrize (2000 - 2003): Lead Software Architect. Built intranet component frameworks for deploying high-traffic interactive promotions.",
+        "impiric (1998 - 2000), Bowne (1997 - 1998), The Industry Network (1995 - 1997): Web development, ISP dialup infrastructure, and multimedia."
       ]
     }
   ],
