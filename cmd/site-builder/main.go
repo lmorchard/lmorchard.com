@@ -12,7 +12,7 @@ import (
 func main() {
 	var (
 		baseURL    = flag.String("base-url", "https://lmorchard.com", "Base canonical URL for site and feeds")
-		staticDir  = flag.String("static-dir", "site", "Directory of static assets (resume, keys, etc.)")
+		staticDir  = flag.String("static-dir", "site", "Directory of static assets (keys, opml, etc.)")
 		dataDir    = flag.String("data-dir", "data", "Directory holding bench.json and vitality.json")
 		tmplDir    = flag.String("template-dir", "templates", "Directory holding HTML templates")
 		outDir     = flag.String("out-dir", "dist", "Output directory for compiled site")

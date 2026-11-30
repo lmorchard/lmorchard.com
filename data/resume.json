@@ -1,0 +1,337 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "basics": {
+    "name": "Les Orchard",
+    "label": "Staff Engineer",
+    "email": "me@lmorchard.com",
+    "phone": "(586) 871-4617",
+    "url": "https://lmorchard.com/",
+    "summary": "Staff engineer with 25+ years across the full web development stack, including 15+ years of remote work with global teams and asynchronous technical leadership. Focused on developer tooling and automation, deliberate maintenance and product quality, and practical use of AI tools and workflows in coding and technical writing.",
+    "location": {
+      "city": "Detroit",
+      "region": "MI",
+      "countryCode": "US"
+    },
+    "profiles": [
+      {
+        "network": "GitHub",
+        "username": "lmorchard",
+        "url": "https://github.com/lmorchard"
+      },
+      {
+        "network": "Blog",
+        "username": "lmorchard",
+        "url": "https://blog.lmorchard.com/"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Mozilla Corporation",
+      "position": "Staff Engineer, New Products Team",
+      "location": "Remote",
+      "startDate": "2023-01",
+      "summary": "Product and prototype development around machine learning, generative AI, and social media.",
+      "highlights": [
+        "Developed products and prototypes around machine learning, generative AI, and social media.",
+        "Built APIs, agent integrations, and evals for a headless browser service.",
+        "Built APIs and service integrations for Tabstack.ai, a web content transformation service for AI.",
+        "Built agent evaluation infrastructure using LLM-as-Judge for browser automation APIs in Tabstack.ai.",
+        "Built UX and service integrations for Soloist.ai, an AI-powered website builder.",
+        "Built web and mobile clients and a Discord integration for Didthis.app, a hobby journaling product."
+      ]
+    },
+    {
+      "name": "GitHub",
+      "position": "Staff Engineer, Planning & Tracking",
+      "location": "Remote",
+      "startDate": "2022-01",
+      "endDate": "2023-01",
+      "summary": "Led work on a hierarchical task tracking platform integrated with GitHub Issues and Projects.",
+      "highlights": [
+        "Led efforts on a hierarchical task tracking platform integrated with GitHub Issues and Projects.",
+        "Full-stack engineering within a mixed microservices architecture using TypeScript, Ruby, Go, and C#.",
+        "Built GitHub-Flavored Markdown parsing and React UI to manage hierarchical task relationships.",
+        "Applied the Azure CosmosDB graph database to manage relationships between tasks and issues.",
+        "Built GraphQL-based APIs to expose issue hierarchy to mobile and React-based web clients."
+      ]
+    },
+    {
+      "name": "Mozilla Corporation",
+      "position": "Staff Engineer, Firefox Experimenter",
+      "location": "Remote",
+      "startDate": "2020-01",
+      "endDate": "2022-01",
+      "summary": "Internal tooling for experimentation and data science on Firefox features.",
+      "highlights": [
+        "Contributed to an internal tool for experimentation and data science in Firefox features.",
+        "Built a React UI for describing an experiment and in-product feature configuration branches.",
+        "Built GraphQL-based APIs in Python and Django to manage experiment data and lifecycle flow.",
+        "Built background processes to deploy Remote Settings configuration data to end-user products."
+      ]
+    },
+    {
+      "name": "Mozilla Corporation",
+      "position": "Staff Engineer, Firefox Accounts & Subscriptions",
+      "location": "Remote",
+      "startDate": "2019-01",
+      "endDate": "2020-01",
+      "summary": "Full-stack work on an OAuth and OpenID Connect identity system and subscription management.",
+      "highlights": [
+        "Contributed to full-stack engineering on an identity system using OAuth and OpenID Connect.",
+        "Built a React-based user interface for purchasing and managing service subscriptions.",
+        "Refined tooling using per-commit Storybook builds via GitHub pull requests.",
+        "Built server-side APIs to integrate subscription management with Stripe Payments.",
+        "Built APIs providing profile and authorization status to products such as Mozilla VPN."
+      ]
+    },
+    {
+      "name": "Mozilla Corporation",
+      "position": "Staff Engineer, Firefox Test Pilot",
+      "location": "Remote",
+      "startDate": "2015-01",
+      "endDate": "2019-01",
+      "summary": "Technical lead on the Test Pilot experimental feature distribution channel.",
+      "highlights": [
+        "Tech lead on testpilot.firefox.com, a distribution channel for experimental Firefox features.",
+        "Built Firefox Color, browser theme creation in a React and Redux web app and Firefox add-on.",
+        "Hosted live streaming sessions on Twitch and YouTube enabling Firefox Color outreach.",
+        "Mentored an Outreachy program intern working on export features for Firefox Color.",
+        "Implemented automated visual review tooling using Storybook for React."
+      ]
+    },
+    {
+      "name": "Mozilla Corporation",
+      "position": "Staff Engineer, Web Application Engineering",
+      "location": "Remote",
+      "startDate": "2014-01",
+      "endDate": "2015-01",
+      "summary": "Development and testing tooling for Firefox and Firefox OS devices.",
+      "highlights": [
+        "Developed Node.js modules for development and testing on Firefox and Firefox OS devices.",
+        "Built calendar event views for Firefox OS, Mozilla's mobile operating system effort."
+      ]
+    },
+    {
+      "name": "Mozilla Corporation",
+      "position": "Staff Engineer, Mozilla Developer Network",
+      "location": "Remote",
+      "startDate": "2011-01",
+      "endDate": "2014-01",
+      "summary": "Technical lead on the Kuma content management system for MDN.",
+      "highlights": [
+        "Tech lead on Kuma, a Django-based CMS to supersede an installation of MindTouch.",
+        "Built KumaScript, a Node.js-based microservice for executing document scripts and macros.",
+        "Migrated 50,000 existing pages and 1,000 DekiScript (Lua) macros to the new Kuma CMS."
+      ]
+    },
+    {
+      "name": "Mozilla Corporation",
+      "position": "Senior Web Developer",
+      "location": "Remote",
+      "startDate": "2008-01",
+      "endDate": "2011-01",
+      "summary": "Web applications across the Firefox ecosystem for marketing, support, updates, sync, and crashes.",
+      "highlights": [
+        "Developed web applications within the Firefox ecosystem for marketing, support, updates, sync, and crashes.",
+        "Implemented a scalable snippets service to deliver content to the Firefox new tab page."
+      ]
+    },
+    {
+      "name": "Yahoo!",
+      "position": "del.icio.us Engineer",
+      "location": "Sunnyvale, CA",
+      "startDate": "2006-01",
+      "endDate": "2008-01",
+      "summary": "Public API and embeddable widget work for del.icio.us.",
+      "highlights": [
+        "Implemented and documented the del.icio.us 2.0 public REST API and embeddable widgets."
+      ]
+    },
+    {
+      "name": "Organic",
+      "position": "Senior Interface Engineer",
+      "location": "Detroit, MI",
+      "startDate": "2005-01",
+      "endDate": "2006-01",
+      "highlights": [
+        "Implemented RSS-based Auto Show news portals with AJAX, PHP, and Interwoven CMS APIs.",
+        "Developed a Flash framework to consume localized XHTML content for CMS integration."
+      ]
+    },
+    {
+      "name": "J. Walter Thompson",
+      "position": "Technical Lead",
+      "location": "Detroit, MI",
+      "startDate": "2003-01",
+      "endDate": "2005-01",
+      "highlights": [
+        "Developed ASP.NET web applications and content for fordvehicles.com, White Castle, and other clients."
+      ]
+    },
+    {
+      "name": "ePrize LLC",
+      "position": "Lead Software Architect",
+      "location": "Farmington Hills, MI",
+      "startDate": "2000-01",
+      "endDate": "2003-01",
+      "highlights": [
+        "Created a component framework for rapidly deploying gamified promotions from an intranet web UI."
+      ]
+    },
+    {
+      "name": "impiric / Wunderman Cato Johnson",
+      "position": "Technical Lead",
+      "location": "Detroit, MI",
+      "startDate": "1998-01",
+      "endDate": "2000-01",
+      "highlights": [
+        "Developed web content for Visteon, Ford, MGM Grand Casino, and other clients."
+      ]
+    },
+    {
+      "name": "Bowne Internet Solutions",
+      "position": "Multimedia Specialist",
+      "location": "Birmingham, MI",
+      "startDate": "1997-01",
+      "endDate": "1998-01",
+      "highlights": [
+        "Developed CD-ROM and web multimedia with Macromedia Director, Flash, and Java."
+      ]
+    },
+    {
+      "name": "The Industry Network",
+      "position": "Webmaster",
+      "location": "Mount Clemens, MI",
+      "startDate": "1995-01",
+      "endDate": "1997-01",
+      "highlights": [
+        "Deployed services for web, mail, dialup, and billing at an Internet Service Provider."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Central Michigan University",
+      "area": "Computer Science and Psychology",
+      "studyType": "B.S.",
+      "location": "Mount Pleasant, MI",
+      "startDate": "1993-01",
+      "endDate": "1997-01",
+      "score": "cum laude"
+    }
+  ],
+  "publications": [
+    {
+      "name": "Professional JavaScript Frameworks",
+      "publisher": "Wiley",
+      "releaseDate": "2009",
+      "summary": "Co-author. ISBN 978-0470384596."
+    },
+    {
+      "name": "Facebook Application Development",
+      "publisher": "Wiley",
+      "releaseDate": "2008",
+      "summary": "Tech Editor. ISBN 978-0470246665."
+    },
+    {
+      "name": "Concise Guide to Dojo",
+      "publisher": "Wiley",
+      "releaseDate": "2008",
+      "summary": "Author. ISBN 978-0470452028."
+    },
+    {
+      "name": "Hacking del.icio.us",
+      "publisher": "Wiley",
+      "releaseDate": "2006",
+      "summary": "Author. ISBN 978-0470037850."
+    },
+    {
+      "name": "Hacking RSS and Atom",
+      "publisher": "Wiley",
+      "releaseDate": "2005",
+      "summary": "Author. ISBN 978-0764597589."
+    },
+    {
+      "name": "Spidering Hacks",
+      "publisher": "O'Reilly",
+      "releaseDate": "2003",
+      "summary": "Contributor. ISBN 978-0596005771."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Web Development",
+      "level": "Expert",
+      "keywords": [
+        "TypeScript",
+        "JavaScript",
+        "React",
+        "Redux",
+        "Node.js",
+        "Python",
+        "Django",
+        "Go",
+        "Ruby",
+        "C#",
+        "ASP.NET",
+        "PHP",
+        "GraphQL",
+        "REST APIs",
+        "HTML",
+        "CSS"
+      ]
+    },
+    {
+      "name": "Tooling, Automation & Delivery",
+      "keywords": [
+        "Developer tooling",
+        "Automation",
+        "Testing infrastructure",
+        "CI/CD",
+        "Storybook",
+        "Evaluation harnesses"
+      ]
+    },
+    {
+      "name": "Data & Services",
+      "keywords": [
+        "Microservices",
+        "Azure CosmosDB",
+        "Graph databases",
+        "OAuth",
+        "OpenID Connect",
+        "Stripe Payments"
+      ]
+    },
+    {
+      "name": "AI & LLM Workflows",
+      "keywords": [
+        "LLM-as-Judge evaluation",
+        "Agent integrations",
+        "Browser automation APIs",
+        "Generative AI prototypes"
+      ]
+    },
+    {
+      "name": "Leadership",
+      "keywords": [
+        "Technical leadership",
+        "Asynchronous remote collaboration",
+        "Open source outreach and mentoring",
+        "Technical writing"
+      ]
+    }
+  ],
+  "interests": [
+    {
+      "name": "Making & Tinkering",
+      "keywords": ["3D printing", "Fabrication", "Live streaming"]
+    }
+  ],
+  "meta": {
+    "version": "v1.0.0",
+    "canonical": "https://lmorchard.com/resume.pdf",
+    "lastModified": "2026-12-01T00:00:00"
+  }
+}
