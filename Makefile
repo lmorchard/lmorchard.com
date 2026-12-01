@@ -21,10 +21,10 @@ resume:
 
 build:
 	go run ./cmd/site-builder -out-dir $(OUT_DIR)
-	$(MAKE) resume
+	@$(MAKE) resume
 
 # Single atomic rsync of dist/ directly to aerostat02
-deploy: build
+deploy: build resume
 	rsync -rltvz --omit-dir-times --delete \
 		-e "ssh -i $(SSH_KEY) -o StrictHostKeyChecking=no" \
 		./$(OUT_DIR)/ $(DEPLOY_USER)@$(DEPLOY_HOST):
