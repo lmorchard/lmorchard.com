@@ -44,8 +44,10 @@ jobs:
       - name: Build site
         run: |
           go run ./cmd/site-builder -out-dir dist
+          go run ./cmd/resume-builder -in data/resume.json -out dist/resume.pdf
           test -f dist/index.html || { echo "dist/index.html missing"; exit 1; }
           test -f dist/feed.xml || { echo "dist/feed.xml missing"; exit 1; }
+          test -f dist/resume.pdf || { echo "dist/resume.pdf missing"; exit 1; }
 
       - name: Set up SSH key
         run: |
