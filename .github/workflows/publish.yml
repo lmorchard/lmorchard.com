@@ -11,9 +11,9 @@
 # https://github.com/lmorchard/aerostat02.lmorchard.com
 name: Publish to aerostat02
 
+# Disabled automatic push triggers: publishing is handled hourly from myriad-docker.
+# Workflow is preserved for manual emergency runs only.
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 # Two concurrent rsyncs with --delete against one directory can interleave into
