@@ -9,7 +9,7 @@ import (
 	"path/filepath"
 	"strings"
 
-	"lmorchard.com/design"
+	design "github.com/lmorchard/outpost-design"
 	"lmorchard.com/pkg/feed"
 	"lmorchard.com/pkg/models"
 )
