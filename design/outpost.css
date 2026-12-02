@@ -2,13 +2,24 @@
       --theme-bg: #181622;
       --theme-sheet-bg: #221f30;
       --theme-sheet-edge: #38344e;
-      --theme-pattern-ink: rgba(189, 147, 249, 0.08);
+      --theme-pattern-ink: color-mix(in srgb, var(--theme-accent) 8%, transparent);
       
       --theme-text: #f8f8f2;
       --theme-text-muted: #b9b5ce;
       --theme-text-faint: #797593;
       --theme-border: #353147;
       --theme-border-subtle: #292639;
+
+      /* Recessed / sunken surfaces (avatars, thumbnails, emblems) */
+      --theme-surface-well: #110f18;
+
+      /* Translucent card backings */
+      --theme-card-bg: rgba(30, 26, 42, 0.55);
+      --theme-card-hover-bg: rgba(45, 38, 64, 0.65);
+
+      /* Shadows */
+      --theme-sheet-shadow: 0 16px 40px rgba(0, 0, 0, 0.5), 0 2px 8px rgba(0, 0, 0, 0.3);
+      --theme-surface-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
 
       --theme-accent: #bd93f9;
       --theme-accent-hover: #ff79c6;
@@ -17,6 +28,7 @@
       --hue-amber: #ffb86c;
       --hue-yellow: #f1fa8c;
       --hue-crimson: #ff5555;
+      --hue-rose: #ff79c6;
 
       --theme-tag-bg: #2d293e;
       --theme-tag-text: #d4d0ea;
@@ -116,7 +128,7 @@
       border: 1px solid var(--theme-sheet-edge);
       border-radius: 8px;
       padding: 56px 60px;
-      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.5), 0 2px 8px rgba(0, 0, 0, 0.3);
+      box-shadow: var(--theme-sheet-shadow);
     }
 
     @media (max-width: 680px) {
@@ -141,13 +153,13 @@
       height: 80px;
       border-radius: 50%;
       border: 2px solid var(--theme-accent);
-      background: #110f18;
+      background: var(--theme-surface-well);
       overflow: hidden;
       flex-shrink: 0;
       display: flex;
       align-items: center;
       justify-content: center;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+      box-shadow: var(--theme-surface-shadow);
     }
 
     .avatar-frame svg,
@@ -189,7 +201,7 @@
     .bio a {
       color: var(--hue-cyan);
       text-decoration: underline;
-      text-decoration-color: rgba(139, 233, 253, 0.4);
+      text-decoration-color: color-mix(in srgb, var(--hue-cyan) 40%, transparent);
       text-underline-offset: 2px;
       transition: color 0.15s, text-decoration-color 0.15s;
     }
@@ -228,7 +240,7 @@
     .bench-content a {
       color: var(--hue-cyan);
       text-decoration: underline;
-      text-decoration-color: rgba(139, 233, 253, 0.4);
+      text-decoration-color: color-mix(in srgb, var(--hue-cyan) 40%, transparent);
       text-underline-offset: 2px;
       transition: color 0.15s, text-decoration-color 0.15s;
     }
@@ -272,14 +284,14 @@
     .feed-badge {
       color: var(--hue-amber);
       text-decoration: none;
-      border: 1px solid rgba(255, 184, 108, 0.4);
+      border: 1px solid color-mix(in srgb, var(--hue-amber) 40%, transparent);
       padding: 1px 6px;
       border-radius: 3px;
       font-size: 11px;
     }
     .feed-badge:hover {
       border-color: var(--hue-amber);
-      background: rgba(255, 184, 108, 0.1);
+      background: color-mix(in srgb, var(--hue-amber) 10%, transparent);
     }
 
     .outposts-grid {
@@ -289,7 +301,7 @@
     }
 
     .outpost-card {
-      background: rgba(30, 26, 42, 0.65);
+      background: var(--theme-card-bg);
       border: 1px solid var(--theme-border);
       border-radius: 6px;
       padding: 18px 20px;
@@ -304,7 +316,7 @@
 
     .outpost-card:hover {
       border-color: var(--theme-accent);
-      background: rgba(45, 38, 64, 0.7);
+      background: var(--theme-card-hover-bg);
       transform: translateY(-2px);
     }
 
@@ -317,18 +329,18 @@
       justify-content: center;
       font-size: 28px;
       border: 1px solid var(--theme-border);
-      background: #191624;
+      background: var(--theme-surface-well);
       flex-shrink: 0;
-      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+      box-shadow: var(--theme-surface-shadow);
     }
 
-    .emblem-blog { border-color: rgba(255, 184, 108, 0.4); background: rgba(255, 184, 108, 0.1); }
-    .emblem-links { border-color: rgba(139, 233, 253, 0.4); background: rgba(139, 233, 253, 0.1); }
-    .emblem-mixtapes { border-color: rgba(255, 121, 198, 0.4); background: rgba(255, 121, 198, 0.1); }
-    .emblem-wishlist { border-color: rgba(241, 250, 140, 0.4); background: rgba(241, 250, 140, 0.1); }
-    .emblem-tools { border-color: rgba(255, 85, 85, 0.4); background: rgba(255, 85, 85, 0.1); }
-    .emblem-toots { border-color: rgba(189, 147, 249, 0.4); background: rgba(189, 147, 249, 0.1); }
-    .emblem-bbs { border-color: rgba(80, 250, 123, 0.4); background: rgba(80, 250, 123, 0.1); }
+    .emblem-blog { border-color: color-mix(in srgb, var(--hue-amber) 40%, transparent); background: color-mix(in srgb, var(--hue-amber) 10%, transparent); }
+    .emblem-links { border-color: color-mix(in srgb, var(--hue-cyan) 40%, transparent); background: color-mix(in srgb, var(--hue-cyan) 10%, transparent); }
+    .emblem-mixtapes { border-color: color-mix(in srgb, var(--hue-rose) 40%, transparent); background: color-mix(in srgb, var(--hue-rose) 10%, transparent); }
+    .emblem-wishlist { border-color: color-mix(in srgb, var(--hue-yellow) 40%, transparent); background: color-mix(in srgb, var(--hue-yellow) 10%, transparent); }
+    .emblem-tools { border-color: color-mix(in srgb, var(--hue-crimson) 40%, transparent); background: color-mix(in srgb, var(--hue-crimson) 10%, transparent); }
+    .emblem-toots { border-color: color-mix(in srgb, var(--theme-accent) 40%, transparent); background: color-mix(in srgb, var(--theme-accent) 10%, transparent); }
+    .emblem-bbs { border-color: color-mix(in srgb, var(--hue-lime) 40%, transparent); background: color-mix(in srgb, var(--hue-lime) 10%, transparent); }
 
     .outpost-domain {
       font-family: var(--font-mono);
@@ -458,7 +470,7 @@
       display: grid;
       grid-template-columns: 1fr;
       gap: 16px;
-      background: rgba(30, 26, 42, 0.45);
+      background: var(--theme-card-bg);
       border: 1px solid var(--theme-border);
       border-radius: 6px;
       padding: 16px;
@@ -474,7 +486,7 @@
 
     .blog-feature-card:hover {
       border-color: var(--hue-amber);
-      background: rgba(45, 38, 64, 0.6);
+      background: var(--theme-card-hover-bg);
     }
 
     .media-thumb {
@@ -482,7 +494,7 @@
       height: 96px;
       border-radius: 4px;
       border: 1px solid var(--theme-border);
-      background: #110f18;
+      background: var(--theme-surface-well);
       overflow: hidden;
       display: flex;
       align-items: center;
@@ -519,7 +531,7 @@
       aspect-ratio: 4 / 3;
       border-radius: 4px;
       border: 1px solid var(--theme-border);
-      background: #14111f;
+      background: var(--theme-surface-well);
       overflow: hidden;
       display: block;
       text-decoration: none;
@@ -545,7 +557,7 @@
       display: flex;
       align-items: center;
       gap: 16px;
-      background: rgba(30, 26, 42, 0.45);
+      background: var(--theme-card-bg);
       border: 1px solid var(--theme-border);
       border-radius: 6px;
       padding: 12px 14px;
@@ -564,7 +576,7 @@
       height: 64px;
       border-radius: 4px;
       border: 1px solid var(--theme-border);
-      background: #110f18;
+      background: var(--theme-surface-well);
       flex-shrink: 0;
       overflow: hidden;
       display: flex;
@@ -652,7 +664,7 @@
     .entry-main a {
       color: var(--hue-cyan);
       text-decoration: underline;
-      text-decoration-color: rgba(139, 233, 253, 0.4);
+      text-decoration-color: color-mix(in srgb, var(--hue-cyan) 40%, transparent);
       text-underline-offset: 2px;
       transition: color 0.15s, text-decoration-color 0.15s;
     }
@@ -669,7 +681,7 @@
       color: var(--theme-text) !important;
       font-weight: 600;
       text-decoration: underline;
-      text-decoration-color: rgba(248, 248, 242, 0.35) !important;
+      text-decoration-color: color-mix(in srgb, var(--theme-text) 35%, transparent) !important;
     }
     .podcast-show-link:hover {
       color: var(--hue-cyan) !important;
@@ -697,7 +709,7 @@
     .social-post-item a {
       color: var(--hue-cyan);
       text-decoration: underline;
-      text-decoration-color: rgba(139, 233, 253, 0.4);
+      text-decoration-color: color-mix(in srgb, var(--hue-cyan) 40%, transparent);
       text-underline-offset: 2px;
       transition: color 0.15s, text-decoration-color 0.15s;
     }
@@ -723,7 +735,7 @@
     .social-post-meta a {
       color: var(--hue-cyan);
       text-decoration: underline;
-      text-decoration-color: rgba(139, 233, 253, 0.4);
+      text-decoration-color: color-mix(in srgb, var(--hue-cyan) 40%, transparent);
       text-underline-offset: 2px;
       transition: color 0.15s, text-decoration-color 0.15s;
     }
@@ -767,7 +779,7 @@
     }
 
     .identity-box {
-      background: rgba(20, 18, 28, 0.6);
+      background: var(--theme-card-bg);
       border: 1px solid var(--theme-border);
       border-radius: 6px;
       padding: 18px 20px;
