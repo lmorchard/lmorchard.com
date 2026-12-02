@@ -5,7 +5,8 @@ Directory: /home/lmorchard             Shell: /bin/z̶̃̀̈́́́͌̄̒̾̈́́́͝
 Last login Mon Aug 24 19:07:53 2038 UTC
 Mail forwarded to me@lmorchard.com
 Plan:
-On the bench: Cloning 2.4GHz motorized blind remotes with ESP32, headless KiCad carrier boards on the scavenger fleet, and building a Go apex site.
+On the bench: 3D-printing a sandbox turtle over magnets, tinkering with ESP3D/ESP32 firmware, and shipping static sites plus decafclaw fixes for the homelab.
+
 
  _   _ _____ _     _     ___   __        _____  ____  _     ____  
 | | | | ____| |   | |   / _ \  \ \      / / _ \|  _ \| |   |  _ \ 
