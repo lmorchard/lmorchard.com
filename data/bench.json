@@ -1,5 +1,5 @@
 {
-  "status": "3D-printing a sandbox turtle over magnets, tinkering with ESP3D/ESP32 firmware, and shipping static sites plus decafclaw fixes for the homelab.",
-  "updated_at": "2026-12-02T22:57:39Z",
+  "status": "Tinkering with <a href=\"https://github.com/lmorchard/decafclaw\">decafclaw</a> fixes, migrating <a href=\"https://github.com/lmorchard/lmorchard-homelab\">homelab</a> sites to static, and printing a sandbox turtle with magnets\u2014plus <a href=\"https://github.com/luc-github/ESP3D\">ESP3D</a> curiosity.",
+  "updated_at": "2026-12-02T23:03:58Z",
   "source": "decafclaw-local-llm"
 }

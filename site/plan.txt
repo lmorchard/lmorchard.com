@@ -5,7 +5,8 @@ Directory: /home/lmorchard             Shell: /bin/z̶̃̀̈́́́͌̄̒̾̈́́́͝
 Last login Mon Aug 24 19:07:53 2038 UTC
 Mail forwarded to me@lmorchard.com
 Plan:
-On the bench: 3D-printing a sandbox turtle over magnets, tinkering with ESP3D/ESP32 firmware, and shipping static sites plus decafclaw fixes for the homelab.
+On the bench: Tinkering with decafclaw fixes, migrating homelab sites to static, and printing a sandbox turtle with magnets—plus ESP3D curiosity.
+
 
 
  _   _ _____ _     _     ___   __        _____  ____  _     ____  
