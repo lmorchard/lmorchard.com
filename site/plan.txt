@@ -5,7 +5,8 @@ Directory: /home/lmorchard             Shell: /bin/z̶̃̀̈́́́͌̄̒̾̈́́́͝
 Last login Mon Aug 24 19:07:53 2038 UTC
 Mail forwarded to me@lmorchard.com
 Plan:
-On the bench: Tinkering with decafclaw fixes, migrating homelab sites to static, and printing a sandbox turtle with magnets—plus ESP3D curiosity.
+On the bench: Hacking on decafclaw, migrating homelab sites to static, and 3D-printing a sandbox turtle over magnets while eyeing ESP3D.
+
 
 
 
