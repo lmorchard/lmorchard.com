@@ -1,10 +1,24 @@
 {
-  "updated_at": "2026-12-02T20:50:06Z",
+  "updated_at": "2026-12-03T01:50:36Z",
   "days": [
+    {
+      "date": "2026-12-03",
+      "label": "December 03, 2026",
+      "badge": "Today",
+      "entries": [
+        {
+          "type": "github",
+          "source_label": "🐙 GitHub",
+          "summary": "4 contribution(s)",
+          "content_html": "Active on \u003ca href=\"https://github.com/mozilla/firefox-mcp\"\u003emozilla/firefox-mcp\u003c/a\u003e (1), \u003ca href=\"https://github.com/lmorchard/decafclaw\"\u003elmorchard/decafclaw\u003c/a\u003e (3).",
+          "url": "https://github.com/lmorchard"
+        }
+      ]
+    },
     {
       "date": "2026-12-02",
       "label": "December 02, 2026",
-      "badge": "Today",
+      "badge": "Yesterday",
       "entries": [
         {
           "type": "links",
@@ -46,15 +60,24 @@
         {
           "type": "github",
           "source_label": "🐙 GitHub",
-          "summary": "39 contribution(s)",
-          "content_html": "Active on \u003ca href=\"https://github.com/lmorchard/ghflow\"\u003elmorchard/ghflow\u003c/a\u003e (4), \u003ca href=\"https://github.com/lmorchard/decafclaw\"\u003elmorchard/decafclaw\u003c/a\u003e (35).",
+          "summary": "86 contribution(s)",
+          "content_html": "Active on \u003ca href=\"https://github.com/lmorchard/ghflow\"\u003elmorchard/ghflow\u003c/a\u003e (4), \u003ca href=\"https://github.com/lmorchard/decafclaw\"\u003elmorchard/decafclaw\u003c/a\u003e (82).",
           "url": "https://github.com/lmorchard"
         },
         {
           "type": "podcast",
           "source_label": "🎧 Pocket Casts",
-          "summary": "4 episode(s)",
+          "summary": "5 episode(s)",
           "podcasts": [
+            {
+              "podcast_title": "NPR News Now",
+              "podcast_url": "https://pocketcasts.com/podcast/4511fb30-1f9e-012e-028c-00163e1b201c",
+              "podcast_image": "https://static.pocketcasts.com/discover/images/400/4511fb30-1f9e-012e-028c-00163e1b201c.jpg",
+              "episode_title": "4pm ET, December 02 | The latest headlines from NPR",
+              "episode_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/a4309cca-655d-453d-8336-e1b3598f0446/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb\u0026awEpisodeId=a4309cca-655d-453d-8336-e1b3598f0446\u0026feed=O9WlY7a5\u0026t=podcast\u0026e=nx-s1-20261202-1600-long\u0026p=500005\u0026d=280\u0026size=4586729",
+              "time": "21:09 UTC",
+              "duration_min": 5
+            },
             {
               "podcast_title": "NPR News Now",
               "podcast_url": "https://pocketcasts.com/podcast/4511fb30-1f9e-012e-028c-00163e1b201c",
@@ -97,7 +120,6 @@
     {
       "date": "2026-12-01",
       "label": "December 01, 2026",
-      "badge": "Yesterday",
       "entries": [
         {
           "type": "links",
@@ -188,14 +210,14 @@
         {
           "type": "github",
           "source_label": "🐙 GitHub",
-          "summary": "43 contribution(s)",
-          "content_html": "Active on \u003ca href=\"https://github.com/lmorchard/decafclaw\"\u003elmorchard/decafclaw\u003c/a\u003e (41), \u003ca href=\"https://github.com/lmorchard/lmorchard.com\"\u003elmorchard/lmorchard.com\u003c/a\u003e (2).",
+          "summary": "45 contribution(s)",
+          "content_html": "Active on \u003ca href=\"https://github.com/lmorchard/decafclaw\"\u003elmorchard/decafclaw\u003c/a\u003e (43), \u003ca href=\"https://github.com/lmorchard/lmorchard.com\"\u003elmorchard/lmorchard.com\u003c/a\u003e (2).",
           "url": "https://github.com/lmorchard"
         },
         {
           "type": "podcast",
           "source_label": "🎧 Pocket Casts",
-          "summary": "4 episode(s)",
+          "summary": "5 episode(s)",
           "podcasts": [
             {
               "podcast_title": "NPR News Now",
@@ -205,6 +227,15 @@
               "episode_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/e1cf1be8-6e4b-4c60-8636-57c9bc0ebff8/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb\u0026awEpisodeId=e1cf1be8-6e4b-4c60-8636-57c9bc0ebff8\u0026feed=O9WlY7a5\u0026t=podcast\u0026e=nx-s1-20261201-1100-long\u0026p=500005\u0026d=280\u0026size=4586728",
               "time": "16:09 UTC",
               "duration_min": 5
+            },
+            {
+              "podcast_title": "My Brother, My Brother And Me",
+              "podcast_url": "https://pocketcasts.com/podcast/d57114a0-1c5a-012e-0122-00163e1b201c",
+              "podcast_image": "https://static.pocketcasts.com/discover/images/400/d57114a0-1c5a-012e-0122-00163e1b201c.jpg",
+              "episode_title": "MBMBaM 842: Good Luck Catching a Mountain Mime!",
+              "episode_url": "https://claritaspod.com/measure/prfx.byspotify.com/e/pscrb.fm/rss/p/mgln.ai/e/31/afp-9384.calisto.simplecastaudio.com/dbf86dbd-6a9d-4db2-a354-45de08471376/episodes/ec5105b9-18e7-459c-b551-71b7350e574a/audio/128/default.mp3?aid=rss_feed\u0026awCollectionId=dbf86dbd-6a9d-4db2-a354-45de08471376\u0026awEpisodeId=ec5105b9-18e7-459c-b551-71b7350e574a\u0026feed=wjQvYtdl",
+              "time": "12:00 UTC",
+              "duration_min": 61
             },
             {
               "podcast_title": "Up First from NPR",
@@ -298,7 +329,7 @@
           "type": "github",
           "source_label": "🐙 GitHub",
           "summary": "12 contribution(s)",
-          "content_html": "Active on \u003ca href=\"https://github.com/lmorchard/decafclaw\"\u003elmorchard/decafclaw\u003c/a\u003e (4), \u003ca href=\"https://github.com/lmorchard/printables-linkding-sync\"\u003elmorchard/printables-linkding-sync\u003c/a\u003e (1), \u003ca href=\"https://github.com/lmorchard/lmorchard.com\"\u003elmorchard/lmorchard.com\u003c/a\u003e (7).",
+          "content_html": "Active on \u003ca href=\"https://github.com/lmorchard/lmorchard.com\"\u003elmorchard/lmorchard.com\u003c/a\u003e (7), \u003ca href=\"https://github.com/lmorchard/decafclaw\"\u003elmorchard/decafclaw\u003c/a\u003e (4), \u003ca href=\"https://github.com/lmorchard/printables-linkding-sync\"\u003elmorchard/printables-linkding-sync\u003c/a\u003e (1).",
           "url": "https://github.com/lmorchard"
         },
         {
@@ -783,7 +814,7 @@
           "type": "github",
           "source_label": "🐙 GitHub",
           "summary": "148 contribution(s)",
-          "content_html": "Active on \u003ca href=\"https://github.com/lmorchard/decafclaw\"\u003elmorchard/decafclaw\u003c/a\u003e (98), \u003ca href=\"https://github.com/lmorchard/linkding-wishlist-ssg\"\u003elmorchard/linkding-wishlist-ssg\u003c/a\u003e (22), \u003ca href=\"https://github.com/lmorchard/ghflow\"\u003elmorchard/ghflow\u003c/a\u003e (28).",
+          "content_html": "Active on \u003ca href=\"https://github.com/lmorchard/ghflow\"\u003elmorchard/ghflow\u003c/a\u003e (28), \u003ca href=\"https://github.com/lmorchard/decafclaw\"\u003elmorchard/decafclaw\u003c/a\u003e (98), \u003ca href=\"https://github.com/lmorchard/linkding-wishlist-ssg\"\u003elmorchard/linkding-wishlist-ssg\u003c/a\u003e (22).",
           "url": "https://github.com/lmorchard"
         },
         {

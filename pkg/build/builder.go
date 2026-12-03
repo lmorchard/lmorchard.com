@@ -96,6 +96,9 @@ func BuildSite(cfg Config) error {
 			}
 			return sb.String()
 		},
+		"outpostNav": func() template.HTML {
+			return design.OutpostNav("apex")
+		},
 	}
 
 	tmpl, err := template.New("index.html").Funcs(funcMap).ParseFiles(filepath.Join(cfg.TmplPath, "index.html"))
