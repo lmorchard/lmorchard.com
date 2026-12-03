@@ -5,7 +5,10 @@ Directory: /home/lmorchard             Shell: /bin/z̶̃̀̈́́́͌̄̒̾̈́́́͝
 Last login Mon Aug 24 19:07:53 2038 UTC
 Mail forwarded to me@lmorchard.com
 Plan:
-On the bench: Tinkering with decafclaw fixes and conversation forks, migrating homelab sites to static hosting, and bookmarking ESP3D plus royalty-free music.
+On the bench: Tinkering with decafclaw fixes and homelab static-site migrations, plus ESP3D for 3D printing and royalty-free music bookmarks.
+
+
+
 
 
 

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T18:50:52Z",
+  "updated_at": "2026-12-03T19:53:40Z",
   "days": [
     {
       "date": "2026-12-03",
@@ -28,8 +28,8 @@
         {
           "type": "github",
           "source_label": "🐙 GitHub",
-          "summary": "33 contribution(s)",
-          "content_html": "Active on \u003ca href=\"https://github.com/lmorchard/decafclaw\"\u003elmorchard/decafclaw\u003c/a\u003e (29), \u003ca href=\"https://github.com/lmorchard/linkding-ssg\"\u003elmorchard/linkding-ssg\u003c/a\u003e (1), \u003ca href=\"https://github.com/lmorchard/lmorchard-agent-skills\"\u003elmorchard/lmorchard-agent-skills\u003c/a\u003e (2), \u003ca href=\"https://github.com/mozilla/firefox-mcp\"\u003emozilla/firefox-mcp\u003c/a\u003e (1).",
+          "summary": "37 contribution(s)",
+          "content_html": "Active on \u003ca href=\"https://github.com/lmorchard/decafclaw\"\u003elmorchard/decafclaw\u003c/a\u003e (31), \u003ca href=\"https://github.com/lmorchard/ghflow\"\u003elmorchard/ghflow\u003c/a\u003e (2), \u003ca href=\"https://github.com/lmorchard/linkding-ssg\"\u003elmorchard/linkding-ssg\u003c/a\u003e (1), \u003ca href=\"https://github.com/lmorchard/lmorchard-agent-skills\"\u003elmorchard/lmorchard-agent-skills\u003c/a\u003e (2), \u003ca href=\"https://github.com/mozilla/firefox-mcp\"\u003emozilla/firefox-mcp\u003c/a\u003e (1).",
           "url": "https://github.com/lmorchard"
         },
         {
@@ -122,7 +122,7 @@
           "type": "github",
           "source_label": "🐙 GitHub",
           "summary": "94 contribution(s)",
-          "content_html": "Active on \u003ca href=\"https://github.com/lmorchard/decafclaw\"\u003elmorchard/decafclaw\u003c/a\u003e (83), \u003ca href=\"https://github.com/lmorchard/fossilizer\"\u003elmorchard/fossilizer\u003c/a\u003e (1), \u003ca href=\"https://github.com/lmorchard/outpost-design\"\u003elmorchard/outpost-design\u003c/a\u003e (1), \u003ca href=\"https://github.com/lmorchard/linkding-wishlist-ssg\"\u003elmorchard/linkding-wishlist-ssg\u003c/a\u003e (1), \u003ca href=\"https://github.com/lmorchard/ghflow\"\u003elmorchard/ghflow\u003c/a\u003e (5), \u003ca href=\"https://github.com/lmorchard/lmorchard.com\"\u003elmorchard/lmorchard.com\u003c/a\u003e (1), \u003ca href=\"https://github.com/lmorchard/tools.lmorchard.com\"\u003elmorchard/tools.lmorchard.com\u003c/a\u003e (1), \u003ca href=\"https://github.com/lmorchard/linkding-ssg\"\u003elmorchard/linkding-ssg\u003c/a\u003e (1).",
+          "content_html": "Active on \u003ca href=\"https://github.com/lmorchard/decafclaw\"\u003elmorchard/decafclaw\u003c/a\u003e (83), \u003ca href=\"https://github.com/lmorchard/fossilizer\"\u003elmorchard/fossilizer\u003c/a\u003e (1), \u003ca href=\"https://github.com/lmorchard/tools.lmorchard.com\"\u003elmorchard/tools.lmorchard.com\u003c/a\u003e (1), \u003ca href=\"https://github.com/lmorchard/outpost-design\"\u003elmorchard/outpost-design\u003c/a\u003e (1), \u003ca href=\"https://github.com/lmorchard/lmorchard.com\"\u003elmorchard/lmorchard.com\u003c/a\u003e (1), \u003ca href=\"https://github.com/lmorchard/linkding-wishlist-ssg\"\u003elmorchard/linkding-wishlist-ssg\u003c/a\u003e (1), \u003ca href=\"https://github.com/lmorchard/ghflow\"\u003elmorchard/ghflow\u003c/a\u003e (5), \u003ca href=\"https://github.com/lmorchard/linkding-ssg\"\u003elmorchard/linkding-ssg\u003c/a\u003e (1).",
           "url": "https://github.com/lmorchard"
         },
         {
@@ -875,7 +875,7 @@
           "type": "github",
           "source_label": "🐙 GitHub",
           "summary": "148 contribution(s)",
-          "content_html": "Active on \u003ca href=\"https://github.com/lmorchard/linkding-wishlist-ssg\"\u003elmorchard/linkding-wishlist-ssg\u003c/a\u003e (22), \u003ca href=\"https://github.com/lmorchard/ghflow\"\u003elmorchard/ghflow\u003c/a\u003e (28), \u003ca href=\"https://github.com/lmorchard/decafclaw\"\u003elmorchard/decafclaw\u003c/a\u003e (98).",
+          "content_html": "Active on \u003ca href=\"https://github.com/lmorchard/ghflow\"\u003elmorchard/ghflow\u003c/a\u003e (28), \u003ca href=\"https://github.com/lmorchard/decafclaw\"\u003elmorchard/decafclaw\u003c/a\u003e (98), \u003ca href=\"https://github.com/lmorchard/linkding-wishlist-ssg\"\u003elmorchard/linkding-wishlist-ssg\u003c/a\u003e (22).",
           "url": "https://github.com/lmorchard"
         },
         {
@@ -1142,7 +1142,7 @@
           "type": "github",
           "source_label": "🐙 GitHub",
           "summary": "41 contribution(s)",
-          "content_html": "Active on \u003ca href=\"https://github.com/lmorchard/decafclaw\"\u003elmorchard/decafclaw\u003c/a\u003e (35), \u003ca href=\"https://github.com/lmorchard/feed-to-mastodon\"\u003elmorchard/feed-to-mastodon\u003c/a\u003e (1), \u003ca href=\"https://github.com/lmorchard/ghflow\"\u003elmorchard/ghflow\u003c/a\u003e (3), \u003ca href=\"https://github.com/lmorchard/linkding-ssg\"\u003elmorchard/linkding-ssg\u003c/a\u003e (2).",
+          "content_html": "Active on \u003ca href=\"https://github.com/lmorchard/linkding-ssg\"\u003elmorchard/linkding-ssg\u003c/a\u003e (2), \u003ca href=\"https://github.com/lmorchard/decafclaw\"\u003elmorchard/decafclaw\u003c/a\u003e (35), \u003ca href=\"https://github.com/lmorchard/feed-to-mastodon\"\u003elmorchard/feed-to-mastodon\u003c/a\u003e (1), \u003ca href=\"https://github.com/lmorchard/ghflow\"\u003elmorchard/ghflow\u003c/a\u003e (3).",
           "url": "https://github.com/lmorchard"
         },
         {
@@ -1229,18 +1229,6 @@
                 "nifty",
                 "weird"
               ]
-            }
-          ]
-        },
-        {
-          "type": "fediverse",
-          "source_label": "🐘 Fediverse",
-          "summary": "1 post(s)",
-          "posts": [
-            {
-              "content_html": "\u003cp\u003eSpeaking of \u0026quot;there are no rules\u0026quot;, we just re-watched the \u0026quot;Shirt Brother\u0026quot; episode of I Think You Should Leave, last night. (Ignore the bit about bros, also the lyric captions are entirely wrong, but the clip is good)\u003c/p\u003e",
-              "url": "https://masto.hackers.town/@lmorchard/117667265926179879",
-              "time": "18:53 UTC"
             }
           ]
         },
