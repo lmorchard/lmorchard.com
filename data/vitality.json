@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T01:50:36Z",
+  "updated_at": "2026-12-03T18:50:52Z",
   "days": [
     {
       "date": "2026-12-03",
@@ -7,11 +7,72 @@
       "badge": "Today",
       "entries": [
         {
+          "type": "fediverse",
+          "source_label": "🐘 Fediverse",
+          "summary": "1 post(s)",
+          "posts": [
+            {
+              "content_html": "\u003cp\u003e\u003c/p\u003e",
+              "url": "https://masto.hackers.town/users/lmorchard/statuses/117723651329121545/activity",
+              "time": "17:52 UTC",
+              "photos": [
+                {
+                  "url": "https://cdn.masto.host/mastohackerstown/cache/media_attachments/files/117/723/599/569/901/717/original/caa7b872beb09333.png",
+                  "alt": "4 copies of \"I DO NOT LIKE THESE ROBOTS\" an explanatory zine by Becky Chambers",
+                  "svg": "\u003cimg class=\"photo-thumb\" src=\"https://cdn.masto.host/mastohackerstown/cache/media_attachments/files/117/723/599/569/901/717/small/caa7b872beb09333.png\" alt=\"4 copies of \"I DO NOT LIKE THESE ROBOTS\" an explanatory zine by Becky Chambers\" loading=\"lazy\" /\u003e"
+                }
+              ]
+            }
+          ]
+        },
+        {
           "type": "github",
           "source_label": "🐙 GitHub",
-          "summary": "4 contribution(s)",
-          "content_html": "Active on \u003ca href=\"https://github.com/mozilla/firefox-mcp\"\u003emozilla/firefox-mcp\u003c/a\u003e (1), \u003ca href=\"https://github.com/lmorchard/decafclaw\"\u003elmorchard/decafclaw\u003c/a\u003e (3).",
+          "summary": "33 contribution(s)",
+          "content_html": "Active on \u003ca href=\"https://github.com/lmorchard/decafclaw\"\u003elmorchard/decafclaw\u003c/a\u003e (29), \u003ca href=\"https://github.com/lmorchard/linkding-ssg\"\u003elmorchard/linkding-ssg\u003c/a\u003e (1), \u003ca href=\"https://github.com/lmorchard/lmorchard-agent-skills\"\u003elmorchard/lmorchard-agent-skills\u003c/a\u003e (2), \u003ca href=\"https://github.com/mozilla/firefox-mcp\"\u003emozilla/firefox-mcp\u003c/a\u003e (1).",
           "url": "https://github.com/lmorchard"
+        },
+        {
+          "type": "podcast",
+          "source_label": "🎧 Pocket Casts",
+          "summary": "4 episode(s)",
+          "podcasts": [
+            {
+              "podcast_title": "NPR News Now",
+              "podcast_url": "https://pocketcasts.com/podcast/4511fb30-1f9e-012e-028c-00163e1b201c",
+              "podcast_image": "https://static.pocketcasts.com/discover/images/400/4511fb30-1f9e-012e-028c-00163e1b201c.jpg",
+              "episode_title": "11am ET, December 03 | The latest headlines from NPR",
+              "episode_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/4bf4fc46-f85e-4409-8f26-41ab815b32c0/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb\u0026awEpisodeId=4bf4fc46-f85e-4409-8f26-41ab815b32c0\u0026feed=O9WlY7a5\u0026t=podcast\u0026e=nx-s1-20261203-1100-long\u0026p=500005\u0026d=280\u0026size=4586728",
+              "time": "16:09 UTC",
+              "duration_min": 5
+            },
+            {
+              "podcast_title": "NPR News Now",
+              "podcast_url": "https://pocketcasts.com/podcast/4511fb30-1f9e-012e-028c-00163e1b201c",
+              "podcast_image": "https://static.pocketcasts.com/discover/images/400/4511fb30-1f9e-012e-028c-00163e1b201c.jpg",
+              "episode_title": "9am ET, December 03 | The latest headlines from NPR",
+              "episode_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/361a76cb-adfe-4989-a880-73481be80b95/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb\u0026awEpisodeId=361a76cb-adfe-4989-a880-73481be80b95\u0026feed=O9WlY7a5\u0026t=podcast\u0026e=nx-s1-20261203-0900-long\u0026p=500005\u0026d=280\u0026size=4586728",
+              "time": "14:09 UTC",
+              "duration_min": 5
+            },
+            {
+              "podcast_title": "The Vergecast: Ad-Free Edition",
+              "podcast_image": "https://static.pocketcasts.com/discover/images/400/8b0b13e0-8c29-013e-2d25-0ee3c75e9209.jpg",
+              "episode_title": "The AI industry is begging you to make it stop",
+              "episode_url": "",
+              "time": "13:00 UTC",
+              "duration_min": 32
+            },
+            {
+              "podcast_title": "Up First from NPR",
+              "podcast_url": "https://pocketcasts.com/podcast/0d90e750-fab5-0134-ec6b-4114446340cb",
+              "podcast_image": "https://static.pocketcasts.com/discover/images/400/0d90e750-fab5-0134-ec6b-4114446340cb.jpg",
+              "episode_title": "SCOTUS AR-15 Bans, Sean Duffy On Capitol Hill, Nvidia CEO Public Hearing",
+              "episode_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/c8a0d940-e056-432a-9593-ee089631ea1a/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632\u0026awEpisodeId=c8a0d940-e056-432a-9593-ee089631ea1a\u0026feed=HMwRVgVt\u0026t=podcast\u0026e=nx-s1-6063343\u0026p=510318\u0026d=742\u0026size=11876772",
+              "time": "11:11 UTC",
+              "duration_min": 14
+            }
+          ]
         }
       ]
     },
@@ -60,8 +121,8 @@
         {
           "type": "github",
           "source_label": "🐙 GitHub",
-          "summary": "86 contribution(s)",
-          "content_html": "Active on \u003ca href=\"https://github.com/lmorchard/ghflow\"\u003elmorchard/ghflow\u003c/a\u003e (4), \u003ca href=\"https://github.com/lmorchard/decafclaw\"\u003elmorchard/decafclaw\u003c/a\u003e (82).",
+          "summary": "94 contribution(s)",
+          "content_html": "Active on \u003ca href=\"https://github.com/lmorchard/decafclaw\"\u003elmorchard/decafclaw\u003c/a\u003e (83), \u003ca href=\"https://github.com/lmorchard/fossilizer\"\u003elmorchard/fossilizer\u003c/a\u003e (1), \u003ca href=\"https://github.com/lmorchard/outpost-design\"\u003elmorchard/outpost-design\u003c/a\u003e (1), \u003ca href=\"https://github.com/lmorchard/linkding-wishlist-ssg\"\u003elmorchard/linkding-wishlist-ssg\u003c/a\u003e (1), \u003ca href=\"https://github.com/lmorchard/ghflow\"\u003elmorchard/ghflow\u003c/a\u003e (5), \u003ca href=\"https://github.com/lmorchard/lmorchard.com\"\u003elmorchard/lmorchard.com\u003c/a\u003e (1), \u003ca href=\"https://github.com/lmorchard/tools.lmorchard.com\"\u003elmorchard/tools.lmorchard.com\u003c/a\u003e (1), \u003ca href=\"https://github.com/lmorchard/linkding-ssg\"\u003elmorchard/linkding-ssg\u003c/a\u003e (1).",
           "url": "https://github.com/lmorchard"
         },
         {
@@ -814,7 +875,7 @@
           "type": "github",
           "source_label": "🐙 GitHub",
           "summary": "148 contribution(s)",
-          "content_html": "Active on \u003ca href=\"https://github.com/lmorchard/ghflow\"\u003elmorchard/ghflow\u003c/a\u003e (28), \u003ca href=\"https://github.com/lmorchard/decafclaw\"\u003elmorchard/decafclaw\u003c/a\u003e (98), \u003ca href=\"https://github.com/lmorchard/linkding-wishlist-ssg\"\u003elmorchard/linkding-wishlist-ssg\u003c/a\u003e (22).",
+          "content_html": "Active on \u003ca href=\"https://github.com/lmorchard/linkding-wishlist-ssg\"\u003elmorchard/linkding-wishlist-ssg\u003c/a\u003e (22), \u003ca href=\"https://github.com/lmorchard/ghflow\"\u003elmorchard/ghflow\u003c/a\u003e (28), \u003ca href=\"https://github.com/lmorchard/decafclaw\"\u003elmorchard/decafclaw\u003c/a\u003e (98).",
           "url": "https://github.com/lmorchard"
         },
         {
@@ -1135,7 +1196,7 @@
         {
           "type": "links",
           "source_label": "🔗 Linkding",
-          "summary": "5 bookmark(s)",
+          "summary": "3 bookmark(s)",
           "items": [
             {
               "title": "\"Wilding the Personal Computer: A demonstration of an open source computer for the AI era\" - YouTube",
@@ -1169,79 +1230,26 @@
                 "weird"
               ]
             }
-          ],
-          "more_url": "https://links.lmorchard.com/archive/2026/11/",
-          "more_label": "+ 2 more on links.lmorchard.com →"
+          ]
         },
         {
           "type": "fediverse",
           "source_label": "🐘 Fediverse",
-          "summary": "3 post(s)",
+          "summary": "1 post(s)",
           "posts": [
             {
               "content_html": "\u003cp\u003eSpeaking of \u0026quot;there are no rules\u0026quot;, we just re-watched the \u0026quot;Shirt Brother\u0026quot; episode of I Think You Should Leave, last night. (Ignore the bit about bros, also the lyric captions are entirely wrong, but the clip is good)\u003c/p\u003e",
               "url": "https://masto.hackers.town/@lmorchard/117667265926179879",
               "time": "18:53 UTC"
-            },
-            {
-              "content_html": "\u003cp\u003e\u003cspan class=\"h-card\" translate=\"no\"\u003e\u003ca href=\"https://exquisite.social/@thomholwerda\" class=\"u-url mention\"\u003e@\u003cspan\u003ethomholwerda\u003c/span\u003e\u003c/a\u003e\u003c/span\u003e haha pp\u003c/p\u003e",
-              "url": "https://masto.hackers.town/@lmorchard/117667245016632079",
-              "time": "18:47 UTC"
-            },
-            {
-              "content_html": "\u003cp\u003eHahaha, nothing matters, there are no rules, everything is so unserious. What the fuck are we even doing? :blobSmileSweating: \u003c/p\u003e\u003cp\u003eI mean, Jensen Huang returning to Nvidia didn\u0026#39;t make me start feeling this just now. It just gave the widening gyre another little boost of angular momentum\u003c/p\u003e\u003cp\u003e\u003ca href=\"https://www.theverge.com/tech/1039937/nvidia-ceo-jensen-huang-reinstated\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"\u003e\u003cspan class=\"invisible\"\u003ehttps://www.\u003c/span\u003e\u003cspan class=\"ellipsis\"\u003etheverge.com/tech/1039937/nvid\u003c/span\u003e\u003cspan class=\"invisible\"\u003eia-ceo-jensen-huang-reinstated\u003c/span\u003e\u003c/a\u003e\u003c/p\u003e",
-              "url": "https://masto.hackers.town/@lmorchard/117667231269369119",
-              "time": "18:44 UTC"
             }
           ]
         },
         {
           "type": "github",
           "source_label": "🐙 GitHub",
-          "summary": "28 contribution(s)",
-          "content_html": "Active on \u003ca href=\"https://github.com/lmorchard/decafclaw\"\u003elmorchard/decafclaw\u003c/a\u003e (26), \u003ca href=\"https://github.com/lmorchard/ghflow\"\u003elmorchard/ghflow\u003c/a\u003e (2).",
+          "summary": "26 contribution(s)",
+          "content_html": "Active on \u003ca href=\"https://github.com/lmorchard/decafclaw\"\u003elmorchard/decafclaw\u003c/a\u003e (26).",
           "url": "https://github.com/lmorchard"
-        },
-        {
-          "type": "podcast",
-          "source_label": "🎧 Pocket Casts",
-          "summary": "4 episode(s)",
-          "podcasts": [
-            {
-              "podcast_title": "NPR News Now",
-              "podcast_url": "https://pocketcasts.com/podcast/4511fb30-1f9e-012e-028c-00163e1b201c",
-              "podcast_image": "https://static.pocketcasts.com/discover/images/400/4511fb30-1f9e-012e-028c-00163e1b201c.jpg",
-              "episode_title": "10am ET, November 23 | The latest headlines from NPR",
-              "episode_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/9ffbd747-aba7-441b-9d75-11b3fc36603b/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb\u0026awEpisodeId=9ffbd747-aba7-441b-9d75-11b3fc36603b\u0026feed=O9WlY7a5\u0026t=podcast\u0026e=nx-s1-20261123-1000-long\u0026p=500005\u0026d=280\u0026size=4586728",
-              "time": "15:09 UTC",
-              "duration_min": 5
-            },
-            {
-              "podcast_title": "The Vergecast: Ad-Free Edition",
-              "podcast_image": "https://static.pocketcasts.com/discover/images/400/8b0b13e0-8c29-013e-2d25-0ee3c75e9209.jpg",
-              "episode_title": "Mike Schur has five minutes to get your attention",
-              "episode_url": "",
-              "time": "14:56 UTC",
-              "duration_min": 38
-            },
-            {
-              "podcast_title": "Decoder: Ad-Free Edition",
-              "podcast_image": "https://static.pocketcasts.com/discover/images/400/a8a92810-8c29-013e-55da-025671e558a9.jpg",
-              "episode_title": "How one router caused the worst ground stop since 9/11",
-              "episode_url": "",
-              "time": "10:00 UTC",
-              "duration_min": 41
-            },
-            {
-              "podcast_title": "NPR News Now",
-              "podcast_url": "https://pocketcasts.com/podcast/4511fb30-1f9e-012e-028c-00163e1b201c",
-              "podcast_image": "https://static.pocketcasts.com/discover/images/400/4511fb30-1f9e-012e-028c-00163e1b201c.jpg",
-              "episode_title": "9pm ET, November 22 | The latest headlines from NPR",
-              "episode_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/a48c8ea7-f205-44b9-a32a-c811f8401ea0/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb\u0026awEpisodeId=a48c8ea7-f205-44b9-a32a-c811f8401ea0\u0026feed=O9WlY7a5\u0026t=podcast\u0026e=nx-s1-20261122-2100-long\u0026p=500005\u0026d=280\u0026size=4586729",
-              "time": "02:09 UTC",
-              "duration_min": 5
-            }
-          ]
         }
       ]
     }
