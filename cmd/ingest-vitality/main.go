@@ -199,6 +199,10 @@ func main() {
 	}
 	for dateStr, posts := range mastodonByDay {
 		if bucket, exists := dayMap[dateStr]; exists && len(posts) > 0 {
+			// Reverse posts so within each day they read forward-chronologically (earliest to latest)
+			for i, j := 0, len(posts)-1; i < j; i, j = i+1, j-1 {
+				posts[i], posts[j] = posts[j], posts[i]
+			}
 			bucket.Entries = append(bucket.Entries, models.Entry{
 				Type:        "fediverse",
 				SourceLabel: "🐘 Fediverse",
@@ -315,6 +319,10 @@ func main() {
 	}
 	for dateStr, pods := range podcastsByDay {
 		if bucket, exists := dayMap[dateStr]; exists && len(pods) > 0 {
+			// Reverse podcasts so within each day they read forward-chronologically (earliest to latest)
+			for i, j := 0, len(pods)-1; i < j; i, j = i+1, j-1 {
+				pods[i], pods[j] = pods[j], pods[i]
+			}
 			bucket.Entries = append(bucket.Entries, models.Entry{
 				Type:        "podcast",
 				SourceLabel: "🎧 Pocket Casts",
