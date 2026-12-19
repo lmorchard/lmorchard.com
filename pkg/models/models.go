@@ -67,9 +67,11 @@ type SocialItem struct {
 }
 
 type PhotoItem struct {
-	URL string `json:"url"`
-	Alt string `json:"alt,omitempty"`
-	SVG string `json:"svg,omitempty"`
+	URL        string `json:"url"`
+	PreviewURL string `json:"preview_url,omitempty"`
+	Type       string `json:"type,omitempty"`
+	Alt        string `json:"alt,omitempty"`
+	SVG        string `json:"svg,omitempty"`
 }
 
 // Page is a standalone prose page rendered from a Markdown file under

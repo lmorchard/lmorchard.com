@@ -435,13 +435,10 @@ func buildSocialItem(item RawItem, t time.Time) models.SocialItem {
 			continue
 		}
 		switch m.Type {
-		case "image", "gifv", "video":
+		case "image":
 			thumb := m.PreviewURL
-			if thumb == "" && m.Type == "image" {
-				thumb = m.URL
-			}
 			if thumb == "" {
-				continue
+				thumb = m.URL
 			}
 			linkURL := m.URL
 			if linkURL == "" {
@@ -449,9 +446,35 @@ func buildSocialItem(item RawItem, t time.Time) models.SocialItem {
 			}
 			alt := html.EscapeString(m.Description)
 			social.Photos = append(social.Photos, models.PhotoItem{
-				URL: linkURL,
-				Alt: m.Description,
-				SVG: fmt.Sprintf("<img class=\"photo-thumb\" src=\"%s\" alt=\"%s\" loading=\"lazy\" />", html.EscapeString(thumb), alt),
+				URL:        linkURL,
+				PreviewURL: thumb,
+				Type:       m.Type,
+				Alt:        m.Description,
+				SVG:        fmt.Sprintf("<img class=\"photo-thumb\" src=\"%s\" alt=\"%s\" loading=\"lazy\" />", html.EscapeString(thumb), alt),
+			})
+		case "gifv", "video":
+			videoURL := m.URL
+			if videoURL == "" {
+				continue
+			}
+			attrs := "autoplay loop muted playsinline"
+			if m.Type == "video" {
+				attrs = "controls playsinline preload=\"metadata\""
+			}
+			posterAttr := ""
+			if m.PreviewURL != "" {
+				posterAttr = fmt.Sprintf(" poster=\"%s\"", html.EscapeString(m.PreviewURL))
+			}
+			ariaAttr := ""
+			if m.Description != "" {
+				ariaAttr = fmt.Sprintf(" aria-label=\"%s\"", html.EscapeString(m.Description))
+			}
+			social.Photos = append(social.Photos, models.PhotoItem{
+				URL:        videoURL,
+				PreviewURL: m.PreviewURL,
+				Type:       m.Type,
+				Alt:        m.Description,
+				SVG:        fmt.Sprintf("<video class=\"photo-thumb\" src=\"%s\"%s%s %s></video>", html.EscapeString(videoURL), posterAttr, ariaAttr, attrs),
 			})
 		}
 	}

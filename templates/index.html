@@ -27,6 +27,13 @@
   {{ favicon }}
   <style>
 {{ .DesignCSS }}
+    .photo-card video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      border: 0;
+    }
   </style>
 </head>
 <body>
@@ -232,9 +239,15 @@
                     {{ if .Photos }}
                     <div class="photo-strip">
                       {{ range .Photos }}
+                      {{ if or (eq .Type "video") (eq .Type "gifv") }}
+                      <div class="photo-card" title="{{ .Alt }}">
+                        {{ .SVG | safeHTML }}
+                      </div>
+                      {{ else }}
                       <a class="photo-card" href="{{ .URL }}" title="{{ .Alt }}" target="_blank" rel="noopener">
                         {{ .SVG | safeHTML }}
                       </a>
+                      {{ end }}
                       {{ end }}
                     </div>
                     {{ end }}

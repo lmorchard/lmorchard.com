@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T17:05:41-08:00",
+  "updated_at": "2026-12-18T17:18:11-08:00",
   "days": [
     {
       "date": "2026-12-18",
@@ -18,8 +18,20 @@
         {
           "type": "links",
           "source_label": "🔗 Linkding",
-          "summary": "2 bookmark(s)",
+          "summary": "3 bookmark(s)",
           "items": [
+            {
+              "title": "My Agentic Coding Setup, July 2026 | Domenic Denicola",
+              "url": "https://domenic.me/agentic-coding-setup/",
+              "favicon_url": "https://t2.gstatic.com/faviconV2?client=SOCIAL\u0026type=FAVICON\u0026fallback_opts=TYPE,SIZE,URL\u0026url=https%3A%2F%2Fdomenic.me%2Fagentic-coding-setup%2F\u0026size=32",
+              "tags": [
+                "agents",
+                "ai",
+                "codegen",
+                "llms",
+                "sysadmin"
+              ]
+            },
             {
               "title": "Pirate Face - The permanence layer for sovereign AI",
               "url": "https://pirateface.co/",
@@ -47,7 +59,7 @@
         {
           "type": "fediverse",
           "source_label": "🐘 Fediverse",
-          "summary": "12 post(s)",
+          "summary": "17 post(s)",
           "posts": [
             {
               "content_html": "\u003cp\u003eMinnaloushe is very pleased with his desk mounted bed \u003ca href=\"https://masto.hackers.town/tags/cats\" class=\"mention hashtag\" rel=\"tag\"\u003e#\u003cspan\u003ecats\u003c/span\u003e\u003c/a\u003e\u003c/p\u003e",
@@ -56,6 +68,8 @@
               "photos": [
                 {
                   "url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/808/820/181/153/542/original/572c4ddfb9cc4c37.jpg",
+                  "preview_url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/808/820/181/153/542/small/572c4ddfb9cc4c37.jpg",
+                  "type": "image",
                   "alt": "A black cat with a red collar and bells rests in a soft, light gray bed, looking directly at the viewer.",
                   "svg": "\u003cimg class=\"photo-thumb\" src=\"https://cdn.masto.host/mastohackerstown/media_attachments/files/117/808/820/181/153/542/small/572c4ddfb9cc4c37.jpg\" alt=\"A black cat with a red collar and bells rests in a soft, light gray bed, looking directly at the viewer.\" loading=\"lazy\" /\u003e"
                 }
@@ -68,6 +82,8 @@
               "photos": [
                 {
                   "url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/808/904/818/563/359/original/2d7e2a6fbb2bb956.jpg",
+                  "preview_url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/808/904/818/563/359/small/2d7e2a6fbb2bb956.jpg",
+                  "type": "image",
                   "alt": "A fluffy gray cat with green eyes rests on a patterned blanket, looking a bit sleepy.",
                   "svg": "\u003cimg class=\"photo-thumb\" src=\"https://cdn.masto.host/mastohackerstown/media_attachments/files/117/808/904/818/563/359/small/2d7e2a6fbb2bb956.jpg\" alt=\"A fluffy gray cat with green eyes rests on a patterned blanket, looking a bit sleepy.\" loading=\"lazy\" /\u003e"
                 }
@@ -80,6 +96,8 @@
               "photos": [
                 {
                   "url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/808/912/201/715/440/original/6e562cc0f4023be3.jpg",
+                  "preview_url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/808/912/201/715/440/small/6e562cc0f4023be3.jpg",
+                  "type": "image",
                   "alt": "A ginger and white cat sleeps curled up in a brown, plush pet bed.",
                   "svg": "\u003cimg class=\"photo-thumb\" src=\"https://cdn.masto.host/mastohackerstown/media_attachments/files/117/808/912/201/715/440/small/6e562cc0f4023be3.jpg\" alt=\"A ginger and white cat sleeps curled up in a brown, plush pet bed.\" loading=\"lazy\" /\u003e"
                 }
@@ -92,6 +110,8 @@
               "photos": [
                 {
                   "url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/808/918/511/570/668/original/6c9542a1fe6b9fbd.png",
+                  "preview_url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/808/918/511/570/668/small/6c9542a1fe6b9fbd.png",
+                  "type": "image",
                   "alt": "A meme featuring two \"doge\" dogs. One dog swings a bat at the other, with text reading \"Go to horny jail BONK.\"",
                   "svg": "\u003cimg class=\"photo-thumb\" src=\"https://cdn.masto.host/mastohackerstown/media_attachments/files/117/808/918/511/570/668/small/6c9542a1fe6b9fbd.png\" alt=\"A meme featuring two \u0026#34;doge\u0026#34; dogs. One dog swings a bat at the other, with text reading \u0026#34;Go to horny jail BONK.\u0026#34;\" loading=\"lazy\" /\u003e"
                 }
@@ -114,8 +134,10 @@
               "photos": [
                 {
                   "url": "https://cdn.masto.host/mastohackerstown/cache/media_attachments/files/117/810/014/072/426/810/original/406ece83269ed274.mp4",
+                  "preview_url": "https://cdn.masto.host/mastohackerstown/cache/media_attachments/files/117/810/014/072/426/810/small/406ece83269ed274.png",
+                  "type": "gifv",
                   "alt": "Turtle graphics animation generated from Logo code:\nto tree :depth :size :angle\n  if :depth = 0 [stop]\n  fd :size\n  rt :angle\n  tree (:depth - 1) (:size * 0.7) :angle\n  lt :angle * 2\n  tree (:depth - 1) (:size * 0.7) :angle\n  rt :angle\n  bk :size\nend\n\ncs\nsetbg [25 25 34]\nsetpencolor [0 99 50]\nsetpensize 2\nlt 90\ntree 7 100 30",
-                  "svg": "\u003cimg class=\"photo-thumb\" src=\"https://cdn.masto.host/mastohackerstown/cache/media_attachments/files/117/810/014/072/426/810/small/406ece83269ed274.png\" alt=\"Turtle graphics animation generated from Logo code:\nto tree :depth :size :angle\n  if :depth = 0 [stop]\n  fd :size\n  rt :angle\n  tree (:depth - 1) (:size * 0.7) :angle\n  lt :angle * 2\n  tree (:depth - 1) (:size * 0.7) :angle\n  rt :angle\n  bk :size\nend\n\ncs\nsetbg [25 25 34]\nsetpencolor [0 99 50]\nsetpensize 2\nlt 90\ntree 7 100 30\" loading=\"lazy\" /\u003e"
+                  "svg": "\u003cvideo class=\"photo-thumb\" src=\"https://cdn.masto.host/mastohackerstown/cache/media_attachments/files/117/810/014/072/426/810/original/406ece83269ed274.mp4\" poster=\"https://cdn.masto.host/mastohackerstown/cache/media_attachments/files/117/810/014/072/426/810/small/406ece83269ed274.png\" aria-label=\"Turtle graphics animation generated from Logo code:\nto tree :depth :size :angle\n  if :depth = 0 [stop]\n  fd :size\n  rt :angle\n  tree (:depth - 1) (:size * 0.7) :angle\n  lt :angle * 2\n  tree (:depth - 1) (:size * 0.7) :angle\n  rt :angle\n  bk :size\nend\n\ncs\nsetbg [25 25 34]\nsetpencolor [0 99 50]\nsetpensize 2\nlt 90\ntree 7 100 30\" autoplay loop muted playsinline\u003e\u003c/video\u003e"
                 }
               ],
               "boosted": true,
@@ -129,8 +151,10 @@
               "photos": [
                 {
                   "url": "https://cdn.masto.host/mastohackerstown/cache/media_attachments/files/117/809/883/728/854/685/original/8b145822e1d6c1eb.mp4",
+                  "preview_url": "https://cdn.masto.host/mastohackerstown/cache/media_attachments/files/117/809/883/728/854/685/small/8b145822e1d6c1eb.png",
+                  "type": "gifv",
                   "alt": "Turtle graphics animation generated from Logo code:\n; Neon Starburst\nsetpensize 2\nrepeat 36 [\n  setpencolor pick [cyan hotpink gold springgreen violet]\n  repeat 5 [ fd 140 rt 144 ]\n  rt 10\n]\nht",
-                  "svg": "\u003cimg class=\"photo-thumb\" src=\"https://cdn.masto.host/mastohackerstown/cache/media_attachments/files/117/809/883/728/854/685/small/8b145822e1d6c1eb.png\" alt=\"Turtle graphics animation generated from Logo code:\n; Neon Starburst\nsetpensize 2\nrepeat 36 [\n  setpencolor pick [cyan hotpink gold springgreen violet]\n  repeat 5 [ fd 140 rt 144 ]\n  rt 10\n]\nht\" loading=\"lazy\" /\u003e"
+                  "svg": "\u003cvideo class=\"photo-thumb\" src=\"https://cdn.masto.host/mastohackerstown/cache/media_attachments/files/117/809/883/728/854/685/original/8b145822e1d6c1eb.mp4\" poster=\"https://cdn.masto.host/mastohackerstown/cache/media_attachments/files/117/809/883/728/854/685/small/8b145822e1d6c1eb.png\" aria-label=\"Turtle graphics animation generated from Logo code:\n; Neon Starburst\nsetpensize 2\nrepeat 36 [\n  setpencolor pick [cyan hotpink gold springgreen violet]\n  repeat 5 [ fd 140 rt 144 ]\n  rt 10\n]\nht\" autoplay loop muted playsinline\u003e\u003c/video\u003e"
                 }
               ],
               "boosted": true,
@@ -144,8 +168,10 @@
               "photos": [
                 {
                   "url": "https://cdn.masto.host/mastohackerstown/cache/media_attachments/files/117/810/127/570/485/593/original/9ed8c8b03228e84b.mp4",
+                  "preview_url": "https://cdn.masto.host/mastohackerstown/cache/media_attachments/files/117/810/127/570/485/593/small/9ed8c8b03228e84b.png",
+                  "type": "gifv",
                   "alt": "Turtle graphics animation generated from Logo code:\n; Robotic Turtle Avatar (render at 600x600)\n\nto dot :x :y :sz :col\npu setxy :x :y\nsetpensize :sz\nsetpencolor :col\npd fd 0.01\nend\n\nto limb :cx :cy :ang :len :w\npu setxy :cx :cy seth :ang\nsetpensize :w\nsetpencolor \"cyan\npd fd :len\nsetpensize :w - 10\nsetpencolor [24 34 48]\nbk :len\npu setxy :cx :cy seth :ang fd (:len - 8)\nsetpensize 12\nsetpencolor \"gold\npd fd 0.01\nend\n\nto poly_centered :cx :cy :sides :rad :fillcol :bordercol :borderw\nlocalmake \"side (2 * :rad * sin (180 / :sides))\nlocalmake \"apothem (:rad * cos (180 / :sides))\npu setxy (:cx - :side / 2) (:cy + :apothem)\nseth 90\nsetpensize :borderw\nsetpencolor :bordercol\npd\nfilled :fillcol [\nrepeat :sides [\nfd :side\nrt (360 / :sides)\n]\n]\nend\n\ncs\n\n; Subtle radar/circuit halo around emblem\npu setxy 0 -10 seth 0 pd\nsetpensize 2\nsetpencolor [14 34 42]\narc 360 258\nsetpencolor [18 48 56]\narc 360 228\nrepeat 12 [\npu setxy 0 -10 seth (repcount * 30) fd 228\npd fd 30\n]\n\n; Tail spike\npu setxy 0 -115 seth 180\nsetpensize 4\nsetpencolor \"cyan\npd\nfilled [24 34 48] [\nrt 20 fd 58\nlt 110 fd 39.7\nlt 110 fd 58\n]\n\n; Four mechanical flippers/legs\nlimb -68 55 -48 86 44\nlimb 68 55 48 86 44\nlimb -68 -80 -132 82 44\nlimb 68 -80 132 82 44\n\n; Neck \u0026 Antenna\npu setxy 0 95 seth 0\nsetpensize 38\nsetpencolor \"cyan\npd fd 62\nsetpensize 28\nsetpencolor [24 34 48]\nbk 62\n\n; Antenna stalk + glowing beacon\npu setxy 0 198 seth 0\nsetpensize 5\nsetpencolor \"cyan\npd fd 44\ndot 0 24",
-                  "svg": "\u003cimg class=\"photo-thumb\" src=\"https://cdn.masto.host/mastohackerstown/cache/media_attachments/files/117/810/127/570/485/593/small/9ed8c8b03228e84b.png\" alt=\"Turtle graphics animation generated from Logo code:\n; Robotic Turtle Avatar (render at 600x600)\n\nto dot :x :y :sz :col\npu setxy :x :y\nsetpensize :sz\nsetpencolor :col\npd fd 0.01\nend\n\nto limb :cx :cy :ang :len :w\npu setxy :cx :cy seth :ang\nsetpensize :w\nsetpencolor \u0026#34;cyan\npd fd :len\nsetpensize :w - 10\nsetpencolor [24 34 48]\nbk :len\npu setxy :cx :cy seth :ang fd (:len - 8)\nsetpensize 12\nsetpencolor \u0026#34;gold\npd fd 0.01\nend\n\nto poly_centered :cx :cy :sides :rad :fillcol :bordercol :borderw\nlocalmake \u0026#34;side (2 * :rad * sin (180 / :sides))\nlocalmake \u0026#34;apothem (:rad * cos (180 / :sides))\npu setxy (:cx - :side / 2) (:cy + :apothem)\nseth 90\nsetpensize :borderw\nsetpencolor :bordercol\npd\nfilled :fillcol [\nrepeat :sides [\nfd :side\nrt (360 / :sides)\n]\n]\nend\n\ncs\n\n; Subtle radar/circuit halo around emblem\npu setxy 0 -10 seth 0 pd\nsetpensize 2\nsetpencolor [14 34 42]\narc 360 258\nsetpencolor [18 48 56]\narc 360 228\nrepeat 12 [\npu setxy 0 -10 seth (repcount * 30) fd 228\npd fd 30\n]\n\n; Tail spike\npu setxy 0 -115 seth 180\nsetpensize 4\nsetpencolor \u0026#34;cyan\npd\nfilled [24 34 48] [\nrt 20 fd 58\nlt 110 fd 39.7\nlt 110 fd 58\n]\n\n; Four mechanical flippers/legs\nlimb -68 55 -48 86 44\nlimb 68 55 48 86 44\nlimb -68 -80 -132 82 44\nlimb 68 -80 132 82 44\n\n; Neck \u0026amp; Antenna\npu setxy 0 95 seth 0\nsetpensize 38\nsetpencolor \u0026#34;cyan\npd fd 62\nsetpensize 28\nsetpencolor [24 34 48]\nbk 62\n\n; Antenna stalk + glowing beacon\npu setxy 0 198 seth 0\nsetpensize 5\nsetpencolor \u0026#34;cyan\npd fd 44\ndot 0 24\" loading=\"lazy\" /\u003e"
+                  "svg": "\u003cvideo class=\"photo-thumb\" src=\"https://cdn.masto.host/mastohackerstown/cache/media_attachments/files/117/810/127/570/485/593/original/9ed8c8b03228e84b.mp4\" poster=\"https://cdn.masto.host/mastohackerstown/cache/media_attachments/files/117/810/127/570/485/593/small/9ed8c8b03228e84b.png\" aria-label=\"Turtle graphics animation generated from Logo code:\n; Robotic Turtle Avatar (render at 600x600)\n\nto dot :x :y :sz :col\npu setxy :x :y\nsetpensize :sz\nsetpencolor :col\npd fd 0.01\nend\n\nto limb :cx :cy :ang :len :w\npu setxy :cx :cy seth :ang\nsetpensize :w\nsetpencolor \u0026#34;cyan\npd fd :len\nsetpensize :w - 10\nsetpencolor [24 34 48]\nbk :len\npu setxy :cx :cy seth :ang fd (:len - 8)\nsetpensize 12\nsetpencolor \u0026#34;gold\npd fd 0.01\nend\n\nto poly_centered :cx :cy :sides :rad :fillcol :bordercol :borderw\nlocalmake \u0026#34;side (2 * :rad * sin (180 / :sides))\nlocalmake \u0026#34;apothem (:rad * cos (180 / :sides))\npu setxy (:cx - :side / 2) (:cy + :apothem)\nseth 90\nsetpensize :borderw\nsetpencolor :bordercol\npd\nfilled :fillcol [\nrepeat :sides [\nfd :side\nrt (360 / :sides)\n]\n]\nend\n\ncs\n\n; Subtle radar/circuit halo around emblem\npu setxy 0 -10 seth 0 pd\nsetpensize 2\nsetpencolor [14 34 42]\narc 360 258\nsetpencolor [18 48 56]\narc 360 228\nrepeat 12 [\npu setxy 0 -10 seth (repcount * 30) fd 228\npd fd 30\n]\n\n; Tail spike\npu setxy 0 -115 seth 180\nsetpensize 4\nsetpencolor \u0026#34;cyan\npd\nfilled [24 34 48] [\nrt 20 fd 58\nlt 110 fd 39.7\nlt 110 fd 58\n]\n\n; Four mechanical flippers/legs\nlimb -68 55 -48 86 44\nlimb 68 55 48 86 44\nlimb -68 -80 -132 82 44\nlimb 68 -80 132 82 44\n\n; Neck \u0026amp; Antenna\npu setxy 0 95 seth 0\nsetpensize 38\nsetpencolor \u0026#34;cyan\npd fd 62\nsetpensize 28\nsetpencolor [24 34 48]\nbk 62\n\n; Antenna stalk + glowing beacon\npu setxy 0 198 seth 0\nsetpensize 5\nsetpencolor \u0026#34;cyan\npd fd 44\ndot 0 24\" autoplay loop muted playsinline\u003e\u003c/video\u003e"
                 }
               ],
               "boosted": true,
@@ -166,6 +192,31 @@
               "content_html": "\u003cp\u003ehaha silly GTS, rate limiting my reverse proxy. should be fixed now\u003c/p\u003e",
               "url": "https://masto.hackers.town/@lmorchard/117810204549148834",
               "time": "16:44 PST"
+            },
+            {
+              "content_html": "\u003cp\u003e\u003cspan class=\"h-card\" translate=\"no\"\u003e\u003ca href=\"https://gts.lmorchard.com/@logotron\" class=\"u-url mention\"\u003e@\u003cspan\u003elogotron\u003c/span\u003e\u003c/a\u003e\u003c/span\u003e How about this mess? \u003ca href=\"https://masto.hackers.town/tags/logo\" class=\"mention hashtag\" rel=\"tag\"\u003e#\u003cspan\u003elogo\u003c/span\u003e\u003c/a\u003e\u003c/p\u003e\u003cp\u003e```logo\u003cbr /\u003e; Wandermess\u003cbr /\u003erepeat 1000 [fd 10 rt random 360]\u003cbr /\u003ewait 120\u003cbr /\u003ebye\u003cbr /\u003e```\u003c/p\u003e",
+              "url": "https://masto.hackers.town/@lmorchard/117810296565621330",
+              "time": "17:07 PST"
+            },
+            {
+              "content_html": "\u003cp\u003e\u003cspan class=\"h-card\" translate=\"no\"\u003e\u003ca href=\"https://gts.lmorchard.com/@logotron\" class=\"u-url mention\"\u003e@\u003cspan\u003elogotron\u003c/span\u003e\u003c/a\u003e\u003c/span\u003e Now try this \u003ca href=\"https://masto.hackers.town/tags/logo\" class=\"mention hashtag\" rel=\"tag\"\u003e#\u003cspan\u003elogo\u003c/span\u003e\u003c/a\u003e \u003c/p\u003e\u003cp\u003e```logo\u003cbr /\u003e; Random walk\u003cbr /\u003eto randomwalk\u003cbr /\u003e  repeat 1000 [\u003cbr /\u003e    setpencolor (random 1 15)\u003cbr /\u003e    make \u0026quot;r random 3\u003cbr /\u003e    if :r = 0 [ fd 20 ]\u003cbr /\u003e    if :r = 1 [ rt 90 fd 20 ]\u003cbr /\u003e    if :r = 2 [ lt 90 fd 20 ]\u003cbr /\u003e    wait 1\u003cbr /\u003e  ]\u003cbr /\u003eend\u003c/p\u003e\u003cp\u003efullscreen\u003cbr /\u003erandomwalk\u003c/p\u003e\u003cp\u003ewait 120\u003cbr /\u003ebye\u003cbr /\u003e```\u003c/p\u003e",
+              "url": "https://masto.hackers.town/@lmorchard/117810304426565616",
+              "time": "17:09 PST"
+            },
+            {
+              "content_html": "\u003cp\u003e\u003cspan class=\"h-card\" translate=\"no\"\u003e\u003ca href=\"https://gts.lmorchard.com/@logotron\" class=\"u-url mention\"\u003e@\u003cspan\u003elogotron\u003c/span\u003e\u003c/a\u003e\u003c/span\u003e Can you draw a flag?\u003c/p\u003e\u003cp\u003e```logo\u003cbr /\u003eto stripe\u003cbr /\u003e  pd rt 90 fd 200 rt 90 fd 1 rt 90 fd 200 lt 90 pu fd 1 lt 180 wait 1\u003cbr /\u003eend\u003cbr /\u003epu\u003cbr /\u003efullscreen\u003cbr /\u003esetxy -100 100\u003cbr /\u003esetpencolor 3 repeat 10 [ stripe ]\u003cbr /\u003esetpencolor 12 repeat 10 [ stripe ]\u003cbr /\u003esetpencolor 7 repeat 10 [ stripe ]\u003cbr /\u003esetpencolor 12 repeat 10 [ stripe ]\u003cbr /\u003esetpencolor 3 repeat 10 [ stripe ]\u003cbr /\u003e```\u003c/p\u003e",
+              "url": "https://masto.hackers.town/@lmorchard/117810308959759159",
+              "time": "17:10 PST"
+            },
+            {
+              "content_html": "\u003cp\u003e@logotron Here comes the sun?\u003c/p\u003e\u003cp\u003e```logo\u003cbr /\u003erepeat 2000 [\u003cbr /\u003e  pu\u003cbr /\u003e  home\u003cbr /\u003e  seth random 361\u003cbr /\u003e  setpencolor random 15\u003cbr /\u003e  fd 40\u003cbr /\u003e  pd\u003cbr /\u003e  fd random 200\u003cbr /\u003e]\u003cbr /\u003e```\u003c/p\u003e",
+              "url": "https://masto.hackers.town/@lmorchard/117810312779264865",
+              "time": "17:11 PST"
+            },
+            {
+              "content_html": "\u003cp\u003e\u003cspan class=\"h-card\" translate=\"no\"\u003e\u003ca href=\"https://techiegirl.social/@emily\" class=\"u-url mention\"\u003e@\u003cspan\u003eemily\u003c/span\u003e\u003c/a\u003e\u003c/span\u003e gamecube? :thinknyan:\u003c/p\u003e",
+              "url": "https://masto.hackers.town/@lmorchard/117810314605381441",
+              "time": "17:12 PST"
             }
           ]
         },
@@ -173,7 +224,7 @@
           "type": "github",
           "source_label": "🐙 GitHub",
           "summary": "9 contribution(s)",
-          "content_html": "Active on \u003ca href=\"https://github.com/lmorchard/ghflow\"\u003elmorchard/ghflow\u003c/a\u003e (2), \u003ca href=\"https://github.com/slackhq/nebula\"\u003eslackhq/nebula\u003c/a\u003e (1), \u003ca href=\"https://github.com/inexorabletash/jslogo\"\u003einexorabletash/jslogo\u003c/a\u003e (1), \u003ca href=\"https://github.com/lmorchard/decafclaw\"\u003elmorchard/decafclaw\u003c/a\u003e (5).",
+          "content_html": "Active on \u003ca href=\"https://github.com/inexorabletash/jslogo\"\u003einexorabletash/jslogo\u003c/a\u003e (1), \u003ca href=\"https://github.com/lmorchard/decafclaw\"\u003elmorchard/decafclaw\u003c/a\u003e (5), \u003ca href=\"https://github.com/lmorchard/ghflow\"\u003elmorchard/ghflow\u003c/a\u003e (2), \u003ca href=\"https://github.com/slackhq/nebula\"\u003eslackhq/nebula\u003c/a\u003e (1).",
           "url": "https://github.com/lmorchard"
         },
         {
@@ -270,11 +321,15 @@
               "photos": [
                 {
                   "url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/800/639/619/159/212/original/5d9437d825cb64fe.jpg",
+                  "preview_url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/800/639/619/159/212/small/5d9437d825cb64fe.jpg",
+                  "type": "image",
                   "alt": "A 3D-printed black cylindrical container with a gray honeycomb-patterned lid sits on a concrete surface.",
                   "svg": "\u003cimg class=\"photo-thumb\" src=\"https://cdn.masto.host/mastohackerstown/media_attachments/files/117/800/639/619/159/212/small/5d9437d825cb64fe.jpg\" alt=\"A 3D-printed black cylindrical container with a gray honeycomb-patterned lid sits on a concrete surface.\" loading=\"lazy\" /\u003e"
                 },
                 {
                   "url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/800/639/619/406/102/original/823c56ad5bc6cf5d.jpg",
+                  "preview_url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/800/639/619/406/102/small/823c56ad5bc6cf5d.jpg",
+                  "type": "image",
                   "alt": "A black spool of 3D printer filament is stored in a clear plastic container, with other similar containers lined up. The container rests on a wire shelf, and a cardboard box is visible beneath it.",
                   "svg": "\u003cimg class=\"photo-thumb\" src=\"https://cdn.masto.host/mastohackerstown/media_attachments/files/117/800/639/619/406/102/small/823c56ad5bc6cf5d.jpg\" alt=\"A black spool of 3D printer filament is stored in a clear plastic container, with other similar containers lined up. The container rests on a wire shelf, and a cardboard box is visible beneath it.\" loading=\"lazy\" /\u003e"
                 }
@@ -287,6 +342,8 @@
               "photos": [
                 {
                   "url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/802/369/782/395/878/original/7d37df1a5e4d3549.jpg",
+                  "preview_url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/802/369/782/395/878/small/7d37df1a5e4d3549.jpg",
+                  "type": "image",
                   "alt": "A black cat with green eyes, a red plaid collar, and several bells, sits on a countertop beside two cylindrical containers.",
                   "svg": "\u003cimg class=\"photo-thumb\" src=\"https://cdn.masto.host/mastohackerstown/media_attachments/files/117/802/369/782/395/878/small/7d37df1a5e4d3549.jpg\" alt=\"A black cat with green eyes, a red plaid collar, and several bells, sits on a countertop beside two cylindrical containers.\" loading=\"lazy\" /\u003e"
                 }
@@ -324,6 +381,8 @@
               "photos": [
                 {
                   "url": "https://cdn.masto.host/mastohackerstown/cache/media_attachments/files/117/803/111/940/148/677/original/e87959885097770e.webp",
+                  "preview_url": "https://cdn.masto.host/mastohackerstown/cache/media_attachments/files/117/803/111/940/148/677/small/e87959885097770e.webp",
+                  "type": "image",
                   "svg": "\u003cimg class=\"photo-thumb\" src=\"https://cdn.masto.host/mastohackerstown/cache/media_attachments/files/117/803/111/940/148/677/small/e87959885097770e.webp\" alt=\"\" loading=\"lazy\" /\u003e"
                 }
               ],
@@ -338,6 +397,8 @@
               "photos": [
                 {
                   "url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/803/307/004/654/331/original/65b0dc315655a7f4.png",
+                  "preview_url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/803/307/004/654/331/small/65b0dc315655a7f4.png",
+                  "type": "image",
                   "alt": "Overhead view of a Prusa 3D printer with a green \"Satin Powder-Coated Sheet\" print bed, printing a small yellow object.",
                   "svg": "\u003cimg class=\"photo-thumb\" src=\"https://cdn.masto.host/mastohackerstown/media_attachments/files/117/803/307/004/654/331/small/65b0dc315655a7f4.png\" alt=\"Overhead view of a Prusa 3D printer with a green \u0026#34;Satin Powder-Coated Sheet\u0026#34; print bed, printing a small yellow object.\" loading=\"lazy\" /\u003e"
                 }
@@ -369,7 +430,7 @@
           "type": "github",
           "source_label": "🐙 GitHub",
           "summary": "42 contribution(s)",
-          "content_html": "Active on \u003ca href=\"https://github.com/lmorchard/decafclaw\"\u003elmorchard/decafclaw\u003c/a\u003e (10), \u003ca href=\"https://github.com/lmorchard/wideboi\"\u003elmorchard/wideboi\u003c/a\u003e (20), \u003ca href=\"https://github.com/jwhiting/logical-forms\"\u003ejwhiting/logical-forms\u003c/a\u003e (1), \u003ca href=\"https://github.com/lmorchard/ghflow\"\u003elmorchard/ghflow\u003c/a\u003e (11).",
+          "content_html": "Active on \u003ca href=\"https://github.com/lmorchard/ghflow\"\u003elmorchard/ghflow\u003c/a\u003e (11), \u003ca href=\"https://github.com/lmorchard/decafclaw\"\u003elmorchard/decafclaw\u003c/a\u003e (10), \u003ca href=\"https://github.com/lmorchard/wideboi\"\u003elmorchard/wideboi\u003c/a\u003e (20), \u003ca href=\"https://github.com/jwhiting/logical-forms\"\u003ejwhiting/logical-forms\u003c/a\u003e (1).",
           "url": "https://github.com/lmorchard"
         },
         {
@@ -465,6 +526,8 @@
               "photos": [
                 {
                   "url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/796/611/545/788/939/original/553876d975846db3.jpg",
+                  "preview_url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/796/611/545/788/939/small/553876d975846db3.jpg",
+                  "type": "image",
                   "alt": "Multiple black, web-like circular 3D prints lie on a printer bed. An orange and black Prusa3D printer frame is visible on the left.",
                   "svg": "\u003cimg class=\"photo-thumb\" src=\"https://cdn.masto.host/mastohackerstown/media_attachments/files/117/796/611/545/788/939/small/553876d975846db3.jpg\" alt=\"Multiple black, web-like circular 3D prints lie on a printer bed. An orange and black Prusa3D printer frame is visible on the left.\" loading=\"lazy\" /\u003e"
                 }
@@ -482,11 +545,15 @@
               "photos": [
                 {
                   "url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/796/892/633/240/662/original/09c01d7a44bfd7f5.jpg",
+                  "preview_url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/796/892/633/240/662/small/09c01d7a44bfd7f5.jpg",
+                  "type": "image",
                   "alt": "A fluffy gray cat with bright green eyes rests on a white towel on a wooden floor, looking up calmly next to a colorful patterned rug.",
                   "svg": "\u003cimg class=\"photo-thumb\" src=\"https://cdn.masto.host/mastohackerstown/media_attachments/files/117/796/892/633/240/662/small/09c01d7a44bfd7f5.jpg\" alt=\"A fluffy gray cat with bright green eyes rests on a white towel on a wooden floor, looking up calmly next to a colorful patterned rug.\" loading=\"lazy\" /\u003e"
                 },
                 {
                   "url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/796/892/634/575/414/original/dc6abf1f5455a96f.jpg",
+                  "preview_url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/796/892/634/575/414/small/dc6abf1f5455a96f.jpg",
+                  "type": "image",
                   "alt": "An orange and white cat rests its head on its paws next to a green plush pea pod toy on a patterned rug.",
                   "svg": "\u003cimg class=\"photo-thumb\" src=\"https://cdn.masto.host/mastohackerstown/media_attachments/files/117/796/892/634/575/414/small/dc6abf1f5455a96f.jpg\" alt=\"An orange and white cat rests its head on its paws next to a green plush pea pod toy on a patterned rug.\" loading=\"lazy\" /\u003e"
                 }
@@ -499,6 +566,8 @@
               "photos": [
                 {
                   "url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/797/263/650/162/883/original/95c19efbeee3dd60.jpg",
+                  "preview_url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/797/263/650/162/883/small/95c19efbeee3dd60.jpg",
+                  "type": "image",
                   "alt": "A fluffy black cat sleeps curled up in a round, woven perch atop a cat tree next to a window, with a textured scratching post visible below.",
                   "svg": "\u003cimg class=\"photo-thumb\" src=\"https://cdn.masto.host/mastohackerstown/media_attachments/files/117/797/263/650/162/883/small/95c19efbeee3dd60.jpg\" alt=\"A fluffy black cat sleeps curled up in a round, woven perch atop a cat tree next to a window, with a textured scratching post visible below.\" loading=\"lazy\" /\u003e"
                 }
@@ -545,7 +614,7 @@
           "type": "github",
           "source_label": "🐙 GitHub",
           "summary": "29 contribution(s)",
-          "content_html": "Active on \u003ca href=\"https://github.com/lmorchard/ghflow\"\u003elmorchard/ghflow\u003c/a\u003e (5), \u003ca href=\"https://github.com/lmorchard/decafclaw\"\u003elmorchard/decafclaw\u003c/a\u003e (20), \u003ca href=\"https://github.com/lmorchard/wideboi\"\u003elmorchard/wideboi\u003c/a\u003e (3), \u003ca href=\"https://github.com/lmorchard/feedspool-go\"\u003elmorchard/feedspool-go\u003c/a\u003e (1).",
+          "content_html": "Active on \u003ca href=\"https://github.com/lmorchard/wideboi\"\u003elmorchard/wideboi\u003c/a\u003e (3), \u003ca href=\"https://github.com/lmorchard/feedspool-go\"\u003elmorchard/feedspool-go\u003c/a\u003e (1), \u003ca href=\"https://github.com/lmorchard/ghflow\"\u003elmorchard/ghflow\u003c/a\u003e (5), \u003ca href=\"https://github.com/lmorchard/decafclaw\"\u003elmorchard/decafclaw\u003c/a\u003e (20).",
           "url": "https://github.com/lmorchard"
         },
         {
@@ -618,6 +687,8 @@
               "photos": [
                 {
                   "url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/794/483/057/543/421/original/c8983471070d707e.jpg",
+                  "preview_url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/794/483/057/543/421/small/c8983471070d707e.jpg",
+                  "type": "image",
                   "alt": "A hand holds a damaged black laptop battery with visible indentations and dust, set against a cluttered workbench with tools and electronics.",
                   "svg": "\u003cimg class=\"photo-thumb\" src=\"https://cdn.masto.host/mastohackerstown/media_attachments/files/117/794/483/057/543/421/small/c8983471070d707e.jpg\" alt=\"A hand holds a damaged black laptop battery with visible indentations and dust, set against a cluttered workbench with tools and electronics.\" loading=\"lazy\" /\u003e"
                 }
@@ -635,6 +706,8 @@
               "photos": [
                 {
                   "url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/794/529/959/777/642/original/c9ddedc13c19226f.jpg",
+                  "preview_url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/794/529/959/777/642/small/c9ddedc13c19226f.jpg",
+                  "type": "image",
                   "alt": "An Original Prusa MK4S 3D printer encased in a transparent housing, actively printing a yellow object, with its digital display showing 70% completion.",
                   "svg": "\u003cimg class=\"photo-thumb\" src=\"https://cdn.masto.host/mastohackerstown/media_attachments/files/117/794/529/959/777/642/small/c9ddedc13c19226f.jpg\" alt=\"An Original Prusa MK4S 3D printer encased in a transparent housing, actively printing a yellow object, with its digital display showing 70% completion.\" loading=\"lazy\" /\u003e"
                 }
@@ -772,7 +845,9 @@
               "photos": [
                 {
                   "url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/788/720/883/037/136/original/f35f4fb4c5e1ac08.mp4",
-                  "svg": "\u003cimg class=\"photo-thumb\" src=\"https://cdn.masto.host/mastohackerstown/media_attachments/files/117/788/720/883/037/136/small/f35f4fb4c5e1ac08.png\" alt=\"\" loading=\"lazy\" /\u003e"
+                  "preview_url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/788/720/883/037/136/small/f35f4fb4c5e1ac08.png",
+                  "type": "video",
+                  "svg": "\u003cvideo class=\"photo-thumb\" src=\"https://cdn.masto.host/mastohackerstown/media_attachments/files/117/788/720/883/037/136/original/f35f4fb4c5e1ac08.mp4\" poster=\"https://cdn.masto.host/mastohackerstown/media_attachments/files/117/788/720/883/037/136/small/f35f4fb4c5e1ac08.png\" controls playsinline preload=\"metadata\"\u003e\u003c/video\u003e"
                 }
               ]
             },
@@ -788,6 +863,8 @@
               "photos": [
                 {
                   "url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/788/785/433/838/016/original/3a9b6068ad376c24.jpg",
+                  "preview_url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/788/785/433/838/016/small/3a9b6068ad376c24.jpg",
+                  "type": "image",
                   "alt": "A white and black ResMed CPAP machine with a black SleepImage sensor connected on the left side, shown from a three-quarter angle.",
                   "svg": "\u003cimg class=\"photo-thumb\" src=\"https://cdn.masto.host/mastohackerstown/media_attachments/files/117/788/785/433/838/016/small/3a9b6068ad376c24.jpg\" alt=\"A white and black ResMed CPAP machine with a black SleepImage sensor connected on the left side, shown from a three-quarter angle.\" loading=\"lazy\" /\u003e"
                 }
@@ -822,7 +899,7 @@
           "type": "github",
           "source_label": "🐙 GitHub",
           "summary": "74 contribution(s)",
-          "content_html": "Active on \u003ca href=\"https://github.com/lmorchard/wideboi\"\u003elmorchard/wideboi\u003c/a\u003e (23), \u003ca href=\"https://github.com/lmorchard/ghflow\"\u003elmorchard/ghflow\u003c/a\u003e (8), \u003ca href=\"https://github.com/lmorchard/firefox-mcp\"\u003elmorchard/firefox-mcp\u003c/a\u003e (2), \u003ca href=\"https://github.com/lmorchard/linkding-companion\"\u003elmorchard/linkding-companion\u003c/a\u003e (1), \u003ca href=\"https://github.com/lmorchard/lmorchard.com\"\u003elmorchard/lmorchard.com\u003c/a\u003e (1), \u003ca href=\"https://github.com/lmorchard/decafclaw\"\u003elmorchard/decafclaw\u003c/a\u003e (28), \u003ca href=\"https://github.com/lmorchard/lmorchard-agent-skills\"\u003elmorchard/lmorchard-agent-skills\u003c/a\u003e (7), \u003ca href=\"https://github.com/mxhm11cr/WSM\"\u003emxhm11cr/WSM\u003c/a\u003e (1), \u003ca href=\"https://github.com/lmorchard/linkding-to-youtube\"\u003elmorchard/linkding-to-youtube\u003c/a\u003e (3).",
+          "content_html": "Active on \u003ca href=\"https://github.com/lmorchard/linkding-to-youtube\"\u003elmorchard/linkding-to-youtube\u003c/a\u003e (3), \u003ca href=\"https://github.com/lmorchard/wideboi\"\u003elmorchard/wideboi\u003c/a\u003e (23), \u003ca href=\"https://github.com/lmorchard/lmorchard-agent-skills\"\u003elmorchard/lmorchard-agent-skills\u003c/a\u003e (7), \u003ca href=\"https://github.com/lmorchard/firefox-mcp\"\u003elmorchard/firefox-mcp\u003c/a\u003e (2), \u003ca href=\"https://github.com/lmorchard/lmorchard.com\"\u003elmorchard/lmorchard.com\u003c/a\u003e (1), \u003ca href=\"https://github.com/lmorchard/decafclaw\"\u003elmorchard/decafclaw\u003c/a\u003e (28), \u003ca href=\"https://github.com/lmorchard/ghflow\"\u003elmorchard/ghflow\u003c/a\u003e (8), \u003ca href=\"https://github.com/mxhm11cr/WSM\"\u003emxhm11cr/WSM\u003c/a\u003e (1), \u003ca href=\"https://github.com/lmorchard/linkding-companion\"\u003elmorchard/linkding-companion\u003c/a\u003e (1).",
           "url": "https://github.com/lmorchard"
         },
         {
@@ -948,7 +1025,7 @@
           "type": "github",
           "source_label": "🐙 GitHub",
           "summary": "135 contribution(s)",
-          "content_html": "Active on \u003ca href=\"https://github.com/Quixotic7/ChoralRootFM1\"\u003eQuixotic7/ChoralRootFM1\u003c/a\u003e (1), \u003ca href=\"https://github.com/lmorchard/feedspool-go\"\u003elmorchard/feedspool-go\u003c/a\u003e (13), \u003ca href=\"https://github.com/okumurari2/maku\"\u003eokumurari2/maku\u003c/a\u003e (1), \u003ca href=\"https://github.com/lmorchard/linkding-to-youtube\"\u003elmorchard/linkding-to-youtube\u003c/a\u003e (1), \u003ca href=\"https://github.com/lmorchard/decafclaw\"\u003elmorchard/decafclaw\u003c/a\u003e (20), \u003ca href=\"https://github.com/lmorchard/ghflow\"\u003elmorchard/ghflow\u003c/a\u003e (23), \u003ca href=\"https://github.com/lmorchard/blog.lmorchard.com\"\u003elmorchard/blog.lmorchard.com\u003c/a\u003e (6), \u003ca href=\"https://github.com/lmorchard/linkding-wishlist-ssg\"\u003elmorchard/linkding-wishlist-ssg\u003c/a\u003e (2), \u003ca href=\"https://github.com/ruppert/fmini-1\"\u003eruppert/fmini-1\u003c/a\u003e (1), \u003ca href=\"https://github.com/juanjiant-bit/JIANT\"\u003ejuanjiant-bit/JIANT\u003c/a\u003e (1), \u003ca href=\"https://github.com/ACE-Music/ACE-Music-V1-Flash\"\u003eACE-Music/ACE-Music-V1-Flash\u003c/a\u003e (1), \u003ca href=\"https://github.com/benj-edwards/apple2agent\"\u003ebenj-edwards/apple2agent\u003c/a\u003e (1), \u003ca href=\"https://github.com/lmorchard/outpost-storage\"\u003elmorchard/outpost-storage\u003c/a\u003e (1), \u003ca href=\"https://github.com/Rastapopolix/tessera\"\u003eRastapopolix/tessera\u003c/a\u003e (1), \u003ca href=\"https://github.com/lmorchard/wideboi\"\u003elmorchard/wideboi\u003c/a\u003e (61), \u003ca href=\"https://github.com/joakimeriksson/fm1-emu\"\u003ejoakimeriksson/fm1-emu\u003c/a\u003e (1).",
+          "content_html": "Active on \u003ca href=\"https://github.com/lmorchard/feedspool-go\"\u003elmorchard/feedspool-go\u003c/a\u003e (13), \u003ca href=\"https://github.com/okumurari2/maku\"\u003eokumurari2/maku\u003c/a\u003e (1), \u003ca href=\"https://github.com/Rastapopolix/tessera\"\u003eRastapopolix/tessera\u003c/a\u003e (1), \u003ca href=\"https://github.com/lmorchard/linkding-to-youtube\"\u003elmorchard/linkding-to-youtube\u003c/a\u003e (1), \u003ca href=\"https://github.com/lmorchard/decafclaw\"\u003elmorchard/decafclaw\u003c/a\u003e (20), \u003ca href=\"https://github.com/joakimeriksson/fm1-emu\"\u003ejoakimeriksson/fm1-emu\u003c/a\u003e (1), \u003ca href=\"https://github.com/juanjiant-bit/JIANT\"\u003ejuanjiant-bit/JIANT\u003c/a\u003e (1), \u003ca href=\"https://github.com/ACE-Music/ACE-Music-V1-Flash\"\u003eACE-Music/ACE-Music-V1-Flash\u003c/a\u003e (1), \u003ca href=\"https://github.com/lmorchard/outpost-storage\"\u003elmorchard/outpost-storage\u003c/a\u003e (1), \u003ca href=\"https://github.com/lmorchard/wideboi\"\u003elmorchard/wideboi\u003c/a\u003e (61), \u003ca href=\"https://github.com/ruppert/fmini-1\"\u003eruppert/fmini-1\u003c/a\u003e (1), \u003ca href=\"https://github.com/Quixotic7/ChoralRootFM1\"\u003eQuixotic7/ChoralRootFM1\u003c/a\u003e (1), \u003ca href=\"https://github.com/lmorchard/ghflow\"\u003elmorchard/ghflow\u003c/a\u003e (23), \u003ca href=\"https://github.com/benj-edwards/apple2agent\"\u003ebenj-edwards/apple2agent\u003c/a\u003e (1), \u003ca href=\"https://github.com/lmorchard/blog.lmorchard.com\"\u003elmorchard/blog.lmorchard.com\u003c/a\u003e (6), \u003ca href=\"https://github.com/lmorchard/linkding-wishlist-ssg\"\u003elmorchard/linkding-wishlist-ssg\u003c/a\u003e (2).",
           "url": "https://github.com/lmorchard"
         }
       ]
@@ -1009,21 +1086,29 @@
               "photos": [
                 {
                   "url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/775/007/057/449/953/original/19f02b20bb436f56.png",
+                  "preview_url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/775/007/057/449/953/small/19f02b20bb436f56.png",
+                  "type": "image",
                   "alt": "A personal website showcasing Les Orchard's profile, interests, current projects, and links to various online outposts.",
                   "svg": "\u003cimg class=\"photo-thumb\" src=\"https://cdn.masto.host/mastohackerstown/media_attachments/files/117/775/007/057/449/953/small/19f02b20bb436f56.png\" alt=\"A personal website showcasing Les Orchard\u0026#39;s profile, interests, current projects, and links to various online outposts.\" loading=\"lazy\" /\u003e"
                 },
                 {
                   "url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/775/007/049/709/735/original/67331e9b84570ed7.png",
+                  "preview_url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/775/007/049/709/735/small/67331e9b84570ed7.png",
+                  "type": "image",
                   "alt": "A website displaying recent links, featuring a documentation page for FragCoord.xyz and two GitHub repositories.",
                   "svg": "\u003cimg class=\"photo-thumb\" src=\"https://cdn.masto.host/mastohackerstown/media_attachments/files/117/775/007/049/709/735/small/67331e9b84570ed7.png\" alt=\"A website displaying recent links, featuring a documentation page for FragCoord.xyz and two GitHub repositories.\" loading=\"lazy\" /\u003e"
                 },
                 {
                   "url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/775/007/066/889/057/original/47a930b3f92049ff.png",
+                  "preview_url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/775/007/066/889/057/small/47a930b3f92049ff.png",
+                  "type": "image",
                   "alt": "A website with a dark theme, showcasing \"mixtapes\" or music playlists by Les Orchard.",
                   "svg": "\u003cimg class=\"photo-thumb\" src=\"https://cdn.masto.host/mastohackerstown/media_attachments/files/117/775/007/066/889/057/small/47a930b3f92049ff.png\" alt=\"A website with a dark theme, showcasing \u0026#34;mixtapes\u0026#34; or music playlists by Les Orchard.\" loading=\"lazy\" /\u003e"
                 },
                 {
                   "url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/775/007/066/874/480/original/9127a52513011bd7.png",
+                  "preview_url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/775/007/066/874/480/small/9127a52513011bd7.png",
+                  "type": "image",
                   "alt": "A dark-themed wishlist website featuring various tech products like a multigame board, 3D printer parts, and filament bundles.",
                   "svg": "\u003cimg class=\"photo-thumb\" src=\"https://cdn.masto.host/mastohackerstown/media_attachments/files/117/775/007/066/874/480/small/9127a52513011bd7.png\" alt=\"A dark-themed wishlist website featuring various tech products like a multigame board, 3D printer parts, and filament bundles.\" loading=\"lazy\" /\u003e"
                 }
@@ -1041,11 +1126,15 @@
               "photos": [
                 {
                   "url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/775/142/864/337/533/original/671846b411e03da9.png",
+                  "preview_url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/775/142/864/337/533/small/671846b411e03da9.png",
+                  "type": "image",
                   "alt": "A dark-themed YouTube subscriptions page, showing videos from various creators like \"Adrian's Digital Basement\" and \"Jeremy Fielding.\"",
                   "svg": "\u003cimg class=\"photo-thumb\" src=\"https://cdn.masto.host/mastohackerstown/media_attachments/files/117/775/142/864/337/533/small/671846b411e03da9.png\" alt=\"A dark-themed YouTube subscriptions page, showing videos from various creators like \u0026#34;Adrian\u0026#39;s Digital Basement\u0026#34; and \u0026#34;Jeremy Fielding.\u0026#34;\" loading=\"lazy\" /\u003e"
                 },
                 {
                   "url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/775/142/860/913/194/original/d8326887b358f36f.png",
+                  "preview_url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/775/142/860/913/194/small/d8326887b358f36f.png",
+                  "type": "image",
                   "alt": "A YouTube interface showing a video playing in a pop-up window, with \"The ESPFloppy drive emulation project is incredible\" message.",
                   "svg": "\u003cimg class=\"photo-thumb\" src=\"https://cdn.masto.host/mastohackerstown/media_attachments/files/117/775/142/860/913/194/small/d8326887b358f36f.png\" alt=\"A YouTube interface showing a video playing in a pop-up window, with \u0026#34;The ESPFloppy drive emulation project is incredible\u0026#34; message.\" loading=\"lazy\" /\u003e"
                 }
@@ -1095,7 +1184,7 @@
           "type": "github",
           "source_label": "🐙 GitHub",
           "summary": "82 contribution(s)",
-          "content_html": "Active on \u003ca href=\"https://github.com/lmorchard/ghflow\"\u003elmorchard/ghflow\u003c/a\u003e (55), \u003ca href=\"https://github.com/lmorchard/blog.lmorchard.com\"\u003elmorchard/blog.lmorchard.com\u003c/a\u003e (7), \u003ca href=\"https://github.com/lmorchard/decafclaw\"\u003elmorchard/decafclaw\u003c/a\u003e (20).",
+          "content_html": "Active on \u003ca href=\"https://github.com/lmorchard/blog.lmorchard.com\"\u003elmorchard/blog.lmorchard.com\u003c/a\u003e (7), \u003ca href=\"https://github.com/lmorchard/decafclaw\"\u003elmorchard/decafclaw\u003c/a\u003e (20), \u003ca href=\"https://github.com/lmorchard/ghflow\"\u003elmorchard/ghflow\u003c/a\u003e (55).",
           "url": "https://github.com/lmorchard"
         },
         {
@@ -1194,11 +1283,15 @@
               "photos": [
                 {
                   "url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/769/911/334/885/300/original/5423b6fe3a38fc81.jpg",
+                  "preview_url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/769/911/334/885/300/small/5423b6fe3a38fc81.jpg",
+                  "type": "image",
                   "alt": "A blue mouse toy with a string lies on a worn wooden floor near the corner of a cabinet, surrounded by dust and debris.",
                   "svg": "\u003cimg class=\"photo-thumb\" src=\"https://cdn.masto.host/mastohackerstown/media_attachments/files/117/769/911/334/885/300/small/5423b6fe3a38fc81.jpg\" alt=\"A blue mouse toy with a string lies on a worn wooden floor near the corner of a cabinet, surrounded by dust and debris.\" loading=\"lazy\" /\u003e"
                 },
                 {
                   "url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/769/911/323/221/232/original/8c4b4274e8c7bff6.jpg",
+                  "preview_url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/769/911/323/221/232/small/8c4b4274e8c7bff6.jpg",
+                  "type": "image",
                   "alt": "A fluffy gray cat with white paws sits attentively on a worn hardwood floor, gazing at a blue feather toy nearby. The scene captures a quiet indoor moment, with natural light highlighting the cat's focused expression and cozy domestic setting.",
                   "svg": "\u003cimg class=\"photo-thumb\" src=\"https://cdn.masto.host/mastohackerstown/media_attachments/files/117/769/911/323/221/232/small/8c4b4274e8c7bff6.jpg\" alt=\"A fluffy gray cat with white paws sits attentively on a worn hardwood floor, gazing at a blue feather toy nearby. The scene captures a quiet indoor moment, with natural light highlighting the cat\u0026#39;s focused expression and cozy domestic setting.\" loading=\"lazy\" /\u003e"
                 }
@@ -1220,7 +1313,7 @@
           "type": "github",
           "source_label": "🐙 GitHub",
           "summary": "41 contribution(s)",
-          "content_html": "Active on \u003ca href=\"https://github.com/incoai/splash\"\u003eincoai/splash\u003c/a\u003e (1), \u003ca href=\"https://github.com/lmorchard/blog.lmorchard.com\"\u003elmorchard/blog.lmorchard.com\u003c/a\u003e (2), \u003ca href=\"https://github.com/lmorchard/ghflow\"\u003elmorchard/ghflow\u003c/a\u003e (13), \u003ca href=\"https://github.com/lmorchard/decafclaw\"\u003elmorchard/decafclaw\u003c/a\u003e (23), \u003ca href=\"https://github.com/aroum/fm1-custom-fw\"\u003earoum/fm1-custom-fw\u003c/a\u003e (1), \u003ca href=\"https://github.com/jvitkauskas/m-card\"\u003ejvitkauskas/m-card\u003c/a\u003e (1).",
+          "content_html": "Active on \u003ca href=\"https://github.com/lmorchard/ghflow\"\u003elmorchard/ghflow\u003c/a\u003e (13), \u003ca href=\"https://github.com/lmorchard/decafclaw\"\u003elmorchard/decafclaw\u003c/a\u003e (23), \u003ca href=\"https://github.com/aroum/fm1-custom-fw\"\u003earoum/fm1-custom-fw\u003c/a\u003e (1), \u003ca href=\"https://github.com/jvitkauskas/m-card\"\u003ejvitkauskas/m-card\u003c/a\u003e (1), \u003ca href=\"https://github.com/incoai/splash\"\u003eincoai/splash\u003c/a\u003e (1), \u003ca href=\"https://github.com/lmorchard/blog.lmorchard.com\"\u003elmorchard/blog.lmorchard.com\u003c/a\u003e (2).",
           "url": "https://github.com/lmorchard"
         },
         {
@@ -1346,6 +1439,8 @@
               "photos": [
                 {
                   "url": "https://cdn.masto.host/mastohackerstown/cache/media_attachments/files/117/763/381/459/569/662/original/07d882e6d9da9caf.jpeg",
+                  "preview_url": "https://cdn.masto.host/mastohackerstown/cache/media_attachments/files/117/763/381/459/569/662/small/07d882e6d9da9caf.jpeg",
+                  "type": "image",
                   "alt": "Black and grey cat lying together in the shape of a heart.",
                   "svg": "\u003cimg class=\"photo-thumb\" src=\"https://cdn.masto.host/mastohackerstown/cache/media_attachments/files/117/763/381/459/569/662/small/07d882e6d9da9caf.jpeg\" alt=\"Black and grey cat lying together in the shape of a heart.\" loading=\"lazy\" /\u003e"
                 }
@@ -1360,7 +1455,7 @@
           "type": "github",
           "source_label": "🐙 GitHub",
           "summary": "51 contribution(s)",
-          "content_html": "Active on \u003ca href=\"https://github.com/lmorchard/decafclaw\"\u003elmorchard/decafclaw\u003c/a\u003e (12), \u003ca href=\"https://github.com/lmorchard/feedspool-go\"\u003elmorchard/feedspool-go\u003c/a\u003e (2), \u003ca href=\"https://github.com/lmorchard/blog.lmorchard.com\"\u003elmorchard/blog.lmorchard.com\u003c/a\u003e (2), \u003ca href=\"https://github.com/isod89/sloop-fm1\"\u003eisod89/sloop-fm1\u003c/a\u003e (1), \u003ca href=\"https://github.com/lmorchard/ghflow\"\u003elmorchard/ghflow\u003c/a\u003e (26), \u003ca href=\"https://github.com/lmorchard/firefox-mcp\"\u003elmorchard/firefox-mcp\u003c/a\u003e (6), \u003ca href=\"https://github.com/hugelton/Felucca\"\u003ehugelton/Felucca\u003c/a\u003e (1), \u003ca href=\"https://github.com/jvitkauskas/m-bootloader\"\u003ejvitkauskas/m-bootloader\u003c/a\u003e (1).",
+          "content_html": "Active on \u003ca href=\"https://github.com/isod89/sloop-fm1\"\u003eisod89/sloop-fm1\u003c/a\u003e (1), \u003ca href=\"https://github.com/lmorchard/ghflow\"\u003elmorchard/ghflow\u003c/a\u003e (26), \u003ca href=\"https://github.com/lmorchard/decafclaw\"\u003elmorchard/decafclaw\u003c/a\u003e (12), \u003ca href=\"https://github.com/hugelton/Felucca\"\u003ehugelton/Felucca\u003c/a\u003e (1), \u003ca href=\"https://github.com/jvitkauskas/m-bootloader\"\u003ejvitkauskas/m-bootloader\u003c/a\u003e (1), \u003ca href=\"https://github.com/lmorchard/feedspool-go\"\u003elmorchard/feedspool-go\u003c/a\u003e (2), \u003ca href=\"https://github.com/lmorchard/blog.lmorchard.com\"\u003elmorchard/blog.lmorchard.com\u003c/a\u003e (2), \u003ca href=\"https://github.com/lmorchard/firefox-mcp\"\u003elmorchard/firefox-mcp\u003c/a\u003e (6).",
           "url": "https://github.com/lmorchard"
         },
         {
@@ -1491,6 +1586,8 @@
               "photos": [
                 {
                   "url": "https://cdn.masto.host/mastohackerstown/cache/media_attachments/files/117/757/884/423/039/667/original/492afe55d47f50f0.jpg",
+                  "preview_url": "https://cdn.masto.host/mastohackerstown/cache/media_attachments/files/117/757/884/423/039/667/small/492afe55d47f50f0.jpg",
+                  "type": "image",
                   "alt": "Picture of a stack of stickers with a rainbow color effect. It's text only and says: We can fix this attack surface by purchasing more attack surface",
                   "svg": "\u003cimg class=\"photo-thumb\" src=\"https://cdn.masto.host/mastohackerstown/cache/media_attachments/files/117/757/884/423/039/667/small/492afe55d47f50f0.jpg\" alt=\"Picture of a stack of stickers with a rainbow color effect. It\u0026#39;s text only and says: We can fix this attack surface by purchasing more attack surface\" loading=\"lazy\" /\u003e"
                 }
@@ -1506,6 +1603,8 @@
               "photos": [
                 {
                   "url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/757/916/986/502/195/original/299cc54929e9fc01.jpg",
+                  "preview_url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/757/916/986/502/195/small/299cc54929e9fc01.jpg",
+                  "type": "image",
                   "alt": "A sleepy white and ginger cat curls up in a plush brown cat perch near a window with patterned curtains.",
                   "svg": "\u003cimg class=\"photo-thumb\" src=\"https://cdn.masto.host/mastohackerstown/media_attachments/files/117/757/916/986/502/195/small/299cc54929e9fc01.jpg\" alt=\"A sleepy white and ginger cat curls up in a plush brown cat perch near a window with patterned curtains.\" loading=\"lazy\" /\u003e"
                 }
@@ -1518,6 +1617,8 @@
               "photos": [
                 {
                   "url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/757/930/198/669/253/original/83854cf7e769803e.jpeg",
+                  "preview_url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/757/930/198/669/253/small/83854cf7e769803e.jpeg",
+                  "type": "image",
                   "alt": "Two cats in a bathroom: a white and orange cat with a bow tie sits on a blue vanity, while a black cat lounges on a colorful rug below.",
                   "svg": "\u003cimg class=\"photo-thumb\" src=\"https://cdn.masto.host/mastohackerstown/media_attachments/files/117/757/930/198/669/253/small/83854cf7e769803e.jpeg\" alt=\"Two cats in a bathroom: a white and orange cat with a bow tie sits on a blue vanity, while a black cat lounges on a colorful rug below.\" loading=\"lazy\" /\u003e"
                 }
@@ -1530,6 +1631,8 @@
               "photos": [
                 {
                   "url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/760/075/003/339/488/original/eb790c0cbaf0b998.jpg",
+                  "preview_url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/760/075/003/339/488/small/eb790c0cbaf0b998.jpg",
+                  "type": "image",
                   "alt": "A black cat sits on a colorful patterned rug, playing with a pile of shiny, crumpled metallic foil balls in various bright colors like green, purple, gold, and red.",
                   "svg": "\u003cimg class=\"photo-thumb\" src=\"https://cdn.masto.host/mastohackerstown/media_attachments/files/117/760/075/003/339/488/small/eb790c0cbaf0b998.jpg\" alt=\"A black cat sits on a colorful patterned rug, playing with a pile of shiny, crumpled metallic foil balls in various bright colors like green, purple, gold, and red.\" loading=\"lazy\" /\u003e"
                 }
@@ -1542,6 +1645,8 @@
               "photos": [
                 {
                   "url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/760/365/067/011/119/original/44721ab91f05b433.jpg",
+                  "preview_url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/760/365/067/011/119/small/44721ab91f05b433.jpg",
+                  "type": "image",
                   "alt": "A close-up of a 3D printer hotend assembly, featuring the heat block, heater cartridge, and thermistor with wiring, resting on a powder-coated build plate.",
                   "svg": "\u003cimg class=\"photo-thumb\" src=\"https://cdn.masto.host/mastohackerstown/media_attachments/files/117/760/365/067/011/119/small/44721ab91f05b433.jpg\" alt=\"A close-up of a 3D printer hotend assembly, featuring the heat block, heater cartridge, and thermistor with wiring, resting on a powder-coated build plate.\" loading=\"lazy\" /\u003e"
                 }
@@ -1594,6 +1699,8 @@
               "photos": [
                 {
                   "url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/760/700/305/931/392/original/ddda9d885807c0d7.jpg",
+                  "preview_url": "https://cdn.masto.host/mastohackerstown/media_attachments/files/117/760/700/305/931/392/small/ddda9d885807c0d7.jpg",
+                  "type": "image",
                   "alt": "Two black 3D-printed planters with grass. One has healthy green grass sitting in a white dish. The other has browning grass sitting directly on a dark countertop.",
                   "svg": "\u003cimg class=\"photo-thumb\" src=\"https://cdn.masto.host/mastohackerstown/media_attachments/files/117/760/700/305/931/392/small/ddda9d885807c0d7.jpg\" alt=\"Two black 3D-printed planters with grass. One has healthy green grass sitting in a white dish. The other has browning grass sitting directly on a dark countertop.\" loading=\"lazy\" /\u003e"
                 }
@@ -1720,8 +1827,8 @@
         {
           "type": "github",
           "source_label": "🐙 GitHub",
-          "summary": "50 contribution(s)",
-          "content_html": "Active on \u003ca href=\"https://github.com/lmorchard/decafclaw\"\u003elmorchard/decafclaw\u003c/a\u003e (25), \u003ca href=\"https://github.com/lmorchard/wideboi\"\u003elmorchard/wideboi\u003c/a\u003e (5), \u003ca href=\"https://github.com/lmorchard/ghflow\"\u003elmorchard/ghflow\u003c/a\u003e (20).",
+          "summary": "48 contribution(s)",
+          "content_html": "Active on \u003ca href=\"https://github.com/lmorchard/decafclaw\"\u003elmorchard/decafclaw\u003c/a\u003e (25), \u003ca href=\"https://github.com/lmorchard/wideboi\"\u003elmorchard/wideboi\u003c/a\u003e (5), \u003ca href=\"https://github.com/lmorchard/ghflow\"\u003elmorchard/ghflow\u003c/a\u003e (18).",
           "url": "https://github.com/lmorchard"
         }
       ]

@@ -1,6 +1,7 @@
 package main
 
 import (
+	"strings"
 	"testing"
 	"time"
 )
@@ -59,7 +60,10 @@ func TestBuildSocialItemBoost(t *testing.T) {
 		t.Fatalf("expected Pacific time 16:28 PST, got %q", got.Time)
 	}
 	if len(got.Photos) != 1 || got.Photos[0].URL != "https://cdn.example.com/anim.mp4" {
-		t.Fatalf("expected gifv preview thumbnail linked to mp4, got %+v", got.Photos)
+		t.Fatalf("expected gifv mp4 URL, got %+v", got.Photos)
+	}
+	if got.Photos[0].Type != "gifv" || !strings.Contains(got.Photos[0].SVG, "<video ") || !strings.Contains(got.Photos[0].SVG, "autoplay loop muted playsinline") {
+		t.Fatalf("expected inline autoplay looping <video> for gifv, got %+v", got.Photos[0])
 	}
 }
 
