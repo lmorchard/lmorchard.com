@@ -27,6 +27,19 @@
   {{ favicon }}
   <style>
 {{ .DesignCSS }}
+    .photo-strip {
+      max-width: 66%;
+      margin: 10px auto 0;
+    }
+    .photo-strip:has(> :nth-child(2)) {
+      max-width: 90%;
+    }
+    @media (max-width: 680px) {
+      .photo-strip,
+      .photo-strip:has(> :nth-child(2)) {
+        max-width: 100%;
+      }
+    }
     .photo-card video {
       width: 100%;
       height: 100%;
