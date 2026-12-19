@@ -136,7 +136,11 @@ func GenerateVitalityRSS(baseURL string, store models.VitalityStore, bench model
 			if len(entry.Posts) > 0 {
 				sb.WriteString("<ul>\n")
 				for _, p := range entry.Posts {
-					sb.WriteString(fmt.Sprintf("<li>%s (<a href=\"%s\">toot</a>)</li>\n", p.ContentHTML, p.URL))
+					prefix := ""
+					if p.BoostedBy && p.BoostAuthor != "" {
+						prefix = fmt.Sprintf("<strong>Boosted %s:</strong> ", p.BoostAuthor)
+					}
+					sb.WriteString(fmt.Sprintf("<li>%s%s (<a href=\"%s\">toot</a>)</li>\n", prefix, p.ContentHTML, p.URL))
 				}
 				sb.WriteString("</ul>\n")
 			}

@@ -52,6 +52,8 @@
         <a rel="me" href="https://github.com/lmorchard">🐙 GitHub</a>
         <a rel="me" href="https://www.youtube.com/@LesOrchard">📺 YouTube</a>
         <a rel="me" href="https://twitch.tv/lmorchard">🎮 Twitch</a>
+        <a href="/now/">🛠️ Now</a>
+        <a href="/uses/">🧰 Uses</a>
         <a href="/resume.pdf">📄 Résumé (PDF)</a>
         {{ outpostNav }}
       </nav>
@@ -221,6 +223,11 @@
                 <div class="item-group">
                   {{ range .Posts }}
                   <div class="social-post-item">
+                    {{ if .BoostedBy }}
+                    <div class="social-post-meta">
+                      🔁 Boosted {{ if .BoostAuthorURL }}<a href="{{ .BoostAuthorURL }}">{{ .BoostAuthor }}</a>{{ else }}{{ .BoostAuthor }}{{ end }}
+                    </div>
+                    {{ end }}
                     {{ .ContentHTML | safeHTML }}
                     {{ if .Photos }}
                     <div class="photo-strip">

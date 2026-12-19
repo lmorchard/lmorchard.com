@@ -5,6 +5,7 @@ import (
 	"encoding/xml"
 	"flag"
 	"fmt"
+	"html"
 	"net/http"
 	"net/url"
 	"os"
@@ -13,6 +14,7 @@ import (
 	"sort"
 	"strings"
 	"time"
+	_ "time/tzdata"
 
 	"lmorchard.com/pkg/models"
 )
@@ -55,10 +57,17 @@ func main() {
 		sinceDays  = flag.Int("days", 7, "Number of past days to roll up")
 		blogRSSURL = flag.String("blog-rss", "https://blog.lmorchard.com/index.rss", "URL for blog RSS feed")
 		outFile    = flag.String("out", "data/vitality.json", "Output vitality.json path")
+		tzName     = flag.String("tz", "America/Los_Angeles", "IANA timezone for day bucketing and display")
 	)
 	flag.Parse()
 
-	now := time.Now().UTC()
+	loc, err := time.LoadLocation(*tzName)
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Error loading timezone %q: %v\n", *tzName, err)
+		os.Exit(1)
+	}
+
+	now := time.Now().In(loc)
 	cutoff := now.AddDate(0, 0, -*sinceDays)
 
 	// 1. Fetch from me-to-markdown export
@@ -73,7 +82,7 @@ func main() {
 		fmt.Fprintf(os.Stderr, "Warning: failed to fetch blog posts: %v\n", err)
 	}
 
-	// 3. Bucket into days (YYYY-MM-DD)
+	// 3. Bucket into days (YYYY-MM-DD) in target timezone
 	dayMap := make(map[string]*models.DayBucket)
 
 	// Pre-populate days
@@ -97,7 +106,7 @@ func main() {
 
 	// Group blog items
 	for _, b := range blogItems {
-		dateStr := b.Date.Format("2006-01-02")
+		dateStr := b.Date.In(loc).Format("2006-01-02")
 		if bucket, exists := dayMap[dateStr]; exists {
 			bucket.Entries = append(bucket.Entries, models.Entry{
 				Type:        "blog",
@@ -119,6 +128,7 @@ func main() {
 		if err != nil {
 			continue
 		}
+		t = t.In(loc)
 		dateStr := t.Format("2006-01-02")
 		favURL := ""
 		if item.URL != "" {
@@ -165,37 +175,14 @@ func main() {
 		if err != nil {
 			continue
 		}
+		t = t.In(loc)
 		dateStr := t.Format("2006-01-02")
-		content := ""
-		if rawContent, ok := item.RawPayload["content"].(string); ok && rawContent != "" {
-			content = rawContent
-		} else {
-			content = item.Summary
-		}
-		if !strings.HasPrefix(content, "<p>") {
-			content = fmt.Sprintf("<p>%s</p>", content)
-		}
-		var photos []models.PhotoItem
-		for _, m := range item.Media {
-			if m.Type == "image" && (m.URL != "" || m.PreviewURL != "") {
-				u := m.PreviewURL
-				if u == "" {
-					u = m.URL
-				}
-				photos = append(photos, models.PhotoItem{
-					URL: m.URL,
-					Alt: m.Description,
-					SVG: fmt.Sprintf("<img class=\"photo-thumb\" src=\"%s\" alt=\"%s\" loading=\"lazy\" />", u, m.Description),
-				})
-			}
-		}
 
-		mastodonByDay[dateStr] = append(mastodonByDay[dateStr], models.SocialItem{
-			ContentHTML: content,
-			URL:         item.URL,
-			Time:        t.Format("15:04 UTC"),
-			Photos:      photos,
-		})
+		social := buildSocialItem(item, t)
+		if social.ContentHTML == "" && len(social.Photos) == 0 {
+			continue
+		}
+		mastodonByDay[dateStr] = append(mastodonByDay[dateStr], social)
 	}
 	for dateStr, posts := range mastodonByDay {
 		if bucket, exists := dayMap[dateStr]; exists && len(posts) > 0 {
@@ -219,6 +206,7 @@ func main() {
 		if err != nil {
 			continue
 		}
+		t = t.In(loc)
 		dateStr := t.Format("2006-01-02")
 		githubByDay[dateStr] = append(githubByDay[dateStr], item)
 	}
@@ -266,6 +254,7 @@ func main() {
 		if err != nil {
 			continue
 		}
+		t = t.In(loc)
 		dateStr := t.Format("2006-01-02")
 
 		podcastTitle, _ := item.Metadata["podcast"].(string)
@@ -313,7 +302,7 @@ func main() {
 			PodcastImage: podcastImg,
 			EpisodeTitle: item.Title,
 			EpisodeURL:   episodeURL,
-			Time:         t.Format("15:04 UTC"),
+			Time:         t.Format("15:04 MST"),
 			DurationMin:  int(durationSec) / 60,
 		})
 	}
@@ -397,6 +386,79 @@ func fetchExhaust(days int) (map[string][]RawItem, error) {
 	}
 	return res, nil
 }
+func buildSocialItem(item RawItem, t time.Time) models.SocialItem {
+	social := models.SocialItem{
+		URL:  item.URL,
+		Time: t.Format("15:04 MST"),
+	}
+
+	content := ""
+	if reblog, ok := item.RawPayload["reblog"].(map[string]interface{}); ok && reblog != nil {
+		social.BoostedBy = true
+		if u, ok := reblog["url"].(string); ok && u != "" {
+			social.URL = u
+		}
+		if c, ok := reblog["content"].(string); ok && c != "" {
+			content = c
+		}
+		if acc, ok := reblog["account"].(map[string]interface{}); ok && acc != nil {
+			display, _ := acc["display_name"].(string)
+			acct, _ := acc["acct"].(string)
+			authorURL, _ := acc["url"].(string)
+			label := strings.TrimSpace(display)
+			if label == "" {
+				label = acct
+			} else if acct != "" {
+				label = fmt.Sprintf("%s (@%s)", label, acct)
+			}
+			social.BoostAuthor = label
+			social.BoostAuthorURL = authorURL
+		}
+	}
+
+	if content == "" {
+		if rawContent, ok := item.RawPayload["content"].(string); ok && rawContent != "" {
+			content = rawContent
+		} else {
+			content = item.Summary
+		}
+	}
+
+	content = strings.TrimSpace(content)
+	if content != "" && !strings.HasPrefix(content, "<p>") {
+		content = fmt.Sprintf("<p>%s</p>", content)
+	}
+	social.ContentHTML = content
+
+	for _, m := range item.Media {
+		if m.URL == "" && m.PreviewURL == "" {
+			continue
+		}
+		switch m.Type {
+		case "image", "gifv", "video":
+			thumb := m.PreviewURL
+			if thumb == "" && m.Type == "image" {
+				thumb = m.URL
+			}
+			if thumb == "" {
+				continue
+			}
+			linkURL := m.URL
+			if linkURL == "" {
+				linkURL = thumb
+			}
+			alt := html.EscapeString(m.Description)
+			social.Photos = append(social.Photos, models.PhotoItem{
+				URL: linkURL,
+				Alt: m.Description,
+				SVG: fmt.Sprintf("<img class=\"photo-thumb\" src=\"%s\" alt=\"%s\" loading=\"lazy\" />", html.EscapeString(thumb), alt),
+			})
+		}
+	}
+
+	return social
+}
+
 type BlogItem struct {
 	Title      string
 	URL        string

@@ -57,14 +57,34 @@ type PodcastItem struct {
 }
 
 type SocialItem struct {
-	ContentHTML string      `json:"content_html"`
-	URL         string      `json:"url"`
-	Time        string      `json:"time,omitempty"`
-	Photos      []PhotoItem `json:"photos,omitempty"`
+	ContentHTML   string      `json:"content_html"`
+	URL           string      `json:"url"`
+	Time          string      `json:"time,omitempty"`
+	Photos        []PhotoItem `json:"photos,omitempty"`
+	BoostedBy     bool        `json:"boosted,omitempty"`
+	BoostAuthor   string      `json:"boost_author,omitempty"`
+	BoostAuthorURL string     `json:"boost_author_url,omitempty"`
 }
 
 type PhotoItem struct {
 	URL string `json:"url"`
 	Alt string `json:"alt,omitempty"`
 	SVG string `json:"svg,omitempty"`
+}
+
+// Page is a standalone prose page rendered from a Markdown file under
+// templates/pages/. Slug comes from frontmatter, falling back to the filename.
+// These are hand-edited content pages (/now, /uses, ...) rather than
+// data-driven views of the vitality log.
+type Page struct {
+	Title   string `yaml:"title"`
+	Slug    string `yaml:"slug"`
+	Summary string `yaml:"summary,omitempty"`
+
+	// Rendered output
+	HTML string `yaml:"-"`
+
+	// Bookkeeping
+	SourcePath string `yaml:"-"`
+	Path       string `yaml:"-"` // output path relative to build root, e.g. "now"
 }
